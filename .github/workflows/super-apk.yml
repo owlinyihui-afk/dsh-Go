@@ -35,7 +35,15 @@ jobs:
           key: runtime-cache-${{ hashFiles('runtime/build-runtime.sh', 'runtime/locks/**') }}
 
       - name: Install toolchain (JDK 17 + Flutter + Android SDK/NDK)
-        run: bash tooling/setup-toolchain.sh
+        run: |
+          # setup-toolchain.sh is re-runnable and skips completed steps; one transient
+          # mirror/CDN error (curl exit 22/522) should not lose the whole job.
+          for attempt in 1 2 3; do
+            if bash tooling/setup-toolchain.sh; then exit 0; fi
+            echo "toolchain attempt $attempt failed"
+            sleep 20
+          done
+          exit 1
 
       - name: Build arm64 runtime
         run: |
