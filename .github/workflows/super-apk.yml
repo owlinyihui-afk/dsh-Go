@@ -3,17 +3,13 @@ name: Super APK
 
 on:
   workflow_dispatch:
-  push:
-    branches: [supermkt-v1]
-    paths:
-      - '.github/workflows/super-apk.yml'
 
 permissions:
   contents: read
 
 concurrency:
   group: super-apk-${{ github.ref }}
-  cancel-in-progress: true
+  cancel-in-progress: false
 
 jobs:
   build:
