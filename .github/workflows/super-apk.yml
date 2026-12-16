@@ -57,11 +57,11 @@ jobs:
       - name: Build debug APK
         run: |
           source tooling/env.sh
-          bash tooling/build-apk.sh --debug -f arm64 --no-companion
+          bash tooling/build-apk.sh --debug -f arm64 --no-companion --side
 
       - name: Upload APK
         uses: actions/upload-artifact@v4
         with:
-          name: super-apk-debug
+          name: super-apk-side-debug
           path: app/build/app/outputs/flutter-apk/*.apk
           if-no-files-found: error
