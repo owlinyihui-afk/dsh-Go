@@ -1,0 +1,55 @@
+# Builds a debug APK on GitHub-hosted linux x64 (no self-hosted runner, no release secrets).
+name: Super APK
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [supermkt-v1]
+    paths:
+      - '.github/workflows/super-apk.yml'
+
+permissions:
+  contents: read
+
+concurrency:
+  group: super-apk-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+
+      - name: Restore runtime download cache
+        uses: actions/cache@v4
+        with:
+          path: runtime/.cache
+          key: runtime-cache-${{ hashFiles('runtime/build-runtime.sh', 'runtime/locks/**') }}
+
+      - name: Install toolchain (JDK 17 + Flutter + Android SDK/NDK)
+        run: bash tooling/setup-toolchain.sh
+
+      - name: Build arm64 runtime
+        run: |
+          source tooling/env.sh
+          bash runtime/build-runtime.sh arm64-v8a
+
+      - name: Build debug APK
+        run: |
+          source tooling/env.sh
+          bash tooling/build-apk.sh --debug -f arm64 --no-companion
+
+      - name: Upload APK
+        uses: actions/upload-artifact@v4
+        with:
+          name: super-apk-debug
+          path: app/build/app/outputs/flutter-apk/*.apk
+          if-no-files-found: error
