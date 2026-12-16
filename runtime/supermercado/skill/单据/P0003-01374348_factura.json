@@ -1,0 +1,103 @@
+{
+ "numero": "P0003-01374348",
+ "fecha": "08/12/2026",
+ "tipo_doc": "negro",
+ "tipo": "FAC.PRES（送货单，非发票）",
+ "total": 367202.99,
+ "impuestos": [],
+ "lineas": [
+  {
+   "code": "027325",
+   "desc": "ROCKSTAR BERRY PET X6 500CC",
+   "qty": 12,
+   "pu": "8.181,82",
+   "bonif": 0,
+   "subtotal": 16363.64,
+   "exempt": "票面 Bultos/Unids 列记箱数，此处 qty 换为零售件数"
+  },
+  {
+   "code": "024118",
+   "desc": "ROCKSTAR OW BOT X6 500CC",
+   "qty": 12,
+   "pu": "8.181,82",
+   "bonif": 0,
+   "subtotal": 16363.64,
+   "exempt": "票面 Bultos/Unids 列记箱数，此处 qty 换为零售件数"
+  },
+  {
+   "code": "030972",
+   "desc": "7UP PET X6 1500CC NF 2024",
+   "qty": 18,
+   "pu": "13.518,73",
+   "bonif": 21,
+   "subtotal": 40556.18,
+   "exempt": "票面 Bultos/Unids 列记箱数，此处 qty 换为零售件数"
+  },
+  {
+   "code": "030978",
+   "desc": "7UP FREE PET X6 1500CC 2024",
+   "qty": 30,
+   "pu": "13.518,73",
+   "bonif": 21,
+   "subtotal": 67593.63,
+   "exempt": "票面 Bultos/Unids 列记箱数，此处 qty 换为零售件数"
+  },
+  {
+   "code": "030790",
+   "desc": "PEPSI BLACK PET X6 1.500CC 2024",
+   "qty": 18,
+   "pu": "13.518,73",
+   "bonif": 21,
+   "subtotal": 40556.18,
+   "exempt": "票面 Bultos/Unids 列记箱数，此处 qty 换为零售件数"
+  },
+  {
+   "code": "007476",
+   "desc": "PASO DLT TONICA * X6 PET1500#",
+   "qty": 18,
+   "pu": "13.518,72",
+   "bonif": 21,
+   "subtotal": 40556.15,
+   "exempt": "票面 Bultos/Unids 列记箱数，此处 qty 换为零售件数"
+  },
+  {
+   "code": "007475",
+   "desc": "PASO DLT POMELO * X6 PET1500#",
+   "qty": 30,
+   "pu": "13.518,72",
+   "bonif": 21,
+   "subtotal": 67593.59,
+   "exempt": "票面 Bultos/Unids 列记箱数，此处 qty 换为零售件数"
+  },
+  {
+   "code": "024116",
+   "desc": "PDTOROS PET POM SIN AZUCARES X6",
+   "qty": 30,
+   "pu": "13.518,72",
+   "bonif": 21,
+   "subtotal": 67593.59,
+   "exempt": "票面 Bultos/Unids 列记箱数，此处 qty 换为零售件数"
+  },
+  {
+   "code": "058090",
+   "desc": "RB SUMMER WHITE PEACH CAN 6X4 25",
+   "qty": 4,
+   "pu": "60.158,45",
+   "bonif": 15,
+   "subtotal": 10026.41,
+   "exempt": "票面 Bultos/Unids 列记箱数，此处 qty 换为零售件数"
+  }
+ ],
+ "obs": "行合计 367.203,01 ≈ 票面 TOTAL 367.202,99（差 2 分，四舍五入）；手写 423.658 疑为另一笔/货款，待确认",
+ "schema_version": "1.6",
+ "doc_kind": "factura_presupuesto",
+ "purchase_eligible": false,
+ "supplier_id": "BEV_UNKNOWN_P0003",
+ "supplier": "饮料批发商（P0003 系列 · 抬头未印）",
+ "taxes": [],
+ "ya_con_iva": false,
+ "tax_status": "sin_iva_discriminado",
+ "descuento_total": 0,
+ "neto": 367203.01,
+ "taxes_total": 0.0
+}

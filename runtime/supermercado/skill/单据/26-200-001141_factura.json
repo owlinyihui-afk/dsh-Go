@@ -1,0 +1,134 @@
+{
+ "numero": "26-200-001141",
+ "fecha": "14/08/2026",
+ "tipo_doc": "negro",
+ "tipo": "Recibo（现金收据，非发票）",
+ "total": 1251835.0,
+ "impuestos": [],
+ "lineas": [
+  {
+   "code": "",
+   "desc": "MARLBORO CRAFED BLUE COMUN",
+   "qty": 10,
+   "pu": "3686.50",
+   "bonif": 0,
+   "subtotal": 36865.0
+  },
+  {
+   "code": "",
+   "desc": "MARLBORO CRAFED FORWARD BOX",
+   "qty": 30,
+   "pu": "4090.50",
+   "bonif": 0,
+   "subtotal": 122715.0
+  },
+  {
+   "code": "",
+   "desc": "MARLBORO CRAFED FORWARD COMUN",
+   "qty": 30,
+   "pu": "3686.50",
+   "bonif": 0,
+   "subtotal": 110595.0
+  },
+  {
+   "code": "",
+   "desc": "MARLBORO CRAFED RED BOX",
+   "qty": 30,
+   "pu": "4090.50",
+   "bonif": 0,
+   "subtotal": 122715.0
+  },
+  {
+   "code": "",
+   "desc": "MARLBORO CRAFED RED COMUN",
+   "qty": 30,
+   "pu": "3686.50",
+   "bonif": 0,
+   "subtotal": 110595.0
+  },
+  {
+   "code": "",
+   "desc": "MARLBORO FUSION XL",
+   "qty": 10,
+   "pu": "6262.00",
+   "bonif": 0,
+   "subtotal": 62620.0
+  },
+  {
+   "code": "",
+   "desc": "MARLBORO RED BOX 20",
+   "qty": 10,
+   "pu": "6262.00",
+   "bonif": 0,
+   "subtotal": 62620.0
+  },
+  {
+   "code": "",
+   "desc": "MARLBORO RED KS",
+   "qty": 20,
+   "pu": "5858.00",
+   "bonif": 0,
+   "subtotal": 117160.0
+  },
+  {
+   "code": "",
+   "desc": "MARLBORO X 12",
+   "qty": 20,
+   "pu": "3737.00",
+   "bonif": 0,
+   "subtotal": 74740.0
+  },
+  {
+   "code": "",
+   "desc": "PHILIP MORRIS BLUE SPAN BOX 12",
+   "qty": 20,
+   "pu": "3434.00",
+   "bonif": 0,
+   "subtotal": 68680.0
+  },
+  {
+   "code": "",
+   "desc": "PHILIP MORRIS BOX",
+   "qty": 20,
+   "pu": "5706.50",
+   "bonif": 0,
+   "subtotal": 114130.0
+  },
+  {
+   "code": "",
+   "desc": "PHILIP MORRIS SELECT",
+   "qty": 80,
+   "pu": "2317.50",
+   "bonif": 0,
+   "subtotal": 185400.0
+  },
+  {
+   "code": "",
+   "desc": "RED POINT KS PROMO",
+   "qty": 30,
+   "pu": "1500.00",
+   "bonif": 0,
+   "subtotal": 45000.0
+  },
+  {
+   "code": "",
+   "desc": "RED POINT UN PROMO",
+   "qty": 10,
+   "pu": "1800.00",
+   "bonif": 0,
+   "subtotal": 18000.0
+  }
+ ],
+ "obs": "票面无 CUIT / 无 CAE，抬头仅 CIGARRILLOS SUR + 手机号 + 邮箱",
+ "schema_version": "1.6",
+ "doc_kind": "recibo",
+ "purchase_eligible": true,
+ "supplier_id": "CIGARRITOS_SUR",
+ "supplier": "Cigarrillos Sur（Burzaco · 1852 Buenos Aires · 1127083793）",
+ "taxes": [],
+ "ya_con_iva": false,
+ "tax_status": "sin_iva_discriminado",
+ "descuento_total": 0,
+ "neto": 1251835.0,
+ "taxes_total": 0.0
+}

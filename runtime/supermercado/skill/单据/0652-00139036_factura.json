@@ -1,0 +1,284 @@
+{
+ "numero": "0652-00139036",
+ "fecha": "14/12/2026",
+ "tipo": "Factura A Electrónica",
+ "tipo_doc": "blanco",
+ "proveedor": "ALIMENTOS GRANIX",
+ "cuit": "30-50097401-6",
+ "cae": "86507772866036",
+ "cae_venc": "24/12/2026",
+ "cliente": "YAN CHUNLING",
+ "cuit_cliente": "20-95408452-4",
+ "neto": 1103965.91,
+ "impuestos": [
+  {
+   "name": "IVA 21,00%",
+   "monto": 231832.84
+  },
+  {
+   "name": "Percepción IIBB DNB (ARBA) 01/2004 4,00%",
+   "monto": 44158.64
+  },
+  {
+   "name": "Percepción I.V.A. RG (ARCA) 2408 3,00%",
+   "monto": 33118.95
+  }
+ ],
+ "total": 1413076.34,
+ "lineas": [
+  {
+   "code": "18420",
+   "desc": "COPOS DE MAIZ 8 x 400 g",
+   "qty": 2,
+   "pu": 13296.0,
+   "caja": "2 x 8（零售 16 件）",
+   "bonif": 0,
+   "subtotal": 26592.0
+  },
+  {
+   "code": "18427",
+   "desc": "COPOS DE MAIZ 16 x 160 g",
+   "qty": 1,
+   "pu": 13392.0,
+   "caja": "1 x 16（零售 16 件）",
+   "bonif": 0,
+   "subtotal": 13392.0
+  },
+  {
+   "code": "19228",
+   "desc": "SKARCHITOS 16 x 240 g",
+   "qty": 1,
+   "pu": 18896.0,
+   "caja": "1 x 16（零售 16 件）",
+   "bonif": 0,
+   "subtotal": 18896.0
+  },
+  {
+   "code": "19270",
+   "desc": "SKARCHITOS 8 x 500 g",
+   "qty": 2,
+   "pu": 18832.0,
+   "caja": "2 x 8（零售 16 件）",
+   "bonif": 0,
+   "subtotal": 37664.0
+  },
+  {
+   "code": "21336",
+   "desc": "SANDWICH 8 x 600 g",
+   "qty": 2,
+   "pu": 19008.0,
+   "caja": "2 x 8（零售 16 件）",
+   "bonif": 0,
+   "subtotal": 38016.0
+  },
+  {
+   "code": "24460",
+   "desc": "SALVADO 24 x 240 g",
+   "qty": 1,
+   "pu": 25296.0,
+   "caja": "1 x 24（零售 24 件）",
+   "bonif": 0,
+   "subtotal": 25296.0
+  },
+  {
+   "code": "24470",
+   "desc": "SALVADO 3 EN 1 8 x 720 g",
+   "qty": 2,
+   "pu": 24824.0,
+   "caja": "2 x 8（零售 16 件）",
+   "bonif": 0,
+   "subtotal": 49648.0
+  },
+  {
+   "code": "25520",
+   "desc": "SALVADO SIN SAL 8 x 690 g",
+   "qty": 2,
+   "pu": 21984.0,
+   "caja": "2 x 8（零售 16 件）",
+   "bonif": 0,
+   "subtotal": 43968.0
+  },
+  {
+   "code": "41020",
+   "desc": "ARITOS FRUTALES 8 x 350 g",
+   "qty": 2,
+   "pu": 21512.0,
+   "caja": "2 x 8（零售 16 件）",
+   "bonif": 0,
+   "subtotal": 43024.0
+  },
+  {
+   "code": "41670",
+   "desc": "ARITOS CON MIEL 10 x 130 g",
+   "qty": 1,
+   "pu": 10550.0,
+   "caja": "1 x 10（零售 10 件）",
+   "bonif": 0,
+   "subtotal": 10550.0
+  },
+  {
+   "code": "41710",
+   "desc": "BALONCITOS CHOCOLATADOS 16 x 150 g",
+   "qty": 1,
+   "pu": 17216.0,
+   "caja": "1 x 16（零售 16 件）",
+   "bonif": 0,
+   "subtotal": 17216.0
+  },
+  {
+   "code": "45000",
+   "desc": "AVENA EXTRAFININA 8 x 400 g",
+   "qty": 2,
+   "pu": 14992.0,
+   "caja": "2 x 8（零售 16 件）",
+   "bonif": 0,
+   "subtotal": 29984.0
+  },
+  {
+   "code": "45307",
+   "desc": "AVENA TRADICIONAL 8 x 400 g",
+   "qty": 1,
+   "pu": 14032.0,
+   "caja": "1 x 8（零售 8 件）",
+   "bonif": 0,
+   "subtotal": 14032.0
+  },
+  {
+   "code": "45600",
+   "desc": "HARINA DE AVENA 8 x 400 g",
+   "qty": 1,
+   "pu": 14992.0,
+   "caja": "1 x 8（零售 8 件）",
+   "bonif": 0,
+   "subtotal": 14992.0
+  },
+  {
+   "code": "46006",
+   "desc": "AVENA INSTANTANEA 8 x 400 g",
+   "qty": 1,
+   "pu": 14992.0,
+   "caja": "1 x 8（零售 8 件）",
+   "bonif": 0,
+   "subtotal": 14992.0
+  },
+  {
+   "code": "50427",
+   "desc": "FRUTIGRAN AVENA Y PASAS 24 x 250 g",
+   "qty": 14,
+   "pu": 33168.0,
+   "caja": "14 x 24（零售 336 件）",
+   "bonif": 15,
+   "subtotal": 394699.2
+  },
+  {
+   "code": "50518",
+   "desc": "FRUTIGRAN TROPICAL 24 x 250 g",
+   "qty": 1,
+   "pu": 37584.0,
+   "caja": "1 x 24（零售 24 件）",
+   "bonif": 12,
+   "subtotal": 33073.92
+  },
+  {
+   "code": "50670",
+   "desc": "FRUTIGRAN CON CHIPS DE CHOCOLATE 24 x 255 g",
+   "qty": 5,
+   "pu": 38136.0,
+   "caja": "5 x 24（零售 120 件）",
+   "bonif": 12,
+   "subtotal": 167798.4
+  },
+  {
+   "code": "72610",
+   "desc": "NATURITOS sabor DULCE DE LECHE 10 x 90 g",
+   "qty": 1,
+   "pu": 10230.0,
+   "caja": "1 x 10（零售 10 件）",
+   "bonif": 0,
+   "subtotal": 10230.0
+  },
+  {
+   "code": "72611",
+   "desc": "NATURITOS sabor FRUTOS ROJOS 10 x 90 g",
+   "qty": 1,
+   "pu": 10230.0,
+   "caja": "1 x 10（零售 10 件）",
+   "bonif": 0,
+   "subtotal": 10230.0
+  },
+  {
+   "code": "72616",
+   "desc": "BOCADITOS RELL MANI 10 x 180 g",
+   "qty": 1,
+   "pu": 17330.0,
+   "caja": "1 x 10（零售 10 件）",
+   "bonif": 0,
+   "subtotal": 17330.0
+  },
+  {
+   "code": "75843",
+   "desc": "GRANOLA CROCANTE PASAS Y ALMENDRAS 8 x 350 g",
+   "qty": 1,
+   "pu": 29152.0,
+   "caja": "1 x 8（零售 8 件）",
+   "bonif": 0,
+   "subtotal": 29152.0
+  },
+  {
+   "code": "75844",
+   "desc": "GRANOLA FRUTOS ROJOS 8 x 350 g",
+   "qty": 1,
+   "pu": 29152.0,
+   "caja": "1 x 8（零售 8 件）",
+   "bonif": 0,
+   "subtotal": 29152.0
+  },
+  {
+   "code": "75850",
+   "desc": "GRANOLA CROCANTE 8 x 350 g",
+   "qty": 1,
+   "pu": 18472.0,
+   "caja": "1 x 8（零售 8 件）",
+   "bonif": 0,
+   "subtotal": 18472.0
+  },
+  {
+   "code": "BONIF_NO_ROTURAS",
+   "desc": "Bonificación por No roturas 0,40%",
+   "qty": 1,
+   "pu": -4433.61,
+   "bonif": 0,
+   "subtotal": -4433.61,
+   "exempt": "整单折扣行：票面 Subtotal 1.108.399,52 − 4.433,61 = 净额 1.103.965,91（按行金额比例分摊到每件成本）"
+  }
+ ],
+ "schema_version": "1.6",
+ "doc_kind": "factura",
+ "purchase_eligible": true,
+ "supplier_id": "GRANIX",
+ "supplier": "ALIMENTOS GRANIX",
+ "taxes": [
+  {
+   "name": "IVA 21,00%",
+   "monto": 231832.84,
+   "tasa": 21.0
+  },
+  {
+   "name": "Percepción IIBB DNB (ARBA) 01/2004 4,00%",
+   "monto": 44158.64,
+   "tasa": 4.0
+  },
+  {
+   "name": "Percepción I.V.A. RG (ARCA) 2408 3,00%",
+   "monto": 33118.95,
+   "tasa": 3.0
+  }
+ ],
+ "ya_con_iva": false,
+ "tax_status": "iva_discriminado",
+ "descuento_total": 0,
+ "taxes_total": 309110.43,
+ "excluir_de_productos": [
+  "BONIF_NO_ROTURAS"
+ ]
+}

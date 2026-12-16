@@ -1,0 +1,53 @@
+{
+ "numero": "0135-00110839",
+ "fecha": "10/12/2026",
+ "tipo": "PRESUPUESTO",
+ "tipo_doc": "negro",
+ "proveedor": "CONURBANO (2)",
+ "cliente": "709090-YAN CHUNLING",
+ "cuit_cliente": "20-95408452-4",
+ "cuit": "",
+ "cae": "",
+ "cond_venta": "CONTADO",
+ "vendedor": "065",
+ "rep": "PD09",
+ "total": "27.751,63",
+ "impuestos": [],
+ "lineas": [
+  {
+   "code": "61816",
+   "desc": "SELTON ROJO MMM 6X360ML",
+   "qty": 1,
+   "pu": "2.332,84",
+   "bonif": 0,
+   "subtotal": "2.332,84"
+  },
+  {
+   "code": "60233",
+   "desc": "AYUDIN LAVANDINA GEL ORIGINAL 15X700ML",
+   "qty": 1,
+   "pu": "1.903,03",
+   "bonif": 0,
+   "subtotal": "1.903,03"
+  },
+  {
+   "code": "3216734",
+   "desc": "HARPIC BAÑO GATILLO 12X495ML",
+   "qty": 6,
+   "pu": "3.919,29",
+   "bonif": 0,
+   "subtotal": "23.515,76"
+  }
+ ],
+ "schema_version": "1.6",
+ "doc_kind": "presupuesto",
+ "purchase_eligible": false,
+ "supplier_id": "CONURBANO",
+ "supplier": "CONURBANO (2) · 报价单",
+ "taxes": [],
+ "ya_con_iva": false,
+ "tax_status": "sin_iva_discriminado",
+ "descuento_total": 0,
+ "neto": 27751.63,
+ "taxes_total": 0.0
+}

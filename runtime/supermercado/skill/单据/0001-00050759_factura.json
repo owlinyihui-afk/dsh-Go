@@ -1,0 +1,38 @@
+{
+ "numero": "0001-00050759",
+ "fecha": "14/12/2026",
+ "tipo_doc": "negro",
+ "tipo": "配送单（reparto · 抬头未印，黑单）",
+ "total": 85869.42,
+ "neto": 85869.42,
+ "impuestos": [],
+ "taxes": [],
+ "descuento_total": 0,
+ "schema_version": "1.6",
+ "doc_kind": "remito",
+ "purchase_eligible": false,
+ "supplier_id": "UNKNOWN_000150759",
+ "supplier": "批发商（抬头未印 · 配送单 · 票号 0001-00050759）",
+ "ya_con_iva": false,
+ "tax_status": "sin_iva_discriminado",
+ "taxes_total": 0.0,
+ "lineas": [
+  {
+   "code": "700244",
+   "desc": "ESTRELLA DISCOS DE ALGODON X80U X12",
+   "qty": 12,
+   "pu": 2419.3,
+   "bonif": 5,
+   "subtotal": 27580.02
+  },
+  {
+   "code": "87398",
+   "desc": "CANARIAS YERBA EDIC ESPECIAL X500GR X20U",
+   "qty": 10,
+   "pu": 6476.6,
+   "bonif": 10,
+   "subtotal": 58289.4
+  }
+ ],
+ "obs": "客户 LIN XUEYUN (4007) GENERAL RODRIGUEZ 878 - MONTEGRANDE 1 SUPERMERCADO；Vend 15 ROCIO ALFONSO；U.G reparto 16"
+}

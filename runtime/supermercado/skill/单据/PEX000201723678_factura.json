@@ -1,0 +1,65 @@
+{
+ "numero": "PEX000201723678",
+ "fecha": "12/12/2026",
+ "supplier": "PEDIDO",
+ "tipo_doc": "negro",
+ "total": 225917.44,
+ "impuestos": [],
+ "lineas": [
+  {
+   "code": "19309",
+   "desc": "L2-ALTOS CALDENES-harina de garbanzos 200gr",
+   "qty": 10,
+   "pu": 1463.39,
+   "bonif": 0,
+   "subtotal": 14633.94,
+   "exempt": "系统按未取整单价计金额，行合计 14633.94；票面 Precio Final 1463.39 取两位×10=14633.90（差 0.04）"
+  },
+  {
+   "code": "56071",
+   "desc": "L2-ENTRENUTS-aceite de coco neutro PET 200cc",
+   "qty": 8,
+   "pu": 3156.52,
+   "bonif": 0,
+   "subtotal": 25252.12,
+   "exempt": "系统按未取整单价计金额，行合计 25252.12；票面 Precio Final 3156.52 取两位×8=25252.16（差 -0.04）"
+  },
+  {
+   "code": "56070",
+   "desc": "L2-ENTRENUTS-aceite de coco neutro PET 360cc",
+   "qty": 6,
+   "pu": 4933.38,
+   "bonif": 0,
+   "subtotal": 29600.27,
+   "exempt": "系统按未取整单价计金额，行合计 29600.27；票面 Precio Final 4933.38 取两位×6=29600.28（差 -0.01）"
+  },
+  {
+   "code": "45422",
+   "desc": "L2-ENTRENUTS-pasta de mani crocante 370gr",
+   "qty": 36,
+   "pu": 2607.19,
+   "bonif": 0,
+   "subtotal": 93858.66,
+   "exempt": "系统按未取整单价计金额，行合计 93858.66；票面 Precio Final 2607.19 取两位×36=93858.84（差 -0.18）"
+  },
+  {
+   "code": "45421",
+   "desc": "L2-ENTRENUTS-pasta de mani natural 370gr",
+   "qty": 24,
+   "pu": 2607.19,
+   "bonif": 0,
+   "subtotal": 62572.44,
+   "exempt": "系统按未取整单价计金额，行合计 62572.44；票面 Precio Final 2607.19 取两位×24=62572.56（差 -0.12）"
+  }
+ ],
+ "schema_version": "1.6",
+ "doc_kind": "pedido",
+ "purchase_eligible": false,
+ "supplier_id": "PEX_DELIVERY",
+ "taxes": [],
+ "ya_con_iva": false,
+ "tax_status": "sin_iva_discriminado",
+ "descuento_total": 0,
+ "neto": 225917.43,
+ "taxes_total": 0.0
+}

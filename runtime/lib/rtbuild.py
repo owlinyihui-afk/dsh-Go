@@ -1085,6 +1085,12 @@ def overlay_entries(runtime_info, with_python=False, with_pnpm=False, with_bridg
       "# `dsh web` prepares the local profile and preloads the boot cache.\n"
       "if [ \"$1\" = web ] || { [ \"$1\" = --profile ] && [ \"$2\" = dsh-app-safe ] &&\n"
       "    [ \"$3\" = --from-default-profile ] && [ \"$4\" = web ]; }; then\n"
+      "  # Supermarket assistant: preinstalled plugin, added to the web profile on first launch.\n"
+      "  if [ ! -f /root/.dsh/.super-cards-installed ]; then\n"
+      "    if DSH_HOME=/root/.dsh /usr/local/bin/dsh plugin --profile web add /root/.dsh/dsh-go/plugins/local-super-cards >/tmp/super-cards-install.log 2>&1; then\n"
+      "      touch /root/.dsh/.super-cards-installed\n"
+      "    fi\n"
+      "  fi\n"
       "  exec /opt/node/bin/node --import=" + LOCAL_WEB + " /opt/dsh/node_modules/@deepseek-ai/dsh/lib/bin.js \"$@\"\n"
       "fi\n"
       "exec /opt/node/bin/node /opt/dsh/node_modules/@deepseek-ai/dsh/lib/bin.js \"$@\"\n", 0o755)
@@ -1137,6 +1143,26 @@ def overlay_entries(runtime_info, with_python=False, with_pnpm=False, with_bridg
           "# dsh-app: PyPI mirror for users in China (change or delete to use pypi.org).\n"
           "[global]\nindex-url = https://pypi.tuna.tsinghua.edu.cn/simple\n"
           "disable-pip-version-check = true\n")
+    # Supermarket assistant (v1): preinstalled skill + native plugin files. The skill sits in
+    # /root/workspace/超市助理 (paths in SKILL.md assume it) and is linked into ~/.dsh/skills;
+    # the dsh shim registers the plugin in the web profile on first launch.
+    super_src = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "supermercado")
+    for sub, dest in (("skill", "root/workspace/超市助理"),
+                      ("plugin", "root/.dsh/dsh-go/plugins/local-super-cards")):
+        src = os.path.abspath(os.path.join(super_src, sub))
+        if not os.path.isdir(src):
+            continue
+        for base, dirs, files in os.walk(src):
+            dirs[:] = sorted(d for d in dirs if d != "__pycache__")
+            rel = os.path.relpath(base, src)
+            prefix = dest if rel == "." else dest + "/" + rel.replace(os.sep, "/")
+            for name in sorted(files):
+                p = os.path.join(base, name)
+                with open(p, "rb") as handle:
+                    data = handle.read()
+                mode = 0o755 if os.stat(p).st_mode & 0o111 else 0o644
+                E[prefix + "/" + name] = Entry("file", mode, data=data, origin="overlay")
+    s("root/.dsh/skills/supermercado-baodian", "/root/workspace/超市助理")
     return E
 
 
@@ -2009,4 +2035,3 @@ def main():
 
 if __name__ == "__main__":
     main()
-

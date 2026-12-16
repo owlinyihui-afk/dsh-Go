@@ -1,0 +1,58 @@
+[
+ {
+  "file": "01_012511.jpg",
+  "terms": [
+   "COLON SELECTO TINTO DUL-ARG-MI-VNR7",
+   "COLON SELECTO TINTO"
+  ],
+  "want": "COLON SELECTO TINTO DUL-ARG-MI-VNR7"
+ },
+ {
+  "file": "02_012549.jpg",
+  "terms": [
+   "COLON SELECTO DULCE DURAZNO",
+   "COLON SELECTO DULCE"
+  ],
+  "want": "COLON SELECTO DULCE DURAZNO"
+ },
+ {
+  "file": "03_022567.jpg",
+  "terms": [
+   "WARSTEINER RET 1000 X12",
+   "WARSTEINER RET 1000"
+  ],
+  "want": "WARSTEINER RET 1000 X12"
+ },
+ {
+  "file": "04_125849.jpg",
+  "terms": [
+   "VILLA DEL SUR PET SG 1650 X6",
+   "VILLA DEL SUR"
+  ],
+  "want": "VILLA DEL SUR PET SG 1650 X6"
+ },
+ {
+  "file": "05_196775.jpg",
+  "terms": [
+   "VILLAVICENCIO PET SG 1500 X6",
+   "VILLAVICENCIO PET SG"
+  ],
+  "want": "VILLAVICENCIO PET SG 1500 X6"
+ },
+ {
+  "file": "06_196778.jpg",
+  "terms": [
+   "VILLAVICENCIO PET CG 500 X12",
+   "VILLAVICENCIO PET CG"
+  ],
+  "want": "VILLAVICENCIO PET CG 500 X12"
+ },
+ {
+  "file": "07_196780.jpg",
+  "terms": [
+   "VILLAVICENCIO PET CG 1500 X6",
+   "VILLAVICENCIO PET CG"
+  ],
+  "want": "VILLAVICENCIO PET CG 1500 X6"
+ }
+]

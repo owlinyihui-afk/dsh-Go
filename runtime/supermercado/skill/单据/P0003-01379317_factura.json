@@ -1,0 +1,94 @@
+{
+ "numero": "P0003-01379317",
+ "fecha": "15/12/2026",
+ "tipo_doc": "negro",
+ "tipo": "FAC.PRES（送货单，非发票）",
+ "total": 1024802.64,
+ "neto": 1024802.65,
+ "impuestos": [],
+ "taxes": [],
+ "descuento_total": 0,
+ "schema_version": "1.6",
+ "doc_kind": "factura_presupuesto",
+ "purchase_eligible": false,
+ "supplier_id": "BEV_UNKNOWN_P0003",
+ "supplier": "饮料批发商（P0003 系列 · 抬头未印）",
+ "ya_con_iva": false,
+ "tax_status": "sin_iva_discriminado",
+ "taxes_total": 0.0,
+ "lineas": [
+  {
+   "code": "030979",
+   "desc": "7UP FREE PET X6 500CC 2024",
+   "qty": 5,
+   "pu": 7030.01,
+   "bonif": 0,
+   "subtotal": 35150.05
+  },
+  {
+   "code": "025645",
+   "desc": "PDT POM PET X6 500CC",
+   "qty": 1,
+   "pu": 7030.01,
+   "bonif": 0,
+   "subtotal": 7030.01
+  },
+  {
+   "code": "001422",
+   "desc": "GATORADE UVA * X6 PET 500",
+   "qty": 2,
+   "pu": 8618.18,
+   "bonif": 0,
+   "subtotal": 17236.37
+  },
+  {
+   "code": "011522",
+   "desc": "GATORADE FRU TRO * X6 PET 500#",
+   "qty": 2,
+   "pu": 8727.28,
+   "bonif": 0,
+   "subtotal": 17454.55
+  },
+  {
+   "code": "001418",
+   "desc": "GATORADE COOLBLU * X6 PET 500",
+   "qty": 4,
+   "pu": 8727.28,
+   "bonif": 0,
+   "subtotal": 34909.1
+  },
+  {
+   "code": "001416",
+   "desc": "GATORADE MANZANA * X6 PET 500",
+   "qty": 6,
+   "pu": 8727.27,
+   "bonif": 0,
+   "subtotal": 52363.65
+  },
+  {
+   "code": "031242",
+   "desc": "QUILMES CLASICA CAN 4X4 710CC",
+   "qty": 10,
+   "pu": 34804.63,
+   "bonif": 0,
+   "subtotal": 348046.27
+  },
+  {
+   "code": "031434",
+   "desc": "BRAHMA CAN 4X4 710CC",
+   "qty": 14,
+   "pu": 36615.19,
+   "bonif": 0,
+   "subtotal": 512612.65
+  },
+  {
+   "code": "031557",
+   "desc": "MICHELOB ULTRA GLUT FREE CAN 4X6",
+   "qty": 12,
+   "pu": 0.0,
+   "bonif": 100,
+   "subtotal": 0.0
+  }
+ ],
+ "obs": "客户 AUT. XUENYUN LIN，COD 019228，VEN 041 ZONA 0172，FLETERO CAMION 58；单页"
+}

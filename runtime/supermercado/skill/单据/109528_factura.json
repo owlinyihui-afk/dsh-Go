@@ -1,0 +1,103 @@
+{
+ "numero": "109528",
+ "fecha": "11/12/2026",
+ "tipo_doc": "negro",
+ "tipo": "Reparto 配送单（抬头未印，黑单）",
+ "supplier": "配送单（抬头未印 · Reparto 109528）",
+ "supplier_id": "UNKNOWN_REPARTO_109528",
+ "total": 318410.22,
+ "neto": 318410.22,
+ "impuestos": [],
+ "taxes": [],
+ "descuento_total": 0,
+ "schema_version": "1.6",
+ "doc_kind": "remito",
+ "purchase_eligible": false,
+ "ya_con_iva": false,
+ "tax_status": "sin_iva_discriminado",
+ "taxes_total": 0.0,
+ "obs": "Reparto Nro 109528 · Flete (G) CKH929 BOXER · Comentario MARTES 15/12 · Cliente 48951 LIN XUEYUN · Entrega GRAL RODRIGUEZ No 874, Esteban Echeverri / Monte Grande · Cantidad 17 bultos · Kilos 85",
+ "lineas": [
+  {
+   "code": "100595D",
+   "desc": "ABETO CEREZAS FRASCO 200gr",
+   "qty": 12,
+   "pu": 2597.41,
+   "bonif": 10,
+   "subtotal": 28052.06
+  },
+  {
+   "code": "8678D",
+   "desc": "CABRALES CAFE tostado HAPPY DAY 190gr",
+   "qty": 12,
+   "pu": 6248.271,
+   "bonif": 0,
+   "subtotal": 74979.25
+  },
+  {
+   "code": "88891Y",
+   "desc": "LOS ANCLAS ESTUCHE SAL parrillera 500gr",
+   "qty": 24,
+   "pu": 1043.492,
+   "bonif": 0,
+   "subtotal": 25043.81
+  },
+  {
+   "code": "12605D",
+   "desc": "HOJALMAR TRIANGULITO 150gr",
+   "qty": 18,
+   "pu": 1127.64,
+   "bonif": 10,
+   "subtotal": 18267.79
+  },
+  {
+   "code": "92",
+   "desc": "ARCA JARDINERA 350gr",
+   "qty": 24,
+   "pu": 999.121,
+   "bonif": 0,
+   "subtotal": 23978.91
+  },
+  {
+   "code": "218F",
+   "desc": "LA BANDA JARDINERA HORTAL Y LEGUMB 350gr",
+   "qty": 12,
+   "pu": 1186.232,
+   "bonif": 0,
+   "subtotal": 14234.78
+  },
+  {
+   "code": "50002D",
+   "desc": "SY DIET ENDULZ LIQUIDO 250cc",
+   "qty": 18,
+   "pu": 1311.638,
+   "bonif": 0,
+   "subtotal": 23609.48
+  },
+  {
+   "code": "6679D",
+   "desc": "LIVITA VINO TETRA BLANCO DULCE 1000cc",
+   "qty": 36,
+   "pu": 1224.12,
+   "bonif": 2,
+   "subtotal": 43186.84
+  },
+  {
+   "code": "855/1033EX",
+   "desc": "DEVEX DISPLAY 25 SOBRES 20gr",
+   "qty": 50,
+   "pu": 632.52,
+   "bonif": 15,
+   "subtotal": 26850.29,
+   "exempt": "票面印 632.52×85%=537.642，与小计 26,850.29（537.006×50）不符；按实付÷件数反推净价 537.006，以小计为准"
+  },
+  {
+   "code": "50001D",
+   "desc": "SY DIET ENDULZ LIQUIDO 600cc",
+   "qty": 18,
+   "pu": 2427.96,
+   "bonif": 8,
+   "subtotal": 40207.01
+  }
+ ]
+}

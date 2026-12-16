@@ -1,0 +1,64 @@
+{
+ "numero": "PEX000201724072",
+ "fecha": "12/12/2026",
+ "supplier": "PEDIDO",
+ "tipo_doc": "negro",
+ "total": 193149.7,
+ "impuestos": [],
+ "lineas": [
+  {
+   "code": "96027",
+   "desc": "L32-BAHIA-frutillas entera en almibar 850gr",
+   "qty": 12,
+   "pu": 4758.94,
+   "bonif": 0,
+   "subtotal": 57107.3,
+   "exempt": "系统按未取整单价计金额，行合计 57107.30；票面 Precio Final 4758.94 取两位×12=57107.28（差 0.02）"
+  },
+  {
+   "code": "00730",
+   "desc": "L32-Cuarto Creciente-mer diet higo 400g",
+   "qty": 12,
+   "pu": 2098.33,
+   "bonif": 0,
+   "subtotal": 25179.98,
+   "exempt": "系统按未取整单价计金额，行合计 25179.98；票面 Precio Final 2098.33 取两位×12=25179.96（差 0.02）"
+  },
+  {
+   "code": "00735",
+   "desc": "L32-Cuarto Creciente-mer stevia higo 280g",
+   "qty": 12,
+   "pu": 2873.11,
+   "bonif": 0,
+   "subtotal": 34477.28,
+   "exempt": "系统按未取整单价计金额，行合计 34477.28；票面 Precio Final 2873.11 取两位×12=34477.32（差 -0.04）"
+  },
+  {
+   "code": "30068",
+   "desc": "L32-GOMES DA COSTA-12065 lomo atun natural BS 170g",
+   "qty": 12,
+   "pu": 3686.29,
+   "bonif": 0,
+   "subtotal": 44235.47,
+   "exempt": "系统按未取整单价计金额，行合计 44235.47；票面 Precio Final 3686.29 取两位×12=44235.48（差 -0.01）"
+  },
+  {
+   "code": "96023",
+   "desc": "LBB32-BAHIA-pulpa de maracuya 453gr",
+   "qty": 12,
+   "pu": 2679.14,
+   "bonif": 0,
+   "subtotal": 32149.68
+  }
+ ],
+ "schema_version": "1.6",
+ "doc_kind": "pedido",
+ "purchase_eligible": false,
+ "supplier_id": "PEX_DELIVERY",
+ "taxes": [],
+ "ya_con_iva": false,
+ "tax_status": "sin_iva_discriminado",
+ "descuento_total": 0,
+ "neto": 193149.71,
+ "taxes_total": 0.0
+}

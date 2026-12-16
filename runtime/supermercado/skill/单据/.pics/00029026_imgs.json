@@ -1,0 +1,156 @@
+[
+ {
+  "file": "01_01.jpg",
+  "terms": [
+   "te hierbas rojo"
+  ],
+  "want": "Te Hierbas Rojo"
+ },
+ {
+  "file": "02_02.jpg",
+  "terms": [
+   "queso cremoso"
+  ],
+  "want": "Queso Cremoso"
+ },
+ {
+  "file": "03_03.jpg",
+  "terms": [
+   "muzzarella barra"
+  ],
+  "want": "Muzzarella"
+ },
+ {
+  "file": "04_04.jpg",
+  "terms": [
+   "bondiola"
+  ],
+  "want": "Bondiola"
+ },
+ {
+  "file": "05_05.jpg",
+  "terms": [
+   "salame"
+  ],
+  "want": "Salame"
+ },
+ {
+  "file": "06_06.jpg",
+  "terms": [
+   "queso port salut"
+  ],
+  "want": "Queso Port Salut"
+ },
+ {
+  "file": "07_07.jpg",
+  "terms": [
+   "jamon cocido"
+  ],
+  "want": "Jamon Cocido"
+ },
+ {
+  "file": "08_08.jpg",
+  "terms": [
+   "jamon natural"
+  ],
+  "want": "Jamon Natural"
+ },
+ {
+  "file": "09_09.jpg",
+  "terms": [
+   "salame"
+  ],
+  "want": "Salame"
+ },
+ {
+  "file": "10_10.jpg",
+  "terms": [
+   "panceta"
+  ],
+  "want": "Panceta"
+ },
+ {
+  "file": "11_11.jpg",
+  "terms": [
+   "cantimpalo"
+  ],
+  "want": "Cantimpalo"
+ },
+ {
+  "file": "12_12.jpg",
+  "terms": [
+   "salame baston"
+  ],
+  "want": "Salame"
+ },
+ {
+  "file": "13_13.jpg",
+  "terms": [
+   "salamines"
+  ],
+  "want": "Salamines"
+ },
+ {
+  "file": "14_14.jpg",
+  "terms": [
+   "salame barra"
+  ],
+  "want": "Salame"
+ },
+ {
+  "file": "15_15.jpg",
+  "terms": [
+   "paleta cocida"
+  ],
+  "want": "Paleta Cocida"
+ },
+ {
+  "file": "16_16.jpg",
+  "terms": [
+   "salamines"
+  ],
+  "want": "Salamines"
+ },
+ {
+  "file": "17_17.jpg",
+  "terms": [
+   "queso roquefort"
+  ],
+  "want": "Queso Roquefort"
+ },
+ {
+  "file": "18_18.jpg",
+  "terms": [
+   "dulce de membrillo"
+  ],
+  "want": "Dulce De Membrillo"
+ },
+ {
+  "file": "19_19.jpg",
+  "terms": [
+   "dulce de batata"
+  ],
+  "want": "Dulce De Batata"
+ },
+ {
+  "file": "20_20.jpg",
+  "terms": [
+   "dulce de chocolate"
+  ],
+  "want": "Dulce De Chocolate"
+ },
+ {
+  "file": "21_21.jpg",
+  "terms": [
+   "salamin"
+  ],
+  "want": "Salamin"
+ },
+ {
+  "file": "22_22.jpg",
+  "terms": [
+   "leberwurst"
+  ],
+  "want": "Leberwurst"
+ }
+]

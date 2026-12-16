@@ -1,0 +1,116 @@
+{
+ "numero": "0001-01310802",
+ "fecha": "12/12/2026",
+ "tipo": "FAC.PRES (remito interno)",
+ "total": 201829.63,
+ "impuestos": [],
+ "lineas": [
+  {
+   "code": "000099",
+   "desc": "SERVICIOS ADMINISTRATIVOS",
+   "qty": 1,
+   "pu": "2.096,99",
+   "bonif": 0,
+   "subtotal": 2096.99
+  },
+  {
+   "code": "012511",
+   "desc": "COLON SELECTO TINTO DUL-ARG-MI-VNR7",
+   "qty": 1,
+   "pu": "36.918,42",
+   "bonif": 0,
+   "subtotal": 36918.42
+  },
+  {
+   "code": "012549",
+   "desc": "COLON SELECTO DULCE DURAZNO",
+   "qty": 1,
+   "pu": "36.918,42",
+   "bonif": 0,
+   "subtotal": 36918.42
+  },
+  {
+   "code": "021071",
+   "desc": "SCHNEIDER LATA 473 X24",
+   "qty": 6,
+   "pu": "5,21",
+   "bonif": 99.99,
+   "subtotal": 1.3,
+   "exempt": "95%+ 让利，疑为罐押金，公式不适用"
+  },
+  {
+   "code": "022567",
+   "desc": "WARSTEINER RET 1000 X12",
+   "qty": 1,
+   "pu": "0,00",
+   "bonif": 100,
+   "subtotal": 0,
+   "exempt": "回瓶/包装行，零金额"
+  },
+  {
+   "code": "022567",
+   "desc": "WARSTEINER RET 1000 X12",
+   "qty": 1,
+   "pu": "54.621,42",
+   "bonif": 0,
+   "subtotal": 54621.42
+  },
+  {
+   "code": "022567",
+   "desc": "WARSTEINER RET 1000 X12",
+   "qty": 11,
+   "pu": "0,00",
+   "bonif": 100,
+   "subtotal": 0,
+   "exempt": "零金额行，是否实物赠品待确认"
+  },
+  {
+   "code": "125849",
+   "desc": "VILLA DEL SUR PET SG 1650 X6",
+   "qty": 1,
+   "pu": "9.177,63",
+   "bonif": 15,
+   "subtotal": 9177.63
+  },
+  {
+   "code": "196775",
+   "desc": "VILLAVICENCIO PET SG 1500 X6",
+   "qty": 2,
+   "pu": "9.763,44",
+   "bonif": 15,
+   "subtotal": 19526.88
+  },
+  {
+   "code": "196778",
+   "desc": "VILLAVICENCIO PET CG 500 X12",
+   "qty": 1,
+   "pu": "12.106,66",
+   "bonif": 15,
+   "subtotal": 12106.66
+  },
+  {
+   "code": "196780",
+   "desc": "VILLAVICENCIO PET CG 1500 X6",
+   "qty": 3,
+   "pu": "10.153,97",
+   "bonif": 15,
+   "subtotal": 30461.91
+  }
+ ],
+ "excluir_de_productos": [
+  "000099",
+  "021071"
+ ],
+ "tipo_doc": "negro",
+ "schema_version": "1.6",
+ "doc_kind": "factura_presupuesto",
+ "purchase_eligible": false,
+ "supplier_id": "BEV_UNKNOWN_0001A",
+ "supplier": "饮料批发商（抬头未印）",
+ "taxes": [],
+ "ya_con_iva": false,
+ "tax_status": "sin_iva_discriminado",
+ "descuento_total": 0,
+ "neto": 201829.63,
+ "taxes_total": 0.0
+}

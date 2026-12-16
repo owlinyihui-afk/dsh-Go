@@ -1,0 +1,197 @@
+{
+ "numero": "00029026",
+ "fecha": "10/12/2026",
+ "tipo": "PRESUPUESTO",
+ "tipo_doc": "negro",
+ "total": 1817980.0,
+ "impuestos": [],
+ "lineas": [
+  {
+   "code": "01",
+   "desc": "TE DE HIERBAS ROJO",
+   "qty": 1.0,
+   "pu": "41000",
+   "bonif": 0,
+   "subtotal": 41000.0
+  },
+  {
+   "code": "02",
+   "desc": "PROMO 4 CREMOSOS BARRAZA",
+   "qty": 15.55,
+   "pu": "7600",
+   "bonif": 0,
+   "subtotal": 118180.0
+  },
+  {
+   "code": "03",
+   "desc": "PROMO 3 MUZZAS BARRAZA",
+   "qty": 18.0,
+   "pu": "10800",
+   "bonif": 0,
+   "subtotal": 194400.0
+  },
+  {
+   "code": "04",
+   "desc": "PROMO BONDIOLA LOS CALVOS X2",
+   "qty": 3.58,
+   "pu": "24000",
+   "bonif": 0,
+   "subtotal": 85920.0
+  },
+  {
+   "code": "05",
+   "desc": "PROMO 4 BARRAS TARANTELA",
+   "qty": 14.0,
+   "pu": "8300",
+   "bonif": 0,
+   "subtotal": 116200.0
+  },
+  {
+   "code": "06",
+   "desc": "PUNTA PORT SALUT",
+   "qty": 16.89,
+   "pu": "9000",
+   "bonif": 0,
+   "subtotal": 152010.0
+  },
+  {
+   "code": "07",
+   "desc": "42 JAMON",
+   "qty": 12.0,
+   "pu": "11200",
+   "bonif": 0,
+   "subtotal": 134400.0
+  },
+  {
+   "code": "08",
+   "desc": "42 NATURAL",
+   "qty": 13.12,
+   "pu": "15500",
+   "bonif": 0,
+   "subtotal": 203360.0
+  },
+  {
+   "code": "09",
+   "desc": "42 SALAME",
+   "qty": 3.55,
+   "pu": "16800",
+   "bonif": 0,
+   "subtotal": 59640.0
+  },
+  {
+   "code": "10",
+   "desc": "42 PANCETA",
+   "qty": 5.14,
+   "pu": "15500",
+   "bonif": 0,
+   "subtotal": 79670.0
+  },
+  {
+   "code": "11",
+   "desc": "42 CANTIMPALO",
+   "qty": 1.97,
+   "pu": "16800",
+   "bonif": 0,
+   "subtotal": 33096.0
+  },
+  {
+   "code": "12",
+   "desc": "42 BASTON",
+   "qty": 2.0,
+   "pu": "18500",
+   "bonif": 0,
+   "subtotal": 37000.0
+  },
+  {
+   "code": "13",
+   "desc": "42 SALAMINES FINO",
+   "qty": 2.2,
+   "pu": "18500",
+   "bonif": 0,
+   "subtotal": 40700.0
+  },
+  {
+   "code": "14",
+   "desc": "BARRAZA BARRA",
+   "qty": 10.4,
+   "pu": "9700",
+   "bonif": 0,
+   "subtotal": 100880.0
+  },
+  {
+   "code": "15",
+   "desc": "214 PALETA",
+   "qty": 21.6,
+   "pu": "9500",
+   "bonif": 0,
+   "subtotal": 205200.0
+  },
+  {
+   "code": "16",
+   "desc": "214 SALAMINES FINOS",
+   "qty": 2.38,
+   "pu": "19500",
+   "bonif": 0,
+   "subtotal": 46410.0
+  },
+  {
+   "code": "17",
+   "desc": "EMPERADOR ROQUEFORT",
+   "qty": 2.37,
+   "pu": "12200",
+   "bonif": 0,
+   "subtotal": 28914.0
+  },
+  {
+   "code": "18",
+   "desc": "CAYFAR CAJON MEMBRILLO",
+   "qty": 3.0,
+   "pu": "12300",
+   "bonif": 0,
+   "subtotal": 36900.0
+  },
+  {
+   "code": "19",
+   "desc": "CAYFAR CAJON BATATA",
+   "qty": 3.0,
+   "pu": "10500",
+   "bonif": 0,
+   "subtotal": 31500.0
+  },
+  {
+   "code": "20",
+   "desc": "CAYFAR CAJON CHOCOLATE",
+   "qty": 3.0,
+   "pu": "10500",
+   "bonif": 0,
+   "subtotal": 31500.0
+  },
+  {
+   "code": "21",
+   "desc": "PALADINI MINI",
+   "qty": 6.0,
+   "pu": "3100",
+   "bonif": 0,
+   "subtotal": 18600.0
+  },
+  {
+   "code": "22",
+   "desc": "PALADINI LEBER",
+   "qty": 10.0,
+   "pu": "2250",
+   "bonif": 0,
+   "subtotal": 22500.0
+  }
+ ],
+ "schema_version": "1.6",
+ "doc_kind": "presupuesto",
+ "purchase_eligible": false,
+ "supplier_id": "GUO_QUOTE",
+ "supplier": "报价单（无抬头）· GUO",
+ "taxes": [],
+ "ya_con_iva": false,
+ "tax_status": "sin_iva_discriminado",
+ "descuento_total": 0,
+ "neto": 1817980.0,
+ "taxes_total": 0.0
+}

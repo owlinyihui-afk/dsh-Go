@@ -1,0 +1,245 @@
+{
+ "numero": "INV-4361",
+ "fecha": "10/12/2026",
+ "tipo": "REMITO",
+ "total": 2270600.0,
+ "impuestos": [],
+ "lineas": [
+  {
+   "code": "L01",
+   "desc": "Mantecol Clasico 111gr x 40",
+   "qty": 200.0,
+   "pu": "1950.0000",
+   "bonif": 0,
+   "subtotal": 390000.0,
+   "caja": "5 箱 × 40 件",
+   "pu_caja": "78000.00"
+  },
+  {
+   "code": "L02",
+   "desc": "Mantecol Clasico 253gr x 36",
+   "qty": 36.0,
+   "pu": "4000.0000",
+   "bonif": 0,
+   "subtotal": 144000.0,
+   "caja": "1 箱 × 36 件",
+   "pu_caja": "144000.00"
+  },
+  {
+   "code": "L03",
+   "desc": "Mantecol Clasico 404gr x 24",
+   "qty": 24.0,
+   "pu": "5916.6667",
+   "bonif": 0,
+   "subtotal": 142000.0,
+   "caja": "1 箱 × 24 件",
+   "pu_caja": "142000.00"
+  },
+  {
+   "code": "L04",
+   "desc": "mantecol Lingote 500gr x 8",
+   "qty": 32.0,
+   "pu": "9500.0000",
+   "bonif": 0,
+   "subtotal": 304000.0,
+   "caja": "4 箱 × 8 件",
+   "pu_caja": "76000.00"
+  },
+  {
+   "code": "L05",
+   "desc": "Heroe Lavavajilla Limon 750ml x 15",
+   "qty": 15.0,
+   "pu": "1100.0000",
+   "bonif": 0,
+   "subtotal": 16500.0,
+   "caja": "1 箱 × 15 件",
+   "pu_caja": "16500.00"
+  },
+  {
+   "code": "L06",
+   "desc": "Inca Coctel 620g x 12",
+   "qty": 12.0,
+   "pu": "3800.0000",
+   "bonif": 0,
+   "subtotal": 45600.0,
+   "caja": "1 箱 × 12 件",
+   "pu_caja": "45600.00"
+  },
+  {
+   "code": "L07",
+   "desc": "Inca Durazno 820g x 12",
+   "qty": 36.0,
+   "pu": "3200.0000",
+   "bonif": 0,
+   "subtotal": 115200.0,
+   "caja": "3 箱 × 12 件",
+   "pu_caja": "38400.00"
+  },
+  {
+   "code": "L08",
+   "desc": "Inca Primavera 350g x 24",
+   "qty": 24.0,
+   "pu": "950.0000",
+   "bonif": 0,
+   "subtotal": 22800.0,
+   "caja": "1 箱 × 24 件",
+   "pu_caja": "22800.00"
+  },
+  {
+   "code": "L09",
+   "desc": "Morixe Aceite Girasol 900ml x 15",
+   "qty": 45.0,
+   "pu": "2700.0000",
+   "bonif": 0,
+   "subtotal": 121500.0,
+   "caja": "3 箱 × 15 件",
+   "pu_caja": "40500.00"
+  },
+  {
+   "code": "L10",
+   "desc": "Inca Choclo 350g x 24",
+   "qty": 24.0,
+   "pu": "1350.0000",
+   "bonif": 0,
+   "subtotal": 32400.0,
+   "caja": "1 箱 × 24 件",
+   "pu_caja": "32400.00"
+  },
+  {
+   "code": "L11",
+   "desc": "Inca Arvejas 350g x 24",
+   "qty": 120.0,
+   "pu": "480.0000",
+   "bonif": 0,
+   "subtotal": 57600.0,
+   "caja": "5 箱 × 24 件",
+   "pu_caja": "11520.00"
+  },
+  {
+   "code": "L12",
+   "desc": "Imperial Golden 710ml x 24",
+   "qty": 120.0,
+   "pu": "2500.0000",
+   "bonif": 0,
+   "subtotal": 300000.0,
+   "caja": "5 箱 × 24 件",
+   "pu_caja": "60000.00"
+  },
+  {
+   "code": "L13",
+   "desc": "Miller Genuine Draft 473ml x 24",
+   "qty": 48.0,
+   "pu": "1750.0000",
+   "bonif": 0,
+   "subtotal": 84000.0,
+   "caja": "2 箱 × 24 件",
+   "pu_caja": "42000.00"
+  },
+  {
+   "code": "L14",
+   "desc": "Baggio Multifruta 200ml x 18",
+   "qty": 18.0,
+   "pu": "500.0000",
+   "bonif": 0,
+   "subtotal": 9000.0,
+   "caja": "1 箱 × 18 件",
+   "pu_caja": "9000.00"
+  },
+  {
+   "code": "L15",
+   "desc": "Baggio Pera 200ml x 18",
+   "qty": 18.0,
+   "pu": "500.0000",
+   "bonif": 0,
+   "subtotal": 9000.0,
+   "caja": "1 箱 × 18 件",
+   "pu_caja": "9000.00"
+  },
+  {
+   "code": "L16",
+   "desc": "Uvita Rosado 1lt x 12",
+   "qty": 12.0,
+   "pu": "1200.0000",
+   "bonif": 0,
+   "subtotal": 14400.0,
+   "caja": "1 箱 × 12 件",
+   "pu_caja": "14400.00"
+  },
+  {
+   "code": "L17",
+   "desc": "Uvita Tinto 1lt x 12",
+   "qty": 12.0,
+   "pu": "1200.0000",
+   "bonif": 0,
+   "subtotal": 14400.0,
+   "caja": "1 箱 × 12 件",
+   "pu_caja": "14400.00"
+  },
+  {
+   "code": "L18",
+   "desc": "Baggio Manzana 1lt x 8",
+   "qty": 8.0,
+   "pu": "1500.0000",
+   "bonif": 0,
+   "subtotal": 12000.0,
+   "caja": "1 箱 × 8 件",
+   "pu_caja": "12000.00"
+  },
+  {
+   "code": "L19",
+   "desc": "Viñas de Balbo Tinto 1150ml x 6",
+   "qty": 48.0,
+   "pu": "2000.0000",
+   "bonif": 0,
+   "subtotal": 96000.0,
+   "caja": "8 箱 × 6 件",
+   "pu_caja": "12000.00"
+  },
+  {
+   "code": "L20",
+   "desc": "Lopez Champaña Extra Brut 750ml x 6",
+   "qty": 12.0,
+   "pu": "5800.0000",
+   "bonif": 0,
+   "subtotal": 69600.0,
+   "caja": "2 箱 × 6 件",
+   "pu_caja": "34800.00"
+  },
+  {
+   "code": "L21",
+   "desc": "Lopez Champaña Sucrée 750ml x 6",
+   "qty": 12.0,
+   "pu": "5800.0000",
+   "bonif": 0,
+   "subtotal": 69600.0,
+   "caja": "2 箱 × 6 件",
+   "pu_caja": "34800.00"
+  },
+  {
+   "code": "L22",
+   "desc": "Trumpeter Malbec 750ml x 6",
+   "qty": 30.0,
+   "pu": "6700.0000",
+   "bonif": 0,
+   "subtotal": 201000.0,
+   "caja": "5 箱 × 6 件",
+   "pu_caja": "40200.00"
+  }
+ ],
+ "nota": "票面 Cant=箱数、Precio=每箱价；对账按 qty=零售件数 × pu=每件净价 复原行金额",
+ "tipo_doc": "negro",
+ "cuit": "",
+ "cae": "",
+ "leyenda": "Documento no válido como factura",
+ "schema_version": "1.6",
+ "doc_kind": "remito",
+ "purchase_eligible": true,
+ "supplier_id": "MAJORISTA_LIN",
+ "supplier": "Mayorista Lin",
+ "taxes": [],
+ "ya_con_iva": false,
+ "tax_status": "sin_iva_discriminado",
+ "descuento_total": 0,
+ "neto": 2270600.0,
+ "taxes_total": 0.0
+}

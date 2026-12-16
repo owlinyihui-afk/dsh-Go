@@ -1,0 +1,77 @@
+{
+ "numero": "0010-00354550",
+ "fecha": "15/12/2026",
+ "tipo_doc": "blanco",
+ "tipo": "Factura A",
+ "total": 189580.97,
+ "neto": 148580.46,
+ "impuestos": [
+  {
+   "name": "Impuesto interno",
+   "monto": 5341.2
+  },
+  {
+   "name": "IVA 21%",
+   "monto": 31201.9
+  },
+  {
+   "name": "Percepción RG 5329 3%",
+   "monto": 4457.41
+  }
+ ],
+ "taxes": [
+  {
+   "name": "Impuesto interno",
+   "monto": 5341.2,
+   "tasa": 3.59
+  },
+  {
+   "name": "IVA 21%",
+   "monto": 31201.9,
+   "tasa": 21.0
+  },
+  {
+   "name": "Percepción RG 5329 3%",
+   "monto": 4457.41,
+   "tasa": 3.0
+  }
+ ],
+ "descuento_total": 0,
+ "schema_version": "1.6",
+ "doc_kind": "factura",
+ "purchase_eligible": true,
+ "supplier_id": "BAIRES_DIST",
+ "supplier": "Baires Distribuciones Sur S.A.（CUIT 30-71408987-7）",
+ "ya_con_iva": false,
+ "tax_status": "iva_discriminado",
+ "taxes_total": 41000.51,
+ "lineas": [
+  {
+   "code": "000133",
+   "desc": "GLACIAR AGUAS/G * X6 PET2000",
+   "qty": 10,
+   "pu": 7809.01,
+   "bonif": 0,
+   "subtotal": 78090.06
+  },
+  {
+   "code": "000132",
+   "desc": "GLACIAR AGUAS/G * X6 PET1500",
+   "qty": 10,
+   "pu": 7049.04,
+   "bonif": 0,
+   "subtotal": 70490.4
+  },
+  {
+   "code": "029649",
+   "desc": "STELLA ARTOIS CAN 4X4 710CC",
+   "qty": 1,
+   "pu": 0.0,
+   "bonif": 100,
+   "subtotal": 0.0
+  }
+ ],
+ "cuit": "30-71408987-7",
+ "cai": "52397220730748",
+ "obs": "Cliente AUT. XUENYUN LIN, COD CLIENTE 019228, VEN 041 ZONA 172, FLETERO CAMION 58；票面 SUBTOTAL 150,718.47 / BONIFICACION 空 / TOTAL NETO GRAVADO 148,580.46"
+}

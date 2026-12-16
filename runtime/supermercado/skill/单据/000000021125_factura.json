@@ -1,0 +1,110 @@
+{
+ "numero": "000000021125",
+ "fecha": "11/12/2026",
+ "tipo_doc": "negro",
+ "tipo": "Pedido 订单 · 黑单",
+ "supplier": "DM（Pedido 客户 CONSUMIDOR FINAL）",
+ "supplier_id": "DM_ORDER",
+ "total": 960384.9,
+ "neto": 960384.9,
+ "impuestos": [],
+ "taxes": [],
+ "descuento_total": 0,
+ "schema_version": "1.6",
+ "doc_kind": "pedido",
+ "purchase_eligible": false,
+ "ya_con_iva": false,
+ "tax_status": "sin_iva_discriminado",
+ "taxes_total": 0.0,
+ "obs": "Pedido 000000021125 · Fecha 11/12/2026 · Vendedor SANDRA TORCHIOI · Cliente Codigo 00006 CONSUMIDOR FINAL · Entrega RODRIGUEZ 878 E/BELGRANO Y GARZON MONTE GRANDE · Bultos entregados 49",
+ "lineas": [
+  {
+   "code": "CT101614",
+   "desc": "Pan dulce Bonafide chips choco 400g",
+   "qty": 18,
+   "pu": 3054.34,
+   "bonif": 0,
+   "subtotal": 54978.12
+  },
+  {
+   "code": "CT101766",
+   "desc": "Pan dulce Bonafide sin frutas 400g",
+   "qty": 6,
+   "pu": 2830.85,
+   "bonif": 0,
+   "subtotal": 16985.1
+  },
+  {
+   "code": "CT100915",
+   "desc": "Pan dulce Bonafide fruta 400g",
+   "qty": 18,
+   "pu": 2979.84,
+   "bonif": 0,
+   "subtotal": 53637.12
+  },
+  {
+   "code": "CT100914",
+   "desc": "Budin Bonafide limon 180g",
+   "qty": 12,
+   "pu": 1429.68,
+   "bonif": 0,
+   "subtotal": 17156.16
+  },
+  {
+   "code": "CT101613",
+   "desc": "Budin Bonafide vainilla 180g",
+   "qty": 24,
+   "pu": 1429.68,
+   "bonif": 0,
+   "subtotal": 34312.32
+  },
+  {
+   "code": "CT100200",
+   "desc": "Budin Bonafide frutas 180g",
+   "qty": 12,
+   "pu": 1429.68,
+   "bonif": 0,
+   "subtotal": 17156.16
+  },
+  {
+   "code": "CT102972",
+   "desc": "Pasas uva Bonafide cub/baño de leche 80g",
+   "qty": 60,
+   "pu": 1314.59,
+   "bonif": 0,
+   "subtotal": 78875.4
+  },
+  {
+   "code": "CT101620",
+   "desc": "Garrapiñada mani Bonafide 80g",
+   "qty": 72,
+   "pu": 556.79,
+   "bonif": 0,
+   "subtotal": 40088.88
+  },
+  {
+   "code": "CT101098",
+   "desc": "Ananá Fizz del Valle 710cc",
+   "qty": 180,
+   "pu": 2952.17,
+   "bonif": 0,
+   "subtotal": 531390.6
+  },
+  {
+   "code": "CT101492",
+   "desc": "Alfajor Guaymallen Oro negro 48g",
+   "qty": 24,
+   "pu": 481.69,
+   "bonif": 0,
+   "subtotal": 11560.56
+  },
+  {
+   "code": "CT101615",
+   "desc": "Almendras Vizzio 80g",
+   "qty": 48,
+   "pu": 2171.76,
+   "bonif": 0,
+   "subtotal": 104244.48
+  }
+ ]
+}

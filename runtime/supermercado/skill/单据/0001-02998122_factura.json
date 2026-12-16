@@ -1,0 +1,94 @@
+{
+ "numero": "0001-02998122",
+ "fecha": "10/12/2026",
+ "tipo_doc": "negro",
+ "tipo": "PRESUPUESTO（报价单，非发票）",
+ "total": 665214.06,
+ "impuestos": [],
+ "lineas": [
+  {
+   "code": "060639",
+   "desc": "Aqua Ives 6 x 2.25 Lt",
+   "qty": 30,
+   "pu": "1090.29",
+   "bonif": 0,
+   "subtotal": 32708.7,
+   "exempt": "票面 Bult/Unid 列混排，qty 已换成瓶数"
+  },
+  {
+   "code": "060648",
+   "desc": "Aqua Mineral Ives SPORT 12 x 750 ml",
+   "qty": 60,
+   "pu": "864.71",
+   "bonif": 0,
+   "subtotal": 51882.65,
+   "exempt": "票面 Bult/Unid 列混排，qty 已换成瓶数"
+  },
+  {
+   "code": "230502",
+   "desc": "Cvnar 6 x 750 cc",
+   "qty": 30,
+   "pu": "7482.30",
+   "bonif": 0,
+   "subtotal": 224468.9,
+   "exempt": "票面 Bult/Unid 列混排，qty 已换成瓶数"
+  },
+  {
+   "code": "230514",
+   "desc": "Cvnar High Proof 6 x 750 cc",
+   "qty": 30,
+   "pu": "8499.31",
+   "bonif": 0,
+   "subtotal": 254979.22,
+   "exempt": "票面 Bult/Unid 列混排，qty 已换成瓶数"
+  },
+  {
+   "code": "240204",
+   "desc": "BRIGHTON GIN 6x700",
+   "qty": 3,
+   "pu": "6629.16",
+   "bonif": 0,
+   "subtotal": 19887.48,
+   "exempt": "票面 Bult/Unid 列混排，qty 已换成瓶数"
+  },
+  {
+   "code": "240226",
+   "desc": "BRIGHTON TANGERINE 6X700",
+   "qty": 3,
+   "pu": "7292.09",
+   "bonif": 0,
+   "subtotal": 21876.27,
+   "exempt": "票面 Bult/Unid 列混排，qty 已换成瓶数"
+  },
+  {
+   "code": "240227",
+   "desc": "BRIGHTON PINK 6X700",
+   "qty": 3,
+   "pu": "7292.09",
+   "bonif": 0,
+   "subtotal": 21876.27,
+   "exempt": "票面 Bult/Unid 列混排，qty 已换成瓶数"
+  },
+  {
+   "code": "250035",
+   "desc": "HAVANA CLUB AÑEJO ESP 12x750",
+   "qty": 3,
+   "pu": "12511.53",
+   "bonif": 0,
+   "subtotal": 37534.58,
+   "exempt": "票面 Bult/Unid 列混排，qty 已换成瓶数"
+  }
+ ],
+ "obs": "票面 −15%/−21% 未进金额；老板手写 1000/1500/10000/2000/9500/10000/18000 未参与计算",
+ "schema_version": "1.6",
+ "doc_kind": "presupuesto",
+ "purchase_eligible": false,
+ "supplier_id": "BEV_UNKNOWN_0001B",
+ "supplier": "饮料/酒类批发商（PRESUPUESTO 0001 系列 · 抬头未印）",
+ "taxes": [],
+ "ya_con_iva": false,
+ "tax_status": "sin_iva_discriminado",
+ "descuento_total": 0,
+ "neto": 665214.07,
+ "taxes_total": 0.0
+}

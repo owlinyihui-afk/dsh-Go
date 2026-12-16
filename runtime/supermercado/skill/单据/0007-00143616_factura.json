@@ -1,0 +1,52 @@
+{
+ "numero": "0007-00143616",
+ "fecha": "14/12/2026",
+ "tipo_doc": "blanco",
+ "tipo": "Factura A（Mondelez 配送）",
+ "total": 64874.2,
+ "neto": 51899.36,
+ "impuestos": [
+  {
+   "name": "IVA 21%",
+   "monto": 10898.87
+  },
+  {
+   "name": "Percepción IIBB 4%",
+   "monto": 2075.97
+  }
+ ],
+ "taxes": [
+  {
+   "name": "IVA 21%",
+   "monto": 10898.87,
+   "tasa": 21.0
+  },
+  {
+   "name": "Percepción IIBB 4%",
+   "monto": 2075.97,
+   "tasa": 4.0
+  }
+ ],
+ "descuento_total": 0,
+ "schema_version": "1.6",
+ "doc_kind": "factura",
+ "purchase_eligible": true,
+ "supplier_id": "RUEDA_QUE_RUEDA",
+ "supplier": "Rueda Que Rueda SRL（Mondelez 配送 · CUIT 30-71159863-0）",
+ "ya_con_iva": false,
+ "tax_status": "iva_discriminado",
+ "taxes_total": 12974.84,
+ "lineas": [
+  {
+   "code": "2240",
+   "desc": "POLVO PARA HORNEAR 20 X 50G x1 un",
+   "qty": 2,
+   "pu": 25949.68,
+   "bonif": 0,
+   "subtotal": 51899.36
+  }
+ ],
+ "cuit": "30-71159863-0",
+ "cae": "86507785809830",
+ "obs": "Cliente (3252) LIN XUEYUN, CUIT 27-94263455-8；Pedido 771-TY, Reparto 50750, Zona 8"
+}

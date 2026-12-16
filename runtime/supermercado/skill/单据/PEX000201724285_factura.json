@@ -1,0 +1,154 @@
+{
+ "numero": "PEX000201724285",
+ "fecha": "12/12/2026",
+ "supplier": "PEDIDO",
+ "tipo_doc": "negro",
+ "total": 450982.71,
+ "impuestos": [],
+ "lineas": [
+  {
+   "code": "03223",
+   "desc": "L1-CASTELL-ac negra DP (100gr/200gr)",
+   "qty": 16,
+   "pu": 1315.89,
+   "bonif": 0,
+   "subtotal": 21054.27,
+   "exempt": "系统按未取整单价计金额，行合计 21054.27；票面 Precio Final 1315.89 取两位×16=21054.24（差 0.03）"
+  },
+  {
+   "code": "10322",
+   "desc": "L1-CASTELL-ac negra DP (180gr/300gr)",
+   "qty": 12,
+   "pu": 2154.33,
+   "bonif": 0,
+   "subtotal": 25851.97,
+   "exempt": "系统按未取整单价计金额，行合计 25851.97；票面 Precio Final 2154.33 取两位×12=25851.96（差 0.01）"
+  },
+  {
+   "code": "16209",
+   "desc": "L1-CASTELL-ac verde desc DP (150gr/300gr)",
+   "qty": 24,
+   "pu": 1472.16,
+   "bonif": 0,
+   "subtotal": 35331.9,
+   "exempt": "系统按未取整单价计金额，行合计 35331.90；票面 Precio Final 1472.16 取两位×24=35331.84（差 0.06）"
+  },
+  {
+   "code": "01330",
+   "desc": "L1-CASTELL-ac verde DP (100gr/200gr)",
+   "qty": 16,
+   "pu": 785.36,
+   "bonif": 0,
+   "subtotal": 12565.73,
+   "exempt": "系统按未取整单价计金额，行合计 12565.73；票面 Precio Final 785.36 取两位×16=12565.76（差 -0.03）"
+  },
+  {
+   "code": "01329",
+   "desc": "L1-CASTELL-ac verde DP (180gr/300gr)",
+   "qty": 12,
+   "pu": 1383.79,
+   "bonif": 0,
+   "subtotal": 16605.51,
+   "exempt": "系统按未取整单价计金额，行合计 16605.51；票面 Precio Final 1383.79 取两位×12=16605.48（差 0.03）"
+  },
+  {
+   "code": "14613",
+   "desc": "L1-CASTELL-ac verde rell DP (100gr/200gr)",
+   "qty": 16,
+   "pu": 1237.02,
+   "bonif": 0,
+   "subtotal": 19792.32
+  },
+  {
+   "code": "14612",
+   "desc": "L1-CASTELL-ac verde rell DP (180gr/300gr)",
+   "qty": 12,
+   "pu": 1993.62,
+   "bonif": 0,
+   "subtotal": 23923.38,
+   "exempt": "系统按未取整单价计金额，行合计 23923.38；票面 Precio Final 1993.62 取两位×12=23923.44（差 -0.06）"
+  },
+  {
+   "code": "16915",
+   "desc": "L1-CASTELL-ac verde rodajas DP (150gr/300gr)",
+   "qty": 12,
+   "pu": 1599.06,
+   "bonif": 0,
+   "subtotal": 19188.75,
+   "exempt": "系统按未取整单价计金额，行合计 19188.75；票面 Precio Final 1599.06 取两位×12=19188.72（差 0.03）"
+  },
+  {
+   "code": "99654",
+   "desc": "L1-FAINALIND-harina de garbanzos 200gr",
+   "qty": 16,
+   "pu": 1670.69,
+   "bonif": 0,
+   "subtotal": 26731.12,
+   "exempt": "系统按未取整单价计金额，行合计 26731.12；票面 Precio Final 1670.69 取两位×16=26731.04（差 0.08）"
+  },
+  {
+   "code": "03505",
+   "desc": "L1-GRIMALDI-nidos N 1 al huevo 500gr",
+   "qty": 12,
+   "pu": 2034.86,
+   "bonif": 0,
+   "subtotal": 24418.28,
+   "exempt": "系统按未取整单价计金额，行合计 24418.28；票面 Precio Final 2034.86 取两位×12=24418.32（差 -0.04）"
+  },
+  {
+   "code": "57000",
+   "desc": "L1-NISSIN-ramen pollo 85gr",
+   "qty": 30,
+   "pu": 1095.89,
+   "bonif": 0,
+   "subtotal": 32876.62,
+   "exempt": "系统按未取整单价计金额，行合计 32876.62；票面 Precio Final 1095.89 取两位×30=32876.70（差 -0.08）"
+  },
+  {
+   "code": "89128",
+   "desc": "L1-P.A.N -harina de maiz amarillo 1K",
+   "qty": 20,
+   "pu": 2643.59,
+   "bonif": 0,
+   "subtotal": 52871.71,
+   "exempt": "系统按未取整单价计金额，行合计 52871.71；票面 Precio Final 2643.59 取两位×20=52871.80（差 -0.09）"
+  },
+  {
+   "code": "89701",
+   "desc": "L1-Robinson Crusoe-salmon e/ace/agua e/trozos 105g",
+   "qty": 10,
+   "pu": 6155.43,
+   "bonif": 0,
+   "subtotal": 61554.35,
+   "exempt": "系统按未取整单价计金额，行合计 61554.35；票面 Precio Final 6155.43 取两位×10=61554.30（差 0.05）"
+  },
+  {
+   "code": "89700",
+   "desc": "L1-Robinson Crusoe-salmon nat e/trozos 105g",
+   "qty": 5,
+   "pu": 6155.43,
+   "bonif": 0,
+   "subtotal": 30777.17,
+   "exempt": "系统按未取整单价计金额，行合计 30777.17；票面 Precio Final 6155.43 取两位×5=30777.15（差 0.02）"
+  },
+  {
+   "code": "89703",
+   "desc": "L1-Robinson Crusoe-tentac jibia aceite oliva 105g",
+   "qty": 10,
+   "pu": 4743.96,
+   "bonif": 0,
+   "subtotal": 47439.64,
+   "exempt": "系统按未取整单价计金额，行合计 47439.64；票面 Precio Final 4743.96 取两位×10=47439.60（差 0.04）"
+  }
+ ],
+ "schema_version": "1.6",
+ "doc_kind": "pedido",
+ "purchase_eligible": false,
+ "supplier_id": "PEX_DELIVERY",
+ "taxes": [],
+ "ya_con_iva": false,
+ "tax_status": "sin_iva_discriminado",
+ "descuento_total": 0,
+ "neto": 450982.72,
+ "taxes_total": 0.0
+}

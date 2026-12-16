@@ -1,0 +1,112 @@
+{
+ "numero": "00124916",
+ "fecha": "09/12/2026",
+ "tipo_doc": "negro",
+ "tipo": "NOTA DE PEDIDO（订单，非发票）",
+ "total": 310365.0,
+ "impuestos": [],
+ "lineas": [
+  {
+   "code": "",
+   "desc": "CUNNINGTON COLA 2¼",
+   "qty": 30,
+   "pu": "1.567,50",
+   "bonif": 5,
+   "subtotal": 47025,
+   "exempt": "票面 CANTIDAD 为箱数，qty 已换为瓶数"
+  },
+  {
+   "code": "",
+   "desc": "CUNNINGTON LIMA 2¼",
+   "qty": 30,
+   "pu": "1.567,50",
+   "bonif": 5,
+   "subtotal": 47025,
+   "exempt": "票面 CANTIDAD 为箱数，qty 已换为瓶数"
+  },
+  {
+   "code": "",
+   "desc": "CUNNINGTON TONICA 2¼",
+   "qty": 30,
+   "pu": "1.567,50",
+   "bonif": 5,
+   "subtotal": 47025,
+   "exempt": "票面 CANTIDAD 为箱数，qty 已换为瓶数"
+  },
+  {
+   "code": "",
+   "desc": "CUNNINGTON POMELO 2¼",
+   "qty": 18,
+   "pu": "1.567,50",
+   "bonif": 5,
+   "subtotal": 28215,
+   "exempt": "票面 CANTIDAD 为箱数，qty 已换为瓶数"
+  },
+  {
+   "code": "",
+   "desc": "CUNNINGTON NARANJA 2¼",
+   "qty": 6,
+   "pu": "1.567,50",
+   "bonif": 5,
+   "subtotal": 9405,
+   "exempt": "票面 CANTIDAD 为箱数，qty 已换为瓶数"
+  },
+  {
+   "code": "",
+   "desc": "CUNNINGTON COLA LIGHT 2¼",
+   "qty": 30,
+   "pu": "1.567,50",
+   "bonif": 5,
+   "subtotal": 47025,
+   "exempt": "票面 CANTIDAD 为箱数，qty 已换为瓶数"
+  },
+  {
+   "code": "",
+   "desc": "CUNNINGTON LIMA LIGHT 2¼",
+   "qty": 30,
+   "pu": "1.567,50",
+   "bonif": 5,
+   "subtotal": 47025,
+   "exempt": "票面 CANTIDAD 为箱数，qty 已换为瓶数"
+  },
+  {
+   "code": "",
+   "desc": "CUNNINGTON POM.LIGHT 2¼",
+   "qty": 12,
+   "pu": "1.567,50",
+   "bonif": 5,
+   "subtotal": 18810,
+   "exempt": "票面 CANTIDAD 为箱数，qty 已换为瓶数"
+  },
+  {
+   "code": "",
+   "desc": "CUNNINGTON TON.LIGHT 2¼",
+   "qty": 6,
+   "pu": "1.567,50",
+   "bonif": 5,
+   "subtotal": 9405,
+   "exempt": "票面 CANTIDAD 为箱数，qty 已换为瓶数"
+  },
+  {
+   "code": "",
+   "desc": "CUNNINGTON NAR.LIGHT 2¼",
+   "qty": 6,
+   "pu": "1.567,50",
+   "bonif": 5,
+   "subtotal": 9405,
+   "exempt": "票面 CANTIDAD 为箱数，qty 已换为瓶数"
+  }
+ ],
+ "obs": "票面 CANTIDAD 5.00 = 5 箱 × 6 瓶；BONIF 5% 已进金额（9.900→9.405/箱）",
+ "schema_version": "1.6",
+ "doc_kind": "nota_pedido",
+ "purchase_eligible": false,
+ "supplier_id": "CUNNINGHAM",
+ "supplier": "Cunningham 饮料（NOTA DE PEDIDO · 抬头未印）",
+ "taxes": [],
+ "ya_con_iva": false,
+ "tax_status": "sin_iva_discriminado",
+ "descuento_total": 0,
+ "neto": 310365.0,
+ "taxes_total": 0.0
+}

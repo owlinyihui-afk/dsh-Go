@@ -1,0 +1,65 @@
+[
+ {
+  "file": "01_30380_milka.jpg",
+  "terms": [
+   "milka oreo 45"
+  ],
+  "want": "Chocolate Milka Oreo 45 G"
+ },
+ {
+  "file": "02_30118_beldent_frutilla.jpg",
+  "terms": [
+   "beldent confitados frutilla"
+  ],
+  "want": "Beldent Confitados Frutilla"
+ },
+ {
+  "file": "03_30394_clight_frambuesa.jpg",
+  "terms": [
+   "clight caramelos frambuesa"
+  ],
+  "want": "Caramelos Clight Frambuesa"
+ },
+ {
+  "file": "04_30338_royal_postre.jpg",
+  "terms": [
+   "royal postre vainilla 75"
+  ],
+  "want": "Postre Royal Vainilla 75 G"
+ },
+ {
+  "file": "05_30335_royal_gelatina.jpg",
+  "terms": [
+   "royal gelatina sin sabor"
+  ],
+  "want": "Gelatina Royal Sin Sabor"
+ },
+ {
+  "file": "06_30371_royal_tang.jpg",
+  "terms": [
+   "royal gelatina tang"
+  ],
+  "want": "Gelatina Royal Tang"
+ },
+ {
+  "file": "07_8064_paseo.jpg",
+  "terms": [
+   "paseo crackers 300"
+  ],
+  "want": "Galletitas Paseo Crackers 300 G"
+ },
+ {
+  "file": "08_1964_arroz.jpg",
+  "terms": [
+   "dos hermanos arroz 1 kg"
+  ],
+  "want": "Arroz Dos Hermanos 1 Kg"
+ },
+ {
+  "file": "09_12525_molinos.jpg",
+  "terms": [
+   "molinos ala arroz integral 500"
+  ],
+  "want": "Arroz Molinos Ala Integral 500 G"
+ }
+]

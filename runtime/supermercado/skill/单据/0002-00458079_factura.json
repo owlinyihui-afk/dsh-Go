@@ -1,0 +1,58 @@
+{
+ "numero": "0002-00458079",
+ "fecha": "15/12/2026",
+ "tipo": "Presupuesto",
+ "tipo_doc": "negro",
+ "leyenda": "PRESUPUESTO（报价单，非发票）",
+ "proveedor": "402 Guillermo Bazan（Monte Grande，抬头/供应商税号未印）",
+ "cliente": "012279-XUEYUN LIN · Gral. Rodríguez 878, Monte Grande",
+ "cuit": "",
+ "cae": "",
+ "observaciones": "Partido Esteban Echeverría；Localidad Monte Grande；Vendedor 402 Guillermo Bazan；CUIT 27-94263455-8 为票面客户栏；IVA: Responsable Inscripto（客户栏）；Condición de Venta: CONTADO MP；无大写 A、无 CAE、无供应商 CUIT/税分项",
+ "neto": 288444.18,
+ "total": 288444.18,
+ "impuestos": [],
+ "taxes": [],
+ "descuento_total": 0,
+ "lineas": [
+  {
+   "code": "3559",
+   "desc": "JW DOUBLE BLACK 6X750",
+   "qty": 2,
+   "pu": 57544.64,
+   "bonif": 0,
+   "dto_impreso": 0,
+   "subtotal": 115089.28,
+   "nota": "票面 BULT/UxB 换算 2 件；DTO 0% 未进小计，按行小计÷件数计成本"
+  },
+  {
+   "code": "3596",
+   "desc": "SMIRNOFF ICE TROPICAL LATA 4X6X473",
+   "qty": 24,
+   "pu": 2379.45,
+   "bonif": 0,
+   "dto_impreso": 3,
+   "subtotal": 57106.72,
+   "nota": "票面 BULT/UxB 换算 24 件；DTO 3% 未进小计，按行小计÷件数计成本"
+  },
+  {
+   "code": "3597",
+   "desc": "SMIRNOFF EMOTION F. RASPBERRY 6X700",
+   "qty": 12,
+   "pu": 9687.35,
+   "bonif": 0,
+   "dto_impreso": 0,
+   "subtotal": 116248.18,
+   "nota": "票面 BULT/UxB 换算 12 件；DTO 0% 未进小计，按行小计÷件数计成本"
+  }
+ ],
+ "schema_version": "1.6",
+ "doc_kind": "presupuesto",
+ "purchase_eligible": false,
+ "supplier_id": "MONTEGRANDE",
+ "supplier": "Monte Grande（Esteban Echeverría）",
+ "ya_con_iva": false,
+ "tax_status": "sin_iva_discriminado",
+ "taxes_total": 0.0,
+ "obs": "PRESUPUESTO 15/12/2026 · 402 Guillermo Bazan · 客户 LIN XUEYUN · DTO 列未进小计"
+}

@@ -1,0 +1,59 @@
+{
+ "numero": "0001-00093328",
+ "fecha": "14/12/2026",
+ "tipo_doc": "blanco",
+ "tipo": "Factura A",
+ "total": 75739.07,
+ "neto": 62594.28,
+ "impuestos": [
+  {
+   "name": "IVA 21%",
+   "monto": 13144.79
+  }
+ ],
+ "taxes": [
+  {
+   "name": "IVA 21%",
+   "monto": 13144.79,
+   "tasa": 21.0
+  }
+ ],
+ "descuento_total": 0,
+ "schema_version": "1.6",
+ "doc_kind": "factura",
+ "purchase_eligible": true,
+ "supplier_id": "RC_DOS",
+ "supplier": "Distribuidora RC DOS S.R.L（CUIT 30-71731850-8）",
+ "ya_con_iva": false,
+ "tax_status": "iva_discriminado",
+ "taxes_total": 13144.79,
+ "lineas": [
+  {
+   "code": "88358",
+   "desc": "CANARIAS YERBA SUAVE X500GR X20U",
+   "qty": 10,
+   "pu": 4350.0,
+   "bonif": 0,
+   "subtotal": 43499.98
+  },
+  {
+   "code": "16090022",
+   "desc": "ALGABO GEL POMO X200 HUMEDO AMAR X12U",
+   "qty": 6,
+   "pu": 1775.99,
+   "bonif": 0,
+   "subtotal": 10655.95
+  },
+  {
+   "code": "315875",
+   "desc": "DOREE GEL FIJ PROLONGADA POMO X180G X12",
+   "qty": 6,
+   "pu": 1406.39,
+   "bonif": 0,
+   "subtotal": 8438.35
+  }
+ ],
+ "cuit": "30-71731850-8",
+ "cae": "86507868154809",
+ "obs": "Cliente LIN XUEYUN (4007), CUIT 27-94263455-8；CONDICION DE VENTA 1 DIAS FECHA DE FACTURA"
+}

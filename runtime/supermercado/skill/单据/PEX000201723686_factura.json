@@ -1,0 +1,72 @@
+{
+ "numero": "PEX000201723686",
+ "fecha": "12/12/2026",
+ "supplier": "PEDIDO",
+ "tipo_doc": "negro",
+ "total": 183986.02,
+ "impuestos": [],
+ "lineas": [
+  {
+   "code": "99196",
+   "desc": "L2-LA BANDA-garbanzos secos remojados 350gr",
+   "qty": 12,
+   "pu": 956.79,
+   "bonif": 0,
+   "subtotal": 11481.48
+  },
+  {
+   "code": "99197",
+   "desc": "L2-LA BANDA-lentejas 350gr",
+   "qty": 18,
+   "pu": 1017.55,
+   "bonif": 0,
+   "subtotal": 18315.87,
+   "exempt": "系统按未取整单价计金额，行合计 18315.87；票面 Precio Final 1017.55 取两位×18=18315.90（差 -0.03）"
+  },
+  {
+   "code": "99199",
+   "desc": "L2-LA BANDA-porotos pallares 350gr",
+   "qty": 12,
+   "pu": 1382.75,
+   "bonif": 0,
+   "subtotal": 16593.0
+  },
+  {
+   "code": "99329",
+   "desc": "L2-LA BANDA-remolacha rebanadas 350gr",
+   "qty": 12,
+   "pu": 1247.52,
+   "bonif": 0,
+   "subtotal": 14970.29,
+   "exempt": "系统按未取整单价计金额，行合计 14970.29；票面 Precio Final 1247.52 取两位×12=14970.24（差 0.05）"
+  },
+  {
+   "code": "12155",
+   "desc": "L2-NUCETE-ac verde desc DP 8 (150gr/300gr)",
+   "qty": 80,
+   "pu": 1384.77,
+   "bonif": 0,
+   "subtotal": 110781.23,
+   "exempt": "系统按未取整单价计金额，行合计 110781.23；票面 Precio Final 1384.77 取两位×80=110781.60（差 -0.37）"
+  },
+  {
+   "code": "12154",
+   "desc": "L2-NUCETE-ac verde rodaja DP 8 (150gr/300gr)",
+   "qty": 8,
+   "pu": 1480.52,
+   "bonif": 0,
+   "subtotal": 11844.14,
+   "exempt": "系统按未取整单价计金额，行合计 11844.14；票面 Precio Final 1480.52 取两位×8=11844.16（差 -0.02）"
+  }
+ ],
+ "schema_version": "1.6",
+ "doc_kind": "pedido",
+ "purchase_eligible": false,
+ "supplier_id": "PEX_DELIVERY",
+ "taxes": [],
+ "ya_con_iva": false,
+ "tax_status": "sin_iva_discriminado",
+ "descuento_total": 0,
+ "neto": 183986.01,
+ "taxes_total": 0.0
+}

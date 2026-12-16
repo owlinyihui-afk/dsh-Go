@@ -1,0 +1,29 @@
+{
+ "numero": "PEX000201723463",
+ "fecha": "12/12/2026",
+ "supplier": "PEDIDO",
+ "tipo_doc": "negro",
+ "total": 92735.34,
+ "impuestos": [],
+ "lineas": [
+  {
+   "code": "11820",
+   "desc": "L1-BON MASE-pionono 200g",
+   "qty": 50,
+   "pu": 1854.71,
+   "bonif": 0,
+   "subtotal": 92735.34,
+   "exempt": "系统按未取整单价计金额，行合计 92735.34；票面 Precio Final 1854.71 取两位×50=92735.50（差 -0.16）"
+  }
+ ],
+ "schema_version": "1.6",
+ "doc_kind": "pedido",
+ "purchase_eligible": false,
+ "supplier_id": "PEX_DELIVERY",
+ "taxes": [],
+ "ya_con_iva": false,
+ "tax_status": "sin_iva_discriminado",
+ "descuento_total": 0,
+ "neto": 92735.34,
+ "taxes_total": 0.0
+}

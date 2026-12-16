@@ -1,0 +1,29 @@
+supplier_id,display_name,status,notes
+TUFARO,Tufaro S.A.,active,CUIL/CUIT 30-70863131-3；Factura A；IVA 21%
+BORATI,Borati S.A.,active,CUIT 30-71192517-8；IVA 21% + Percep. IIBB 4%
+LUVIK,LUVIK,legacy,0005-00018804；原件缺失，成本按旧 1.21 口径
+PEHUENIA,PEHUENIA,legacy,0003-00205880；原件缺失
+MORELLI,Panadería Morelli,active,CUIT 20-20645746-6；Factura A
+SINERGIA,Coop. de Trab. Sinergia,legacy,0007-00082472；原件缺失；历史成本 1.21
+GRANIX,ALIMENTOS GRANIX,active,CUIT 30-50097401-6；IVA 21% + IIBB 4% + Percep. IVA 3% = 28%
+CARREFOUR,Carrefour Argentina,active,CUIT 30-68731043-4；零售 Factura B；票面价含 IVA
+CIGARRITOS_SUR,Cigarrillos Sur,active,Recibo 现金收据；黑单
+CUNNINGHAM,Cunningham 饮料,active,Nota de Pedido；订单，参考价
+MAJORISTA_LIN,Mayorista Lin,active,Remito INV-4361；送货单
+CONURBANO,CONURBANO (2),reference,Presupuesto；无 CUIT/CAE
+FARGO,Fargo / Lactal / Bimbo / Takis（抬头未印）,unconfirmed,Lista de precios；价目单
+MONTEGRANDE,Monte Grande（Esteban Echeverría）,reference,Presupuesto 0001-00017551
+GUO_QUOTE,报价单（无抬头）· Vendedor GUO,reference,Presupuesto 00029026
+BEV_UNKNOWN_0001A,饮料批发商（抬头未印）· 0001-01310802,unconfirmed,Factura-Presupuesto；暂不进采购历史
+BEV_UNKNOWN_0001B,饮料/酒类批发商（抬头未印）· 0001-02998122,unconfirmed,Presupuesto 报价
+BEV_UNKNOWN_P0003,饮料批发商（抬头未印）· P0003 系列,unconfirmed,FAC.PRES 送货/预报价；暂不进采购历史
+PEX_DELIVERY,PEDIDO 配送订单（6 张合）,reference,Pedido；订单
+LA_SERENISIMA,La Serenísima 系,rule,供应商名称命中即未含税优先 1.28
+RUEDA_QUE_RUEDA,Rueda Que Rueda SRL,active,CUIT 30-71159863-0；Factura A；IVA 21% + Percep IIBB 4% = 25%
+RC_DOS,Distribuidora RC DOS S.R.L,active,CUIT 30-71731850-8；Factura A；IVA 21%
+BAIRES_DIST,Baires Distribuciones Sur S.A.,active,CUIT 30-71408987-7；Factura A；IVA 21% + Imp. interno + Percep RG5329 3% = 27.59%
+EL_TANQUE,Centro de Distribución El Tanque,unconfirmed,CUIT 23-36648393-4；Remito mercadería en tránsito；待确认
+UNKNOWN_000150759,批发商（抬头未印）· 票号 0001-00050759,unconfirmed,配送单；无抬头/CUIT/CAE；待确认
+UNKNOWN_REPARTO_109528,配送单（抬头未印 · Reparto 109528）,unconfirmed,Reparto 配送单；无抬头/CUIT/CAE；待确认
+DM_ORDER,DM（Pedido 订单）,reference,Pedido 000000021125；客户 CONSUMIDOR FINAL；无 CUIT/CAE；订单
+DAIRY_UNKNOWN_00203250,乳品批发商（抬头未印）· 00203250,unconfirmed,Presupuesto 乳制品；无供应商抬头/CUIT/CAE；待确认

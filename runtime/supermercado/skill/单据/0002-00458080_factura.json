@@ -1,0 +1,138 @@
+{
+ "numero": "0002-00458080",
+ "fecha": "15/12/2026",
+ "tipo": "Presupuesto",
+ "tipo_doc": "negro",
+ "leyenda": "PRESUPUESTO（报价单，非发票）",
+ "proveedor": "402 Guillermo Bazan（Monte Grande，抬头/供应商税号未印）",
+ "cliente": "012279-XUEYUN LIN · Gral. Rodríguez 878, Monte Grande",
+ "cuit": "",
+ "cae": "",
+ "observaciones": "Partido Esteban Echeverría；Localidad Monte Grande；Vendedor 402 Guillermo Bazan；CUIT 27-94263455-8 为票面客户栏；IVA: Responsable Inscripto（客户栏）；Condición de Venta: CONTADO MP；无大写 A、无 CAE、无供应商 CUIT/税分项",
+ "neto": 315479.14,
+ "total": 315479.11,
+ "impuestos": [],
+ "taxes": [],
+ "descuento_total": 0,
+ "lineas": [
+  {
+   "code": "3261",
+   "desc": "DON DAVID CHARDONNAY 6X750",
+   "qty": 6,
+   "pu": 6532.13,
+   "bonif": 0,
+   "dto_impreso": 8,
+   "subtotal": 39192.79,
+   "nota": "票面 BULT/UxB 换算 6 件；DTO 8% 未进小计，按行小计÷件数计成本"
+  },
+  {
+   "code": "3335",
+   "desc": "LOS INTOCABLES CAB.SAUV 6X750",
+   "qty": 6,
+   "pu": 7828.53,
+   "bonif": 0,
+   "dto_impreso": 8,
+   "subtotal": 46971.19,
+   "nota": "票面 BULT/UxB 换算 6 件；DTO 8% 未进小计，按行小计÷件数计成本"
+  },
+  {
+   "code": "3205",
+   "desc": "LOS ARBOLES SEL MALBEC 6X750",
+   "qty": 6,
+   "pu": 3977.86,
+   "bonif": 0,
+   "dto_impreso": 8,
+   "subtotal": 23867.19,
+   "nota": "票面 BULT/UxB 换算 6 件；DTO 8% 未进小计，按行小计÷件数计成本"
+  },
+  {
+   "code": "3202",
+   "desc": "LOS ARBOLES SEL CABERNET 6X750",
+   "qty": 6,
+   "pu": 3977.86,
+   "bonif": 0,
+   "dto_impreso": 8,
+   "subtotal": 23867.19,
+   "nota": "票面 BULT/UxB 换算 6 件；DTO 8% 未进小计，按行小计÷件数计成本"
+  },
+  {
+   "code": "3235",
+   "desc": "DADA FMORAS N72 6X750",
+   "qty": 6,
+   "pu": 4876.72,
+   "bonif": 0,
+   "dto_impreso": 8,
+   "subtotal": 29260.32,
+   "nota": "票面 BULT/UxB 换算 6 件；DTO 8% 未进小计，按行小计÷件数计成本"
+  },
+  {
+   "code": "3238",
+   "desc": "DADA ART CABERNET 6X750",
+   "qty": 6,
+   "pu": 4876.72,
+   "bonif": 0,
+   "dto_impreso": 8,
+   "subtotal": 29260.32,
+   "nota": "票面 BULT/UxB 换算 6 件；DTO 8% 未进小计，按行小计÷件数计成本"
+  },
+  {
+   "code": "3265",
+   "desc": "FOND CAVE MALBEC 6X750",
+   "qty": 6,
+   "pu": 6342.65,
+   "bonif": 0,
+   "dto_impreso": 8,
+   "subtotal": 38055.91,
+   "nota": "票面 BULT/UxB 换算 6 件；DTO 8% 未进小计，按行小计÷件数计成本"
+  },
+  {
+   "code": "3292",
+   "desc": "TRAPICHE ALARIS D.COSECHA TINTO 6X750",
+   "qty": 6,
+   "pu": 3571.89,
+   "bonif": 0,
+   "dto_impreso": 8,
+   "subtotal": 21431.36,
+   "nota": "票面 BULT/UxB 换算 6 件；DTO 8% 未进小计，按行小计÷件数计成本"
+  },
+  {
+   "code": "3178",
+   "desc": "TRAPICHE ALARIS CABSAUV 6X750",
+   "qty": 6,
+   "pu": 3571.89,
+   "bonif": 0,
+   "dto_impreso": 8,
+   "subtotal": 21431.36,
+   "nota": "票面 BULT/UxB 换算 6 件；DTO 8% 未进小计，按行小计÷件数计成本"
+  },
+  {
+   "code": "3201",
+   "desc": "F.LAS MORAS ROSADO 6X750",
+   "qty": 6,
+   "pu": 3451.69,
+   "bonif": 0,
+   "dto_impreso": 8,
+   "subtotal": 20710.15,
+   "nota": "票面 BULT/UxB 换算 6 件；DTO 8% 未进小计，按行小计÷件数计成本"
+  },
+  {
+   "code": "3181",
+   "desc": "TRAPICHE ALARIS MALBEC 6X750",
+   "qty": 6,
+   "pu": 3571.89,
+   "bonif": 0,
+   "dto_impreso": 8,
+   "subtotal": 21431.36,
+   "nota": "票面 BULT/UxB 换算 6 件；DTO 8% 未进小计，按行小计÷件数计成本"
+  }
+ ],
+ "schema_version": "1.6",
+ "doc_kind": "presupuesto",
+ "purchase_eligible": false,
+ "supplier_id": "MONTEGRANDE",
+ "supplier": "Monte Grande（Esteban Echeverría）",
+ "ya_con_iva": false,
+ "tax_status": "sin_iva_discriminado",
+ "taxes_total": 0.0,
+ "obs": "PRESUPUESTO 15/12/2026 · 402 Guillermo Bazan · 客户 LIN XUEYUN · DTO 列未进小计"
+}

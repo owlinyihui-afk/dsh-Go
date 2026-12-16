@@ -1,0 +1,96 @@
+{
+ "numero": "0001-00017551",
+ "fecha": "12/12/2026",
+ "tipo": "Presupuesto",
+ "leyenda": "PRESUPUESTO（报价单，非发票）",
+ "proveedor": "Monte Grande（Av. E. Santamarina 775, Esteban Echeverría, CP 1842, Buenos Aires）",
+ "cliente": "YAN CHUMLINO · RODRIGUEZ 877, Monte Grande",
+ "cuit": "",
+ "cae": "",
+ "observaciones": "Condicion IVA: Consumidor Final；CUIT 20-95408452-4 为客户栏票面，不是供应商税号；Nota: CAMBIO ART 22001 X 7；Entrega RODRIGUEZ 877",
+ "neto": 136709.87,
+ "total": 136709.88,
+ "impuestos": [],
+ "lineas": [
+  {
+   "code": "21676",
+   "desc": "HZON XL 30 x2 X 125G",
+   "qty": 10,
+   "pu": 5108.11,
+   "desc_pct": 10,
+   "subtotal": 51081.07,
+   "exempt": "报价单 Desc=10% 为标注：行小计÷件数=5,108.107≈印面单价，折扣已含在金额内；10×5,108.11=51,081.10 与票面差 0.03 系印面单价四舍五入"
+  },
+  {
+   "code": "516008",
+   "desc": "HAMB. SWIFT TIPO CASERA",
+   "qty": 12,
+   "pu": 5062.38,
+   "bonif": 15,
+   "subtotal": 60748.56
+  },
+  {
+   "code": "22001",
+   "desc": "SALCHICHAS SWIFT*6",
+   "qty": 7,
+   "pu": 0.0,
+   "bonif": 100,
+   "subtotal": 0.0,
+   "nota": "CAMBIO ART 22001 X 7（换货）"
+  },
+  {
+   "code": "512",
+   "desc": "YOGUR FRUTILLA FIRME x180gr MILKAUT",
+   "qty": 3,
+   "pu": 1532.83,
+   "bonif": 0,
+   "subtotal": 4598.48,
+   "exempt": "3×1,532.83=4,598.49 与票面 4,598.48 差 0.01（印面单价四舍五入）"
+  },
+  {
+   "code": "298",
+   "desc": "YOGUR ENT FRUT ONE X 120gr MILKAUT",
+   "qty": 4,
+   "pu": 1023.02,
+   "bonif": 0,
+   "subtotal": 4092.07,
+   "exempt": "4×1,023.02=4,092.08 与票面 4,092.07 差 0.01（印面单价四舍五入）"
+  },
+  {
+   "code": "8672",
+   "desc": "YOG BAT ZERO FRUTILLA X180G MK",
+   "qty": 3,
+   "pu": 1428.61,
+   "bonif": 0,
+   "subtotal": 4285.83
+  },
+  {
+   "code": "8673",
+   "desc": "YOG BAT ZERO VAINILLA X180G MK",
+   "qty": 3,
+   "pu": 1428.61,
+   "bonif": 0,
+   "subtotal": 4285.83
+  },
+  {
+   "code": "8753",
+   "desc": "YOG BBB ZERO VAINILLA X900G MK",
+   "qty": 3,
+   "pu": 2539.34,
+   "bonif": 0,
+   "subtotal": 7618.03,
+   "exempt": "3×2,539.34=7,618.02 与票面 7,618.03 差 0.01（印面单价四舍五入）"
+  }
+ ],
+ "schema_version": "1.6",
+ "doc_kind": "presupuesto",
+ "purchase_eligible": false,
+ "supplier_id": "MONTEGRANDE",
+ "supplier": "Monte Grande（Esteban Echeverría）",
+ "taxes": [],
+ "tipo_doc": "negro",
+ "ya_con_iva": false,
+ "tax_status": "sin_iva_discriminado",
+ "descuento_total": 0,
+ "taxes_total": 0.0
+}

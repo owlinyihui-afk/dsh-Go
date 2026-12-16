@@ -1,0 +1,135 @@
+{
+ "numero": "0001-00014030",
+ "fecha": "12/12/2026",
+ "tipo_doc": "negro",
+ "tipo": "REMITO MERCADERÍA EN TRÁNSITO（送货单，非发票）",
+ "total": 606242.0,
+ "neto": 606242.0,
+ "impuestos": [],
+ "taxes": [],
+ "descuento_total": 0,
+ "schema_version": "1.6",
+ "doc_kind": "remito",
+ "purchase_eligible": false,
+ "supplier_id": "EL_TANQUE",
+ "supplier": "Centro de Distribución El Tanque（de Pastor Agustina Noel · CUIT 23-36648393-4）",
+ "ya_con_iva": false,
+ "tax_status": "sin_iva_discriminado",
+ "taxes_total": 0.0,
+ "lineas": [
+  {
+   "code": "",
+   "desc": "MAIZ BLANCO ELIO 10x400.",
+   "qty": 1,
+   "pu": 15183.0,
+   "bonif": 0,
+   "subtotal": 15183.0
+  },
+  {
+   "code": "",
+   "desc": "MAIZ COLORADO ELIO 10x400",
+   "qty": 1,
+   "pu": 8345.0,
+   "bonif": 0,
+   "subtotal": 8345.0
+  },
+  {
+   "code": "",
+   "desc": "LENTEJON ELIO 20 X 400 *****iva 10.5",
+   "qty": 1,
+   "pu": 29670.0,
+   "bonif": 0,
+   "subtotal": 29670.0
+  },
+  {
+   "code": "",
+   "desc": "POROTO ALUBIA ELIO 10x500 *****iva 10.5",
+   "qty": 1,
+   "pu": 15565.0,
+   "bonif": 0,
+   "subtotal": 15565.0
+  },
+  {
+   "code": "",
+   "desc": "POROTO PALLARE ELIO 10x400 *****iva 10.5",
+   "qty": 1,
+   "pu": 34538.0,
+   "bonif": 0,
+   "subtotal": 34538.0
+  },
+  {
+   "code": "",
+   "desc": "POROTO SOJA ELIO 10x500. *****iva 10.5",
+   "qty": 1,
+   "pu": 7800.0,
+   "bonif": 0,
+   "subtotal": 7800.0
+  },
+  {
+   "code": "",
+   "desc": "CABALLA en ACEITE x 24",
+   "qty": 1,
+   "pu": 113342.4,
+   "bonif": 0,
+   "subtotal": 113342.4
+  },
+  {
+   "code": "",
+   "desc": "CABALLA al NATURAL x 24",
+   "qty": 1,
+   "pu": 113342.4,
+   "bonif": 0,
+   "subtotal": 113342.4
+  },
+  {
+   "code": "",
+   "desc": "CABALLA A/C.S/SAL X6",
+   "qty": 2,
+   "pu": 28335.6,
+   "bonif": 0,
+   "subtotal": 56671.2
+  },
+  {
+   "code": "",
+   "desc": "CABALLA NAT.S/SAL X6",
+   "qty": 2,
+   "pu": 28335.6,
+   "bonif": 0,
+   "subtotal": 56671.2
+  },
+  {
+   "code": "",
+   "desc": "SARDINA PUGLISI x 6un",
+   "qty": 2,
+   "pu": 20204.4,
+   "bonif": 0,
+   "subtotal": 40408.8
+  },
+  {
+   "code": "",
+   "desc": "MERLUZA EN ACEITE x 6un.",
+   "qty": 3,
+   "pu": 19095.6,
+   "bonif": 0,
+   "subtotal": 57286.8
+  },
+  {
+   "code": "",
+   "desc": "MERLUZA AL NATURAL x 6un.",
+   "qty": 2,
+   "pu": 19095.6,
+   "bonif": 0,
+   "subtotal": 38191.2
+  },
+  {
+   "code": "",
+   "desc": "MONEDA DOBLE 5X1",
+   "qty": 2,
+   "pu": 9613.5,
+   "bonif": 0,
+   "subtotal": 19227.0
+  }
+ ],
+ "cuit": "23-36648393-4",
+ "obs": "原印「DOCUMENTO NO VALIDO COMO FACTURA」；Señores 1285 LUNA, Gral. Rodriguez N° 874, Monte Grande；Consumidor Final CUIT 20-95408452-4；CONTADO/EFECTIVO"
+}

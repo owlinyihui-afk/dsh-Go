@@ -1,0 +1,135 @@
+{
+ "numero": "0004-00000925",
+ "fecha": "12/12/2026",
+ "tipo_doc": "blanco",
+ "tipo": "FACTURA A Electrónica",
+ "total": 307019.65,
+ "impuestos": [
+  {
+   "name": "IVA 21%",
+   "monto": 53284.4
+  }
+ ],
+ "lineas": [
+  {
+   "code": "",
+   "desc": "BUDIN ArtesCARROT CA",
+   "qty": -5,
+   "pu": "4145.00",
+   "bonif": 0,
+   "subtotal": -20725.0
+  },
+  {
+   "code": "",
+   "desc": "PAN BLANCO GRANDE x5",
+   "qty": 10,
+   "pu": "2656.20",
+   "bonif": 0,
+   "subtotal": 26561.98
+  },
+  {
+   "code": "",
+   "desc": "PAN CHICO 400G BIM",
+   "qty": 5,
+   "pu": "1947.93",
+   "bonif": 0,
+   "subtotal": 9739.67
+  },
+  {
+   "code": "",
+   "desc": "P Bco Artesano 500g",
+   "qty": 9,
+   "pu": "4190.91",
+   "bonif": 0,
+   "subtotal": 37718.18
+  },
+  {
+   "code": "",
+   "desc": "pan integral x 420g",
+   "qty": 3,
+   "pu": "2124.79",
+   "bonif": 0,
+   "subtotal": 6374.38
+  },
+  {
+   "code": "",
+   "desc": "PAN OROWEAT SEMILLAS",
+   "qty": 8,
+   "pu": "4780.99",
+   "bonif": 0,
+   "subtotal": 38247.93
+  },
+  {
+   "code": "",
+   "desc": "PAN HAMB ARTESANA 24",
+   "qty": 8,
+   "pu": "2301.65",
+   "bonif": 0,
+   "subtotal": 18413.22
+  },
+  {
+   "code": "",
+   "desc": "PAN PANCHOS ARTESANO",
+   "qty": 2,
+   "pu": "2301.65",
+   "bonif": 0,
+   "subtotal": 4603.3
+  },
+  {
+   "code": "",
+   "desc": "Pan hamb Papa Art x",
+   "qty": 6,
+   "pu": "2538.02",
+   "bonif": 0,
+   "subtotal": 15228.1
+  },
+  {
+   "code": "",
+   "desc": "RAPIDITAS CLASICAS x",
+   "qty": 32,
+   "pu": "1770.25",
+   "bonif": 0,
+   "subtotal": 56647.9,
+   "exempt": "印面单价四舍五入（1770.25 ≈ 1770.2469/件）"
+  },
+  {
+   "code": "",
+   "desc": "Salmas Horneadas 5p",
+   "qty": 10,
+   "pu": "2066.12",
+   "bonif": 0,
+   "subtotal": 20661.15,
+   "exempt": "印面单价四舍五入（2066.12 ≈ 2066.1150/件）"
+  },
+  {
+   "code": "",
+   "desc": "Pan Dulce S/Fruta 35",
+   "qty": 12,
+   "pu": "3355.37",
+   "bonif": 0,
+   "subtotal": 40264.45
+  }
+ ],
+ "neto": 253735.26,
+ "obs": "第 10、11 行印面单价四舍五入，按行金额反除得精确单价",
+ "schema_version": "1.6",
+ "doc_kind": "factura",
+ "purchase_eligible": true,
+ "supplier_id": "MORELLI",
+ "supplier": "Panadería Morelli（Javier Morelli · CUIT 20-20645746-6）",
+ "taxes": [
+  {
+   "name": "IVA 21%",
+   "monto": 53284.4,
+   "tasa": 21.0
+  }
+ ],
+ "cuit": "20-20645746-6",
+ "cae": "86507524689221",
+ "cae_venc": "",
+ "evidence_source": "suppliers.md + 记录 bar（CUIT/CAE 为已有档案抄录）",
+ "ya_con_iva": false,
+ "tax_status": "iva_discriminado",
+ "descuento_total": 0,
+ "taxes_total": 53284.4
+}

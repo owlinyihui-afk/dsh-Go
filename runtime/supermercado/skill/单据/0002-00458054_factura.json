@@ -1,0 +1,68 @@
+{
+ "numero": "0002-00458054",
+ "fecha": "15/12/2026",
+ "tipo": "Presupuesto",
+ "tipo_doc": "negro",
+ "leyenda": "PRESUPUESTO（报价单，非发票）",
+ "proveedor": "011 VENTA MAY LP（Monte Grande，抬头/供应商税号未印）",
+ "cliente": "012279-XUEYUN LIN · Gral. Rodríguez 878, Monte Grande",
+ "cuit": "",
+ "cae": "",
+ "observaciones": "Partido Esteban Echeverría；Localidad Monte Grande；Vendedor 011 VENTA MAY LP；CUIT 27-94263455-8 为票面客户栏；IVA: Responsable Inscripto（客户栏）；Condición de Venta: CONTADO MP；无大写 A、无 CAE、无供应商 CUIT/税分项",
+ "neto": 0.11,
+ "total": 0.11,
+ "impuestos": [],
+ "taxes": [],
+ "descuento_total": 0,
+ "lineas": [
+  {
+   "code": "871",
+   "desc": "COD CONTEO 1 AASS",
+   "qty": 1,
+   "pu": 0.11,
+   "bonif": 0,
+   "dto_impreso": 10,
+   "subtotal": 0.11,
+   "nota": "票面 BULT/UxB 换算 1 件；DTO 10% 未进小计，按行小计÷件数计成本"
+  },
+  {
+   "code": "3195",
+   "desc": "F.LAS MORAS MALBEC 6X750",
+   "qty": 24,
+   "pu": 0.0,
+   "bonif": 0,
+   "dto_impreso": 100,
+   "subtotal": 0.0,
+   "nota": "票面 BULT/UxB 换算 24 件；DTO 100% 未进小计，按行小计÷件数计成本"
+  },
+  {
+   "code": "3212",
+   "desc": "ELEMENTOS MALBEC 6X750",
+   "qty": 24,
+   "pu": 0.0,
+   "bonif": 0,
+   "dto_impreso": 100,
+   "subtotal": 0.0,
+   "nota": "票面 BULT/UxB 换算 24 件；DTO 100% 未进小计，按行小计÷件数计成本"
+  },
+  {
+   "code": "3164",
+   "desc": "FRIZZE EVOL BLUE NEW 6X1000",
+   "qty": 6,
+   "pu": 0.0,
+   "bonif": 0,
+   "dto_impreso": 100,
+   "subtotal": 0.0,
+   "nota": "票面 BULT/UxB 换算 6 件；DTO 100% 未进小计，按行小计÷件数计成本"
+  }
+ ],
+ "schema_version": "1.6",
+ "doc_kind": "presupuesto",
+ "purchase_eligible": false,
+ "supplier_id": "MONTEGRANDE",
+ "supplier": "Monte Grande（Esteban Echeverría）",
+ "ya_con_iva": false,
+ "tax_status": "sin_iva_discriminado",
+ "taxes_total": 0.0,
+ "obs": "PRESUPUESTO 15/12/2026 · 011 VENTA MAY LP · 客户 LIN XUEYUN · DTO 列未进小计"
+}

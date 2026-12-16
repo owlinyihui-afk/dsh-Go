@@ -1,0 +1,80 @@
+[
+ {
+  "file": "01_10415_donuts.jpg",
+  "terms": [
+   "galletita donuts leche 78"
+  ],
+  "want": "Galletitas Chocolate Donuts Con Leche 78 G"
+ },
+ {
+  "file": "02_18888_cosmico.jpg",
+  "terms": [
+   "yerba cosmico 500"
+  ],
+  "want": "Yerba Mate Cósmico 500 G"
+ },
+ {
+  "file": "03_51081_ladysoft_nocturna.jpg",
+  "terms": [
+   "toallitas ladysoft nocturna"
+  ],
+  "want": "Toallitas Nocturna Soft 8 Un Ladysoft"
+ },
+ {
+  "file": "04_51083_ladysoft_normal.jpg",
+  "terms": [
+   "toallitas ladysoft normal protect"
+  ],
+  "want": "Toallitas Normal Protect 8 Un Ladysoft"
+ },
+ {
+  "file": "05_100040_union_bcp.jpg",
+  "terms": [
+   "(老板实拍裁剪)"
+  ],
+  "want": "UNIÓN suave liviana bajo contenido de polvo 500g 蓝黄叶纹包装",
+  "source": "用户照片 /sdcard/超市/图片/05_100040_union_bcp_原图.jpg"
+ },
+ {
+  "file": "06_220381_barbacoa.jpg",
+  "terms": [
+   "salsa barbacoa natura 500"
+  ],
+  "want": "Salsa Barbacoa Natura 500 G"
+ },
+ {
+  "file": "07_220527_mostaza500.jpg",
+  "terms": [
+   "mostaza natura 500"
+  ],
+  "want": "Mostaza 500 Gr Natura"
+ },
+ {
+  "file": "08_220530_mostaza250.jpg",
+  "terms": [
+   "mostaza natura 250"
+  ],
+  "want": "Mostaza Natura 250 Gr"
+ },
+ {
+  "file": "09_250038_autobrillo450.jpg",
+  "terms": [
+   "autobrillo doypack 450"
+  ],
+  "want": "Autobrillo Incoloro Doy Pack Ceramicol 450 Ml"
+ },
+ {
+  "file": "10_250039_autobrillo750.jpg",
+  "terms": [
+   "autobrillo ceramic 750"
+  ],
+  "want": "Autobrillo Ceramicol Incoloro 750ml"
+ },
+ {
+  "file": "11_250040_autobrillo_rojo.jpg",
+  "terms": [
+   "autobrillo rojo 750"
+  ],
+  "want": "Autobrillo Ceramicol Rojo 750ml"
+ }
+]

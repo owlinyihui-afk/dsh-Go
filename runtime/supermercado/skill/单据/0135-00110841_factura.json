@@ -1,0 +1,83 @@
+{
+ "numero": "0135-00110841",
+ "fecha": "10/12/2026",
+ "tipo": "PRESUPUESTO",
+ "tipo_doc": "negro",
+ "proveedor": "CONURBANO (2)",
+ "cliente": "709090-YAN CHUNLING",
+ "cuit_cliente": "20-95408452-4",
+ "cuit": "",
+ "cae": "",
+ "cond_venta": "CONTADO",
+ "vendedor": "065",
+ "rep": "PD09",
+ "total": "161.261,53",
+ "impuestos": [],
+ "lineas": [
+  {
+   "code": "50085",
+   "desc": "POETT HUELLITAS DE FRESCURA 900ML",
+   "qty": 12,
+   "pu": "1.343,85",
+   "bonif": 0,
+   "subtotal": "16.126,15",
+   "exempt": "印面单价 1.343,85 为四舍五入值（真值 1.343,846），12×真值=16.126,15 与票面一致"
+  },
+  {
+   "code": "34324",
+   "desc": "POETT LIQUIDO FLORES PRIMAVERA 12X900",
+   "qty": 24,
+   "pu": "1.343,85",
+   "bonif": 0,
+   "subtotal": "32.252,30",
+   "exempt": "同上，24×真值=32.252,30"
+  },
+  {
+   "code": "34320",
+   "desc": "POETT LIQUIDO LAVANDA 12X900ML",
+   "qty": 12,
+   "pu": "1.343,85",
+   "bonif": 0,
+   "subtotal": "16.126,15",
+   "exempt": "同上"
+  },
+  {
+   "code": "34336",
+   "desc": "POETT LIQUIDO ALGODON 12X900ML",
+   "qty": 12,
+   "pu": "1.343,85",
+   "bonif": 0,
+   "subtotal": "16.126,15",
+   "exempt": "同上"
+  },
+  {
+   "code": "36001",
+   "desc": "POETT LIQUIDO FRESCURA 12X900ML",
+   "qty": 36,
+   "pu": "1.343,85",
+   "bonif": 0,
+   "subtotal": "48.378,45",
+   "exempt": "同上，36×真值=48.378,45"
+  },
+  {
+   "code": "34338",
+   "desc": "POETT LIQUIDO MUSICA PRIMAVERA 12X900ML",
+   "qty": 24,
+   "pu": "1.343,85",
+   "bonif": 0,
+   "subtotal": "32.252,30",
+   "exempt": "同上"
+  }
+ ],
+ "schema_version": "1.6",
+ "doc_kind": "presupuesto",
+ "purchase_eligible": false,
+ "supplier_id": "CONURBANO",
+ "supplier": "CONURBANO (2) · 报价单",
+ "taxes": [],
+ "ya_con_iva": false,
+ "tax_status": "sin_iva_discriminado",
+ "descuento_total": 0,
+ "neto": 161261.5,
+ "taxes_total": 0.0
+}

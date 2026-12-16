@@ -1,0 +1,107 @@
+{
+ "supplier": "Baires Distribuciones Sur S.A.（CUIT 30-71408987-7）",
+ "tipo": "Factura A",
+ "numero": "0010-00354550",
+ "fecha": "15/12/2026",
+ "tipo_doc": "blanco",
+ "status": "对账一致",
+ "items_count": 3,
+ "units": 136,
+ "neto": 148580.46,
+ "iva_pct": 27.59481966875052,
+ "iva_monto": 41000.51,
+ "total": 189580.97,
+ "costo": 189580.97,
+ "venta": 288000.0,
+ "margen": "34.17%",
+ "img_dir": "/sdcard/超市/图片",
+ "bar": "白单（0010-00354550 · CUIT 30-71408987-7 · CAI 52397220730748）→ 票面税费合计 27.59% → 净成本 ×1.2759，普通 ×1.50",
+ "footer": [
+  "2 商品行 + 1 赠品行 · 净额 148,580.46 + 内部税 5,341.20 + IVA 21% 31,201.90 + Percep. RG5329 3% 4,457.41 = 189,580.97",
+  "票面 SUBTOTAL 150,718.47 与行合计 148,580.46 差 2,138.01（票面另有 BONIFICACIÓN 栏），以行金额为准",
+  "票面 Bon% 40% 未进行金额（PU 7,809.01 即折后价），不重复扣；Imp. int 5,341.20 为印面内部税",
+  "按老板口径 票面全部税费合计 27.59% 已进成本"
+ ],
+ "items": [
+  {
+   "code": "000133",
+   "cn": "Glaciar 无气矿泉水 2L",
+   "es": "GLACIAR AGUAS/G * X6 PET2000",
+   "spec": "2 L · 6 瓶/箱",
+   "qty": 60,
+   "unit": "瓶",
+   "cost": 1301.501,
+   "iva": 27.59481966875052,
+   "margen": 50,
+   "price": 2500.0,
+   "cu": "",
+   "cat": "normal",
+   "img": "e32a25354ff904ba_01_000133.jpg",
+   "box": 78090.06
+  },
+  {
+   "code": "000132",
+   "cn": "Glaciar 无气矿泉水 1.5L",
+   "es": "GLACIAR AGUAS/G * X6 PET1500",
+   "spec": "1.5 L · 6 瓶/箱",
+   "qty": 60,
+   "unit": "瓶",
+   "cost": 1174.84,
+   "iva": 27.59481966875052,
+   "margen": 50,
+   "price": 2300.0,
+   "cu": "",
+   "cat": "normal",
+   "img": "d553e5907fd43d11_02_000132.jpg",
+   "box": 70490.4
+  },
+  {
+   "code": "029649",
+   "cn": "Stella Artois 啤酒 710ml 罐装（赠品）",
+   "es": "STELLA ARTOIS CAN 4X4 710CC",
+   "spec": "710 ml · 16 罐/箱（4×4）· 100% 折扣赠品",
+   "qty": 16,
+   "unit": "罐",
+   "cost": 0,
+   "iva": 27.59481966875052,
+   "margen": 50,
+   "price": 0,
+   "cu": "",
+   "cat": "normal",
+   "img": "d2c9c5da7a7d7a0d_03_029649.jpg",
+   "box": 0.0
+  }
+ ],
+ "schema_version": "1.6",
+ "doc_kind": "factura",
+ "purchase_eligible": true,
+ "supplier_id": "BAIRES_DIST",
+ "taxes": [
+  {
+   "name": "Impuesto interno",
+   "monto": 5341.2,
+   "tasa": 3.59
+  },
+  {
+   "name": "IVA 21%",
+   "monto": 31201.9,
+   "tasa": 21.0
+  },
+  {
+   "name": "Percepción RG 5329 3%",
+   "monto": 4457.41,
+   "tasa": 3.0
+  }
+ ],
+ "ya_con_iva": false,
+ "factor_coste": 1.2759481966875053,
+ "factor_override": "",
+ "iva_legal_pct": 21,
+ "tax_status": "iva_discriminado",
+ "descuento_total": 0,
+ "tasa_costo_pct": 27.59481966875052,
+ "taxes_total": 41000.51,
+ "neto_productos": 148580.46,
+ "tipo_doc_evidence": "verified",
+ "report_at": "2026-12-15T12:37:13-03:00"
+}

@@ -1,0 +1,19 @@
+自检通过。用法：python3 reglas.py 成本 类别 [--iva 21] [--proveedor 名字] [--detalle]
+类别: normal toallita cigarro lacteo helado congelado
+0001-01310802.json 0
+0001-02998122.json 0
+00029026.json 0
+0004-00000925.json 0
+00053827.json 0
+00053911.json 0
+00124916.json 0
+00241624.json 0
+0135-00110839.json 0
+0135-00110841.json 0
+0652-00139036.json 0
+26-200-001141.json 0
+INV-4361.json 0
+LISTA-FARGO-1212.json 0
+MG-0001-00017551.json 0
+P0003-01374348.json 0
+PEX1212-6单.json 0

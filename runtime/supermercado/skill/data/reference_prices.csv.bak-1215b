@@ -1,0 +1,144 @@
+fecha,numero,proveedor,supplier_id,doc_kind,code,cn,es,qty,costo,price,cat,purchase_eligible,record
+12/12/2026,0001-01310802,饮料批发商（抬头未印）,BEV_UNKNOWN_0001A,factura_presupuesto,012511,Colón Selecto 甜红葡萄酒,COLON SELECTO TINTO DUL-ARG-MI-VNR7,6,6153.07,9200,normal,false,单据/0001-01310802.json
+12/12/2026,0001-01310802,饮料批发商（抬头未印）,BEV_UNKNOWN_0001A,factura_presupuesto,012549,Colón Selecto 蜜桃甜酒,COLON SELECTO DULCE DURAZNO,6,6153.07,9200,normal,false,单据/0001-01310802.json
+12/12/2026,0001-01310802,饮料批发商（抬头未印）,BEV_UNKNOWN_0001A,factura_presupuesto,022567,Warsteiner 啤酒 1L 回瓶装,WARSTEINER RET 1000 X12,12,4551.78,6800,normal,false,单据/0001-01310802.json
+12/12/2026,0001-01310802,饮料批发商（抬头未印）,BEV_UNKNOWN_0001A,factura_presupuesto,125849,Villa del Sur 无气矿泉水 1.65L,VILLA DEL SUR PET SG 1650 X6,6,1529.6,2300,normal,false,单据/0001-01310802.json
+12/12/2026,0001-01310802,饮料批发商（抬头未印）,BEV_UNKNOWN_0001A,factura_presupuesto,196775,Villavicencio 无气矿泉水 1.5L,VILLAVICENCIO PET SG 1500 X6,12,1627.24,2500,normal,false,单据/0001-01310802.json
+12/12/2026,0001-01310802,饮料批发商（抬头未印）,BEV_UNKNOWN_0001A,factura_presupuesto,196778,Villavicencio 气泡矿泉水 500ml,VILLAVICENCIO PET CG 500 X12,12,1008.89,1500,normal,false,单据/0001-01310802.json
+12/12/2026,0001-01310802,饮料批发商（抬头未印）,BEV_UNKNOWN_0001A,factura_presupuesto,196780,Villavicencio 气泡矿泉水 1.5L,VILLAVICENCIO PET CG 1500 X6,18,1692.33,2500,normal,false,单据/0001-01310802.json
+10/12/2026,0001-02998122,饮料/酒类批发商（PRESUPUESTO 0001 系列 · 抬头未印）,BEV_UNKNOWN_0001B,presupuesto,060639,Aqua Ives 矿泉水 2.25L,Aqua Ives 6 x 2.25 Lt,30,1090.29,1600.0,normal,false,单据/0001-02998122.json
+10/12/2026,0001-02998122,饮料/酒类批发商（PRESUPUESTO 0001 系列 · 抬头未印）,BEV_UNKNOWN_0001B,presupuesto,060648,Aqua Ives Sport 矿泉水 750ml,Aqua Mineral Ives SPORT 12 x 750 ml,60,864.71,1300.0,normal,false,单据/0001-02998122.json
+10/12/2026,0001-02998122,饮料/酒类批发商（PRESUPUESTO 0001 系列 · 抬头未印）,BEV_UNKNOWN_0001B,presupuesto,230502,Cvnar 伏特加 750ml,Cvnar 6 x 750 cc,30,7482.3,11200.0,normal,false,单据/0001-02998122.json
+10/12/2026,0001-02998122,饮料/酒类批发商（PRESUPUESTO 0001 系列 · 抬头未印）,BEV_UNKNOWN_0001B,presupuesto,230514,Cvnar High Proof 高度伏特加 750ml,Cvnar High Proof 6 x 750 cc,30,8499.31,12800.0,normal,false,单据/0001-02998122.json
+10/12/2026,0001-02998122,饮料/酒类批发商（PRESUPUESTO 0001 系列 · 抬头未印）,BEV_UNKNOWN_0001B,presupuesto,240204,Brighton 金酒 700ml,BRIGHTON GIN 6x700,3,6629.16,10000.0,normal,false,单据/0001-02998122.json
+10/12/2026,0001-02998122,饮料/酒类批发商（PRESUPUESTO 0001 系列 · 抬头未印）,BEV_UNKNOWN_0001B,presupuesto,240226,Brighton 橘子金酒 700ml,BRIGHTON TANGERINE 6X700,3,7292.09,10900.0,normal,false,单据/0001-02998122.json
+10/12/2026,0001-02998122,饮料/酒类批发商（PRESUPUESTO 0001 系列 · 抬头未印）,BEV_UNKNOWN_0001B,presupuesto,240227,Brighton Pink 金酒 700ml,BRIGHTON PINK 6X700,3,7292.09,10900.0,normal,false,单据/0001-02998122.json
+10/12/2026,0001-02998122,饮料/酒类批发商（PRESUPUESTO 0001 系列 · 抬头未印）,BEV_UNKNOWN_0001B,presupuesto,250035,Havana Club Añejo Especial 朗姆酒 750ml,HAVANA CLUB AÑEJO ESP 12x750,3,12511.53,18800.0,normal,false,单据/0001-02998122.json
+10/12/2026,00029026,报价单（无抬头）· GUO,GUO_QUOTE,presupuesto,01,红色草本茶（Rooibos 类）,TE DE HIERBAS ROJO,1.0,41000.0,61500,normal,false,单据/00029026.json
+10/12/2026,00029026,报价单（无抬头）· GUO,GUO_QUOTE,presupuesto,02,Barraza 奶油奶酪 4件促销,PROMO 4 CREMOSOS BARRAZA,15.55,7600.0,10700,lacteo,false,单据/00029026.json
+10/12/2026,00029026,报价单（无抬头）· GUO,GUO_QUOTE,presupuesto,03,Barraza 马苏里拉 3件促销,PROMO 3 MUZZAS BARRAZA,18.0,10800.0,15100,lacteo,false,单据/00029026.json
+10/12/2026,00029026,报价单（无抬头）· GUO,GUO_QUOTE,presupuesto,04,Los Calvos 猪颈肉腌肉 2件促销,PROMO BONDIOLA LOS CALVOS X2,3.58,24000.0,36000,normal,false,单据/00029026.json
+10/12/2026,00029026,报价单（无抬头）· GUO,GUO_QUOTE,presupuesto,05,Tarantela 长条萨拉米 4条促销,PROMO 4 BARRAS TARANTELA,14.0,8300.0,12500,normal,false,单据/00029026.json
+10/12/2026,00029026,报价单（无抬头）· GUO,GUO_QUOTE,presupuesto,06,Port Salut 奶酪切块,PUNTA PORT SALUT,16.89,9000.0,12600,lacteo,false,单据/00029026.json
+10/12/2026,00029026,报价单（无抬头）· GUO,GUO_QUOTE,presupuesto,07,42 熟火腿,42 JAMON,12.0,11200.0,16800,normal,false,单据/00029026.json
+10/12/2026,00029026,报价单（无抬头）· GUO,GUO_QUOTE,presupuesto,08,42 天然火腿,42 NATURAL,13.12,15500.0,23300,normal,false,单据/00029026.json
+10/12/2026,00029026,报价单（无抬头）· GUO,GUO_QUOTE,presupuesto,09,42 萨拉米,42 SALAME,3.55,16800.0,25200,normal,false,单据/00029026.json
+10/12/2026,00029026,报价单（无抬头）· GUO,GUO_QUOTE,presupuesto,10,42 五花腌肉（培根）,42 PANCETA,5.14,15500.0,23300,normal,false,单据/00029026.json
+10/12/2026,00029026,报价单（无抬头）· GUO,GUO_QUOTE,presupuesto,11,42 坎廷帕洛萨拉米,42 CANTIMPALO,1.97,16800.0,25200,normal,false,单据/00029026.json
+10/12/2026,00029026,报价单（无抬头）· GUO,GUO_QUOTE,presupuesto,12,42 棒状萨拉米,42 BASTON,2.0,18500.0,27800,normal,false,单据/00029026.json
+10/12/2026,00029026,报价单（无抬头）· GUO,GUO_QUOTE,presupuesto,13,42 细萨拉米,42 SALAMINES FINO,2.2,18500.0,27800,normal,false,单据/00029026.json
+10/12/2026,00029026,报价单（无抬头）· GUO,GUO_QUOTE,presupuesto,14,Barraza 奶酪长条（整条）,BARRAZA BARRA,10.4,9700.0,13600,lacteo,false,单据/00029026.json
+10/12/2026,00029026,报价单（无抬头）· GUO,GUO_QUOTE,presupuesto,15,214 肩肉火腿,214 PALETA,21.6,9500.0,14300,normal,false,单据/00029026.json
+10/12/2026,00029026,报价单（无抬头）· GUO,GUO_QUOTE,presupuesto,16,214 细萨拉米,214 SALAMINES FINOS,2.38,19500.0,29300,normal,false,单据/00029026.json
+10/12/2026,00029026,报价单（无抬头）· GUO,GUO_QUOTE,presupuesto,17,Emperador 洛克福蓝纹奶酪,EMPERADOR ROQUEFORT,2.37,12200.0,17100,lacteo,false,单据/00029026.json
+10/12/2026,00029026,报价单（无抬头）· GUO,GUO_QUOTE,presupuesto,18,Cayfar 木梨糕（整箱）,CAYFAR CAJON MEMBRILLO,3.0,12300.0,18500,normal,false,单据/00029026.json
+10/12/2026,00029026,报价单（无抬头）· GUO,GUO_QUOTE,presupuesto,19,Cayfar 红薯糕（整箱）,CAYFAR CAJON BATATA,3.0,10500.0,15800,normal,false,单据/00029026.json
+10/12/2026,00029026,报价单（无抬头）· GUO,GUO_QUOTE,presupuesto,20,Cayfar 巧克力糕（整箱）,CAYFAR CAJON CHOCOLATE,3.0,10500.0,15800,normal,false,单据/00029026.json
+10/12/2026,00029026,报价单（无抬头）· GUO,GUO_QUOTE,presupuesto,21,Paladini 迷你腌肉,PALADINI MINI,6.0,3100.0,4700,normal,false,单据/00029026.json
+10/12/2026,00029026,报价单（无抬头）· GUO,GUO_QUOTE,presupuesto,22,Paladini 肝酱肠,PALADINI LEBER,10.0,2250.0,3400,normal,false,单据/00029026.json
+09/12/2026,00124916,Cunningham 饮料（NOTA DE PEDIDO · 抬头未印）,CUNNINGHAM,nota_pedido,,Cunningham 可乐 2.25L,CUNNINGTON COLA 2¼,30,1567.5,2400.0,normal,false,单据/00124916.json
+09/12/2026,00124916,Cunningham 饮料（NOTA DE PEDIDO · 抬头未印）,CUNNINGHAM,nota_pedido,,Cunningham 青柠汽水 2.25L,CUNNINGTON LIMA 2¼,30,1567.5,2400.0,normal,false,单据/00124916.json
+09/12/2026,00124916,Cunningham 饮料（NOTA DE PEDIDO · 抬头未印）,CUNNINGHAM,nota_pedido,,Cunningham 汤力水 2.25L,CUNNINGTON TONICA 2¼,30,1567.5,2400.0,normal,false,单据/00124916.json
+09/12/2026,00124916,Cunningham 饮料（NOTA DE PEDIDO · 抬头未印）,CUNNINGHAM,nota_pedido,,Cunningham 西柚汽水 2.25L,CUNNINGTON POMELO 2¼,18,1567.5,2400.0,normal,false,单据/00124916.json
+09/12/2026,00124916,Cunningham 饮料（NOTA DE PEDIDO · 抬头未印）,CUNNINGHAM,nota_pedido,,Cunningham 橙味汽水 2.25L,CUNNINGTON NARANJA 2¼,6,1567.5,2400.0,normal,false,单据/00124916.json
+09/12/2026,00124916,Cunningham 饮料（NOTA DE PEDIDO · 抬头未印）,CUNNINGHAM,nota_pedido,,Cunningham 健怡可乐 2.25L,CUNNINGTON COLA LIGHT 2¼,30,1567.5,2400.0,normal,false,单据/00124916.json
+09/12/2026,00124916,Cunningham 饮料（NOTA DE PEDIDO · 抬头未印）,CUNNINGHAM,nota_pedido,,Cunningham 无糖青柠 2.25L,CUNNINGTON LIMA LIGHT 2¼,30,1567.5,2400.0,normal,false,单据/00124916.json
+09/12/2026,00124916,Cunningham 饮料（NOTA DE PEDIDO · 抬头未印）,CUNNINGHAM,nota_pedido,,Cunningham 无糖西柚 2.25L,CUNNINGTON POM.LIGHT 2¼,12,1567.5,2400.0,normal,false,单据/00124916.json
+09/12/2026,00124916,Cunningham 饮料（NOTA DE PEDIDO · 抬头未印）,CUNNINGHAM,nota_pedido,,Cunningham 无糖汤力 2.25L,CUNNINGTON TON.LIGHT 2¼,6,1567.5,2400.0,normal,false,单据/00124916.json
+09/12/2026,00124916,Cunningham 饮料（NOTA DE PEDIDO · 抬头未印）,CUNNINGHAM,nota_pedido,,Cunningham 无糖橙味 2.25L,CUNNINGTON NAR.LIGHT 2¼,6,1567.5,2400.0,normal,false,单据/00124916.json
+10/12/2026,0135-00110839,CONURBANO (2) · 报价单,CONURBANO,presupuesto,61816,Selton 红色洗衣液 MMM 360ml,SELTON ROJO MMM 6X360ML,1,2332.84,3500,normal,false,单据/0135-00110839.json
+10/12/2026,0135-00110839,CONURBANO (2) · 报价单,CONURBANO,presupuesto,60233,Ayudín 漂白水凝胶 原味 700ml,AYUDIN LAVANDINA GEL ORIGINAL 15X700ML,1,1903.03,2900,normal,false,单据/0135-00110839.json
+10/12/2026,0135-00110839,CONURBANO (2) · 报价单,CONURBANO,presupuesto,3216734,Harpic 洁厕灵 喷枪装 495ml,HARPIC BAÑO GATILLO 12X495ML,6,3919.29,5900,normal,false,单据/0135-00110839.json
+10/12/2026,0135-00110841,CONURBANO (2) · 报价单,CONURBANO,presupuesto,50085,Poett 地板清洁液 清新印 900ml,POETT HUELLITAS DE FRESCURA 900ML,12,1343.85,2000,normal,false,单据/0135-00110841.json
+10/12/2026,0135-00110841,CONURBANO (2) · 报价单,CONURBANO,presupuesto,34324,Poett 地板清洁液 春日花香 900ml,POETT LIQUIDO FLORES PRIMAVERA 12X900,24,1343.85,2000,normal,false,单据/0135-00110841.json
+10/12/2026,0135-00110841,CONURBANO (2) · 报价单,CONURBANO,presupuesto,34320,Poett 地板清洁液 薰衣草 900ml,POETT LIQUIDO LAVANDA 12X900ML,12,1343.85,2000,normal,false,单据/0135-00110841.json
+10/12/2026,0135-00110841,CONURBANO (2) · 报价单,CONURBANO,presupuesto,34336,Poett 地板清洁液 棉花 900ml,POETT LIQUIDO ALGODON 12X900ML,12,1343.85,2000,normal,false,单据/0135-00110841.json
+10/12/2026,0135-00110841,CONURBANO (2) · 报价单,CONURBANO,presupuesto,36001,Poett 地板清洁液 清新 900ml,POETT LIQUIDO FRESCURA 12X900ML,36,1343.85,2000,normal,false,单据/0135-00110841.json
+10/12/2026,0135-00110841,CONURBANO (2) · 报价单,CONURBANO,presupuesto,34338,Poett 地板清洁液 春日乐章 900ml,POETT LIQUIDO MUSICA PRIMAVERA 12X900ML,24,1343.85,2000,normal,false,单据/0135-00110841.json
+12/12/2026,LISTA-FARGO-1212,面包/零食批发（Fargo · Lactal · Bimbo · Takis · 抬头未印）,FARGO,lista_precios,,Fargo 大号经典白面包,FARGO GRANDE CLASICO,0,3000,4500.0,normal,false,单据/LISTA-FARGO-1212.json
+12/12/2026,LISTA-FARGO-1212,面包/零食批发（Fargo · Lactal · Bimbo · Takis · 抬头未印）,FARGO,lista_precios,,Fargo 大号细切片面包,FARGO GRANDE RODAJA FINA,0,3000,4500.0,normal,false,单据/LISTA-FARGO-1212.json
+12/12/2026,LISTA-FARGO-1212,面包/零食批发（Fargo · Lactal · Bimbo · Takis · 抬头未印）,FARGO,lista_precios,,Fargo 麸皮面包,FARGO SALVADO,0,2357,3500.0,normal,false,单据/LISTA-FARGO-1212.json
+12/12/2026,LISTA-FARGO-1212,面包/零食批发（Fargo · Lactal · Bimbo · Takis · 抬头未印）,FARGO,lista_precios,,Fargo 家庭装麸皮面包,FARGO SALVADO FAMILIAR,0,3215,4800.0,normal,false,单据/LISTA-FARGO-1212.json
+12/12/2026,LISTA-FARGO-1212,面包/零食批发（Fargo · Lactal · Bimbo · Takis · 抬头未印）,FARGO,lista_precios,,Fargo 全麦面包,FARGO INTEGRAL,0,2285,3400.0,normal,false,单据/LISTA-FARGO-1212.json
+12/12/2026,LISTA-FARGO-1212,面包/零食批发（Fargo · Lactal · Bimbo · Takis · 抬头未印）,FARGO,lista_precios,,Fargo 经典白面包,FARGO CLASICO,0,2142,3200.0,normal,false,单据/LISTA-FARGO-1212.json
+12/12/2026,LISTA-FARGO-1212,面包/零食批发（Fargo · Lactal · Bimbo · Takis · 抬头未印）,FARGO,lista_precios,,Fargo 全天然面包,FARGO ALL NATURAL,0,2285,3400.0,normal,false,单据/LISTA-FARGO-1212.json
+12/12/2026,LISTA-FARGO-1212,面包/零食批发（Fargo · Lactal · Bimbo · Takis · 抬头未印）,FARGO,lista_precios,,Fargo 热狗胚（Paty）,FARGO PANCHO PATY,10,1785,2700.0,normal,false,单据/LISTA-FARGO-1212.json
+12/12/2026,LISTA-FARGO-1212,面包/零食批发（Fargo · Lactal · Bimbo · Takis · 抬头未印）,FARGO,lista_precios,,Lactal 籽粒切片面包,LACTAL SEMILLADO,0,1928,2900.0,normal,false,单据/LISTA-FARGO-1212.json
+12/12/2026,LISTA-FARGO-1212,面包/零食批发（Fargo · Lactal · Bimbo · Takis · 抬头未印）,FARGO,lista_precios,,Lactal 大号切片面包,LACTAL GRANDE,0,2357,3500.0,normal,false,单据/LISTA-FARGO-1212.json
+12/12/2026,LISTA-FARGO-1212,面包/零食批发（Fargo · Lactal · Bimbo · Takis · 抬头未印）,FARGO,lista_precios,,Lactal 小号切片面包,LACTAL CHICO,16,1715,2600.0,normal,false,单据/LISTA-FARGO-1212.json
+12/12/2026,LISTA-FARGO-1212,面包/零食批发（Fargo · Lactal · Bimbo · Takis · 抬头未印）,FARGO,lista_precios,,Lactal 麸皮切片面包,LACTAL SALVADO,0,1928,2900.0,normal,false,单据/LISTA-FARGO-1212.json
+12/12/2026,LISTA-FARGO-1212,面包/零食批发（Fargo · Lactal · Bimbo · Takis · 抬头未印）,FARGO,lista_precios,,Lactal 大号麸皮切片面包,LACTAL SALVADO GDE,10,2642,4000.0,normal,false,单据/LISTA-FARGO-1212.json
+12/12/2026,LISTA-FARGO-1212,面包/零食批发（Fargo · Lactal · Bimbo · Takis · 抬头未印）,FARGO,lista_precios,,Lactal 热狗胚（Paty）,LACTAL PANCHO PATY,10,1428,2200.0,normal,false,单据/LISTA-FARGO-1212.json
+12/12/2026,LISTA-FARGO-1212,面包/零食批发（Fargo · Lactal · Bimbo · Takis · 抬头未印）,FARGO,lista_precios,,Tía Rosa 面包,TIA ROSA,0,2142,3200.0,normal,false,单据/LISTA-FARGO-1212.json
+12/12/2026,LISTA-FARGO-1212,面包/零食批发（Fargo · Lactal · Bimbo · Takis · 抬头未印）,FARGO,lista_precios,,Pionono 蛋糕卷,PIONONO,0,3000,4500.0,normal,false,单据/LISTA-FARGO-1212.json
+12/12/2026,LISTA-FARGO-1212,面包/零食批发（Fargo · Lactal · Bimbo · Takis · 抬头未印）,FARGO,lista_precios,,Calsa 干酵母 50g,LEVADURA CALSA X 50 GRS,0,640,1000.0,normal,false,单据/LISTA-FARGO-1212.json
+12/12/2026,LISTA-FARGO-1212,面包/零食批发（Fargo · Lactal · Bimbo · Takis · 抬头未印）,FARGO,lista_precios,,Voglia 披萨,PIZZAS VOGLIA,0,2500,3800.0,normal,false,单据/LISTA-FARGO-1212.json
+12/12/2026,LISTA-FARGO-1212,面包/零食批发（Fargo · Lactal · Bimbo · Takis · 抬头未印）,FARGO,lista_precios,,Tía Rosa 黄油面包,TIA ROSA BURRERA,5,4642,7000.0,normal,false,单据/LISTA-FARGO-1212.json
+12/12/2026,LISTA-FARGO-1212,面包/零食批发（Fargo · Lactal · Bimbo · Takis · 抬头未印）,FARGO,lista_precios,,Bimbo 手工全麦面包,BIM ARTESANO INTEGRAL,0,5285,7900.0,normal,false,单据/LISTA-FARGO-1212.json
+12/12/2026,LISTA-FARGO-1212,面包/零食批发（Fargo · Lactal · Bimbo · Takis · 抬头未印）,FARGO,lista_precios,,Bimbo 大号切片 550g,BIM GRANDE X 550 GRS,0,3215,4800.0,normal,false,单据/LISTA-FARGO-1212.json
+12/12/2026,LISTA-FARGO-1212,面包/零食批发（Fargo · Lactal · Bimbo · Takis · 抬头未印）,FARGO,lista_precios,,Bimbo 小号切片 400g,BIM CHICO X 400 GRS,0,2357,3500.0,normal,false,单据/LISTA-FARGO-1212.json
+12/12/2026,LISTA-FARGO-1212,面包/零食批发（Fargo · Lactal · Bimbo · Takis · 抬头未印）,FARGO,lista_precios,,Bimbo 亚麻籽全麦 380g,BIM INTEG CON LINO X 380 GRS,0,2571,3900.0,normal,false,单据/LISTA-FARGO-1212.json
+12/12/2026,LISTA-FARGO-1212,面包/零食批发（Fargo · Lactal · Bimbo · Takis · 抬头未印）,FARGO,lista_precios,,Bimbo 手工面包 500g,BIM ARTESANO 500 GRS,0,4928,7400.0,normal,false,单据/LISTA-FARGO-1212.json
+12/12/2026,LISTA-FARGO-1212,面包/零食批发（Fargo · Lactal · Bimbo · Takis · 抬头未印）,FARGO,lista_precios,,Bimbo 全麦 350g,BIM INTEGRAL X 350 GRS,0,2571,3900.0,normal,false,单据/LISTA-FARGO-1212.json
+12/12/2026,LISTA-FARGO-1212,面包/零食批发（Fargo · Lactal · Bimbo · Takis · 抬头未印）,FARGO,lista_precios,,Bimbo 汉堡/热狗胚,BIM HAMBURGUESA Y PANCHO,0,1785,2700.0,normal,false,单据/LISTA-FARGO-1212.json
+12/12/2026,LISTA-FARGO-1212,面包/零食批发（Fargo · Lactal · Bimbo · Takis · 抬头未印）,FARGO,lista_precios,,Bimbo 手工汉堡胚,BIM HAMBURG Y PAN ARTESANO,0,2857,4300.0,normal,false,单据/LISTA-FARGO-1212.json
+12/12/2026,LISTA-FARGO-1212,面包/零食批发（Fargo · Lactal · Bimbo · Takis · 抬头未印）,FARGO,lista_precios,,Bimbo Rapiditas 薄饼,BIM RAPIDITAS,0,2142,3200.0,normal,false,单据/LISTA-FARGO-1212.json
+12/12/2026,LISTA-FARGO-1212,面包/零食批发（Fargo · Lactal · Bimbo · Takis · 抬头未印）,FARGO,lista_precios,,Bimbo Rapiditas 全麦薄饼,BIM RAPIDITAS INTEGRALES,0,2142,3200.0,normal,false,单据/LISTA-FARGO-1212.json
+12/12/2026,LISTA-FARGO-1212,面包/零食批发（Fargo · Lactal · Bimbo · Takis · 抬头未印）,FARGO,lista_precios,,Bimbo Rapiditas 低脂薄饼,BIM RAPIDITAS LIGHT,0,2142,3200.0,normal,false,单据/LISTA-FARGO-1212.json
+12/12/2026,LISTA-FARGO-1212,面包/零食批发（Fargo · Lactal · Bimbo · Takis · 抬头未印）,FARGO,lista_precios,,Oroweat 籽粒面包,SEMILLAS OROWET,0,5642,8500.0,normal,false,单据/LISTA-FARGO-1212.json
+12/12/2026,LISTA-FARGO-1212,面包/零食批发（Fargo · Lactal · Bimbo · Takis · 抬头未印）,FARGO,lista_precios,,Bimbo 谷物面包,BIM PAN CEREALES,0,5642,8500.0,normal,false,单据/LISTA-FARGO-1212.json
+12/12/2026,LISTA-FARGO-1212,面包/零食批发（Fargo · Lactal · Bimbo · Takis · 抬头未印）,FARGO,lista_precios,,Bimbo Rapiditas XL 大号薄饼,BIMBO RAPIDITA XL,0,4285,6400.0,normal,false,单据/LISTA-FARGO-1212.json
+12/12/2026,LISTA-FARGO-1212,面包/零食批发（Fargo · Lactal · Bimbo · Takis · 抬头未印）,FARGO,lista_precios,,Takis 辣味玉米卷 49g,TAKIS 49 GRS,20,1830,2800.0,normal,false,单据/LISTA-FARGO-1212.json
+12/12/2026,LISTA-FARGO-1212,面包/零食批发（Fargo · Lactal · Bimbo · Takis · 抬头未印）,FARGO,lista_precios,,Takis 辣味玉米卷 85g,TAKIS 85 GRS,20,2500,3800.0,normal,false,单据/LISTA-FARGO-1212.json
+12/12/2026,LISTA-FARGO-1212,面包/零食批发（Fargo · Lactal · Bimbo · Takis · 抬头未印）,FARGO,lista_precios,,Takis 辣味玉米卷 140g,TAKIS 140 GRS,16,3900,5900.0,normal,false,单据/LISTA-FARGO-1212.json
+12/12/2026,LISTA-FARGO-1212,面包/零食批发（Fargo · Lactal · Bimbo · Takis · 抬头未印）,FARGO,lista_precios,,布朗尼（单个）,BROWIE C/U,0,800,1200.0,normal,false,单据/LISTA-FARGO-1212.json
+12/12/2026,0001-00017551,Monte Grande（Esteban Echeverría）,MONTEGRANDE,presupuesto,21676,HZON XL 30×2×125g（品名待确认）,HZON XL 30 x2 X 125G,10,5108.107,7700,normal,false,单据/MG-0001-00017551.json
+12/12/2026,0001-00017551,Monte Grande（Esteban Echeverría）,MONTEGRANDE,presupuesto,516008,Swift 家常风味汉堡肉饼,HAMB. SWIFT TIPO CASERA,12,5062.38,7600,normal,false,单据/MG-0001-00017551.json
+12/12/2026,0001-00017551,Monte Grande（Esteban Echeverría）,MONTEGRANDE,presupuesto,22001,Swift 香肠 6 支装（换货）,SALCHICHAS SWIFT*6,7,0.0,0,normal,false,单据/MG-0001-00017551.json
+12/12/2026,0001-00017551,Monte Grande（Esteban Echeverría）,MONTEGRANDE,presupuesto,512,Milkaut 草莓凝固型酸奶 180g,YOGUR FRUTILLA FIRME x180gr MILKAUT,3,1532.8266666666666,2200,lacteo,false,单据/MG-0001-00017551.json
+12/12/2026,0001-00017551,Monte Grande（Esteban Echeverría）,MONTEGRANDE,presupuesto,298,Milkaut 全脂草莓酸奶 One 120g,YOGUR ENT FRUT ONE X 120gr MILKAUT,4,1023.0175,1400,lacteo,false,单据/MG-0001-00017551.json
+12/12/2026,0001-00017551,Monte Grande（Esteban Echeverría）,MONTEGRANDE,presupuesto,8672,Milkaut Zero 草莓搅拌型酸奶 180g,YOG BAT ZERO FRUTILLA X180G MK,3,1428.61,2000,lacteo,false,单据/MG-0001-00017551.json
+12/12/2026,0001-00017551,Monte Grande（Esteban Echeverría）,MONTEGRANDE,presupuesto,8673,Milkaut Zero 香草搅拌型酸奶 180g,YOG BAT ZERO VAINILLA X180G MK,3,1428.61,2000,lacteo,false,单据/MG-0001-00017551.json
+12/12/2026,0001-00017551,Monte Grande（Esteban Echeverría）,MONTEGRANDE,presupuesto,8753,Milkaut Zero 香草可饮用酸奶 900g,YOG BBB ZERO VAINILLA X900G MK,3,2539.3433333333332,3600,lacteo,false,单据/MG-0001-00017551.json
+08/12/2026,P0003-01374348,饮料批发商（P0003 系列 · 抬头未印）,BEV_UNKNOWN_P0003,factura_presupuesto,027325,Rockstar 浆果味能量饮料 500ml,ROCKSTAR BERRY PET X6 500CC,12,1363.64,2100.0,normal,false,单据/P0003-01374348.json
+08/12/2026,P0003-01374348,饮料批发商（P0003 系列 · 抬头未印）,BEV_UNKNOWN_P0003,factura_presupuesto,024118,Rockstar 原味能量饮料 500ml,ROCKSTAR OW BOT X6 500CC,12,1363.64,2100.0,normal,false,单据/P0003-01374348.json
+08/12/2026,P0003-01374348,饮料批发商（P0003 系列 · 抬头未印）,BEV_UNKNOWN_P0003,factura_presupuesto,030972,七喜汽水 1.5L（无咖啡因）,7UP PET X6 1500CC NF 2024,18,2253.12,3400.0,normal,false,单据/P0003-01374348.json
+08/12/2026,P0003-01374348,饮料批发商（P0003 系列 · 抬头未印）,BEV_UNKNOWN_P0003,factura_presupuesto,030978,七喜无糖汽水 1.5L,7UP FREE PET X6 1500CC 2024,30,2253.12,3400.0,normal,false,单据/P0003-01374348.json
+08/12/2026,P0003-01374348,饮料批发商（P0003 系列 · 抬头未印）,BEV_UNKNOWN_P0003,factura_presupuesto,030790,百事可乐 1.5L,PEPSI BLACK PET X6 1.500CC 2024,18,2253.12,3400.0,normal,false,单据/P0003-01374348.json
+08/12/2026,P0003-01374348,饮料批发商（P0003 系列 · 抬头未印）,BEV_UNKNOWN_P0003,factura_presupuesto,007476,Paso de los Toros 汤力水 1.5L,PASO DLT TONICA * X6 PET1500#,18,2253.12,3400.0,normal,false,单据/P0003-01374348.json
+08/12/2026,P0003-01374348,饮料批发商（P0003 系列 · 抬头未印）,BEV_UNKNOWN_P0003,factura_presupuesto,007475,Paso de los Toros 西柚汽水 1.5L,PASO DLT POMELO * X6 PET1500#,30,2253.12,3400.0,normal,false,单据/P0003-01374348.json
+08/12/2026,P0003-01374348,饮料批发商（P0003 系列 · 抬头未印）,BEV_UNKNOWN_P0003,factura_presupuesto,024116,Paso de los Toros 无糖西柚汽水 1.5L,PDTOROS PET POM SIN AZUCARES X6,30,2253.12,3400.0,normal,false,单据/P0003-01374348.json
+08/12/2026,P0003-01374348,饮料批发商（P0003 系列 · 抬头未印）,BEV_UNKNOWN_P0003,factura_presupuesto,058090,Red Bull Summer 白桃味罐装 250ml,RB SUMMER WHITE PEACH CAN 6X4 25,4,2506.6,3800.0,normal,false,单据/P0003-01374348.json
+12/12/2026,PEX1212-6单,PEDIDO 配送订单（6张合）,PEX_DELIVERY,pedido,96027,Bahía 整颗糖水草莓罐头,L32-BAHIA-frutillas entera en almibar 850gr,12,4758.94,7100,normal,false,单据/PEX1212-6单.json
+12/12/2026,PEX1212-6单,PEDIDO 配送订单（6张合）,PEX_DELIVERY,pedido,00730,Cuarto Creciente 无糖无花果果酱,L32-Cuarto Creciente-mer diet higo 400g,12,2098.33,3200,normal,false,单据/PEX1212-6单.json
+12/12/2026,PEX1212-6单,PEDIDO 配送订单（6张合）,PEX_DELIVERY,pedido,00735,Cuarto Creciente 甜菊无花果果酱,L32-Cuarto Creciente-mer stevia higo 280g,12,2873.11,4300,normal,false,单据/PEX1212-6单.json
+12/12/2026,PEX1212-6单,PEDIDO 配送订单（6张合）,PEX_DELIVERY,pedido,30068,Gomes da Costa 天然金枪鱼块（水浸）,L32-GOMES DA COSTA-12065 lomo atun natural BS 170g,12,3686.29,5500,normal,false,单据/PEX1212-6单.json
+12/12/2026,PEX1212-6单,PEDIDO 配送订单（6张合）,PEX_DELIVERY,pedido,96023,Bahía 百香果果肉,LBB32-BAHIA-pulpa de maracuya 453gr,12,2679.14,4000,normal,false,单据/PEX1212-6单.json
+12/12/2026,PEX1212-6单,PEDIDO 配送订单（6张合）,PEX_DELIVERY,pedido,89126,Cumaná 刺山柑（酸豆）,L1-CUMANA-alcaparras 8/9 mm 100gr,12,2714.69,4100,normal,false,单据/PEX1212-6单.json
+12/12/2026,PEX1212-6单,PEDIDO 配送订单（6张合）,PEX_DELIVERY,pedido,99196,La Banda 泡发鹰嘴豆,L2-LA BANDA-garbanzos secos remojados 350gr,12,956.79,1400,normal,false,单据/PEX1212-6单.json
+12/12/2026,PEX1212-6单,PEDIDO 配送订单（6张合）,PEX_DELIVERY,pedido,99197,La Banda 扁豆,L2-LA BANDA-lentejas 350gr,18,1017.55,1500,normal,false,单据/PEX1212-6单.json
+12/12/2026,PEX1212-6单,PEDIDO 配送订单（6张合）,PEX_DELIVERY,pedido,99199,La Banda 白刀豆（pallares）,L2-LA BANDA-porotos pallares 350gr,12,1382.75,2100,normal,false,单据/PEX1212-6单.json
+12/12/2026,PEX1212-6单,PEDIDO 配送订单（6张合）,PEX_DELIVERY,pedido,99329,La Banda 甜菜片,L2-LA BANDA-remolacha rebanadas 350gr,12,1247.52,1900,normal,false,单据/PEX1212-6单.json
+12/12/2026,PEX1212-6单,PEDIDO 配送订单（6张合）,PEX_DELIVERY,pedido,12155,Nucete 青橄榄 去核 袋装,L2-NUCETE-ac verde desc DP 8 (150gr/300gr),80,1384.77,2100,normal,false,单据/PEX1212-6单.json
+12/12/2026,PEX1212-6单,PEDIDO 配送订单（6张合）,PEX_DELIVERY,pedido,12154,Nucete 青橄榄 切片 袋装,L2-NUCETE-ac verde rodaja DP 8 (150gr/300gr),8,1480.52,2200,normal,false,单据/PEX1212-6单.json
+12/12/2026,PEX1212-6单,PEDIDO 配送订单（6张合）,PEX_DELIVERY,pedido,19309,Altos Caldenes 鹰嘴豆粉,L2-ALTOS CALDENES-harina de garbanzos 200gr,10,1463.39,2200,normal,false,单据/PEX1212-6单.json
+12/12/2026,PEX1212-6单,PEDIDO 配送订单（6张合）,PEX_DELIVERY,pedido,56071,Entrenuts 椰子油（中性味）,L2-ENTRENUTS-aceite de coco neutro PET 200cc,8,3156.52,4700,normal,false,单据/PEX1212-6单.json
+12/12/2026,PEX1212-6单,PEDIDO 配送订单（6张合）,PEX_DELIVERY,pedido,56070,Entrenuts 椰子油（中性味）,L2-ENTRENUTS-aceite de coco neutro PET 360cc,6,4933.38,7400,normal,false,单据/PEX1212-6单.json
+12/12/2026,PEX1212-6单,PEDIDO 配送订单（6张合）,PEX_DELIVERY,pedido,45422,Entrenuts 脆花生酱,L2-ENTRENUTS-pasta de mani crocante 370gr,36,2607.19,3900,normal,false,单据/PEX1212-6单.json
+12/12/2026,PEX1212-6单,PEDIDO 配送订单（6张合）,PEX_DELIVERY,pedido,45421,Entrenuts 原味花生酱,L2-ENTRENUTS-pasta de mani natural 370gr,24,2607.19,3900,normal,false,单据/PEX1212-6单.json
+12/12/2026,PEX1212-6单,PEDIDO 配送订单（6张合）,PEX_DELIVERY,pedido,03223,Castell 黑橄榄 袋装,L1-CASTELL-ac negra DP (100gr/200gr),16,1315.89,2000,normal,false,单据/PEX1212-6单.json
+12/12/2026,PEX1212-6单,PEDIDO 配送订单（6张合）,PEX_DELIVERY,pedido,10322,Castell 黑橄榄 袋装,L1-CASTELL-ac negra DP (180gr/300gr),12,2154.33,3200,normal,false,单据/PEX1212-6单.json
+12/12/2026,PEX1212-6单,PEDIDO 配送订单（6张合）,PEX_DELIVERY,pedido,16209,Castell 青橄榄 去核 袋装,L1-CASTELL-ac verde desc DP (150gr/300gr),24,1472.16,2200,normal,false,单据/PEX1212-6单.json
+12/12/2026,PEX1212-6单,PEDIDO 配送订单（6张合）,PEX_DELIVERY,pedido,01330,Castell 青橄榄 袋装,L1-CASTELL-ac verde DP (100gr/200gr),16,785.36,1200,normal,false,单据/PEX1212-6单.json
+12/12/2026,PEX1212-6单,PEDIDO 配送订单（6张合）,PEX_DELIVERY,pedido,01329,Castell 青橄榄 袋装,L1-CASTELL-ac verde DP (180gr/300gr),12,1383.79,2100,normal,false,单据/PEX1212-6单.json
+12/12/2026,PEX1212-6单,PEDIDO 配送订单（6张合）,PEX_DELIVERY,pedido,14613,Castell 青橄榄 夹心 袋装,L1-CASTELL-ac verde rell DP (100gr/200gr),16,1237.02,1900,normal,false,单据/PEX1212-6单.json
+12/12/2026,PEX1212-6单,PEDIDO 配送订单（6张合）,PEX_DELIVERY,pedido,14612,Castell 青橄榄 夹心 袋装,L1-CASTELL-ac verde rell DP (180gr/300gr),12,1993.62,3000,normal,false,单据/PEX1212-6单.json
+12/12/2026,PEX1212-6单,PEDIDO 配送订单（6张合）,PEX_DELIVERY,pedido,16915,Castell 青橄榄 切片 袋装,L1-CASTELL-ac verde rodajas DP (150gr/300gr),12,1599.06,2400,normal,false,单据/PEX1212-6单.json
+12/12/2026,PEX1212-6单,PEDIDO 配送订单（6张合）,PEX_DELIVERY,pedido,99654,Fainalind 鹰嘴豆粉,L1-FAINALIND-harina de garbanzos 200gr,16,1670.69,2500,normal,false,单据/PEX1212-6单.json
+12/12/2026,PEX1212-6单,PEDIDO 配送订单（6张合）,PEX_DELIVERY,pedido,03505,Grimaldi 鸡蛋面巢 N°1,L1-GRIMALDI-nidos N 1 al huevo 500gr,12,2034.86,3100,normal,false,单据/PEX1212-6单.json
+12/12/2026,PEX1212-6单,PEDIDO 配送订单（6张合）,PEX_DELIVERY,pedido,57000,Nissin 鸡肉味拉面,L1-NISSIN-ramen pollo 85gr,30,1095.89,1700,normal,false,单据/PEX1212-6单.json
+12/12/2026,PEX1212-6单,PEDIDO 配送订单（6张合）,PEX_DELIVERY,pedido,89128,P.A.N 黄玉米粉,L1-P.A.N -harina de maiz amarillo 1K,20,2643.59,4000,normal,false,单据/PEX1212-6单.json
+12/12/2026,PEX1212-6单,PEDIDO 配送订单（6张合）,PEX_DELIVERY,pedido,89701,Robinson Crusoe 三文鱼块（油/水浸）,L1-Robinson Crusoe-salmon e/ace/agua e/trozos 105g,10,6155.43,9200,normal,false,单据/PEX1212-6单.json
+12/12/2026,PEX1212-6单,PEDIDO 配送订单（6张合）,PEX_DELIVERY,pedido,89700,Robinson Crusoe 三文鱼块 原味,L1-Robinson Crusoe-salmon nat e/trozos 105g,5,6155.43,9200,normal,false,单据/PEX1212-6单.json
+12/12/2026,PEX1212-6单,PEDIDO 配送订单（6张合）,PEX_DELIVERY,pedido,89703,Robinson Crusoe 橄榄油浸鱿鱼须,L1-Robinson Crusoe-tentac jibia aceite oliva 105g,10,4743.96,7100,normal,false,单据/PEX1212-6单.json
+12/12/2026,PEX1212-6单,PEDIDO 配送订单（6张合）,PEX_DELIVERY,pedido,11820,Bon Mase 甜面卷（pionono）,L1-BON MASE-pionono 200g,50,1854.71,2800,normal,false,单据/PEX1212-6单.json

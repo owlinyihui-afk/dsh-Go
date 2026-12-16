@@ -1,0 +1,310 @@
+{
+ "numero": "LISTA-FARGO-1212",
+ "fecha": "12/12/2026",
+ "tipo_doc": "negro",
+ "tipo": "Lista de precios（价目单，无抬头/无 CUIT/无 CAE）",
+ "neto": 258200.0,
+ "total": 258200.0,
+ "impuestos": [],
+ "lineas": [
+  {
+   "desc": "FARGO GRANDE CLASICO",
+   "qty": 0,
+   "pu": 3000,
+   "bonif": 0,
+   "subtotal": 0,
+   "exempt": "票面为价目表，仅 8 行有手写数量"
+  },
+  {
+   "desc": "FARGO GRANDE RODAJA FINA",
+   "qty": 0,
+   "pu": 3000,
+   "bonif": 0,
+   "subtotal": 0,
+   "exempt": "票面为价目表，仅 8 行有手写数量"
+  },
+  {
+   "desc": "FARGO SALVADO",
+   "qty": 0,
+   "pu": 2357,
+   "bonif": 0,
+   "subtotal": 0,
+   "exempt": "票面为价目表，仅 8 行有手写数量"
+  },
+  {
+   "desc": "FARGO SALVADO FAMILIAR",
+   "qty": 0,
+   "pu": 3215,
+   "bonif": 0,
+   "subtotal": 0,
+   "exempt": "票面为价目表，仅 8 行有手写数量"
+  },
+  {
+   "desc": "FARGO INTEGRAL",
+   "qty": 0,
+   "pu": 2285,
+   "bonif": 0,
+   "subtotal": 0,
+   "exempt": "票面为价目表，仅 8 行有手写数量"
+  },
+  {
+   "desc": "FARGO CLASICO",
+   "qty": 0,
+   "pu": 2142,
+   "bonif": 0,
+   "subtotal": 0,
+   "exempt": "票面为价目表，仅 8 行有手写数量"
+  },
+  {
+   "desc": "FARGO ALL NATURAL",
+   "qty": 0,
+   "pu": 2285,
+   "bonif": 0,
+   "subtotal": 0,
+   "exempt": "票面为价目表，仅 8 行有手写数量"
+  },
+  {
+   "desc": "FARGO PANCHO PATY",
+   "qty": 10,
+   "pu": 1785,
+   "bonif": 0,
+   "subtotal": 17850
+  },
+  {
+   "desc": "LACTAL SEMILLADO",
+   "qty": 0,
+   "pu": 1928,
+   "bonif": 0,
+   "subtotal": 0,
+   "exempt": "票面为价目表，仅 8 行有手写数量"
+  },
+  {
+   "desc": "LACTAL GRANDE",
+   "qty": 0,
+   "pu": 2357,
+   "bonif": 0,
+   "subtotal": 0,
+   "exempt": "票面为价目表，仅 8 行有手写数量"
+  },
+  {
+   "desc": "LACTAL CHICO",
+   "qty": 16,
+   "pu": 1715,
+   "bonif": 0,
+   "subtotal": 27440
+  },
+  {
+   "desc": "LACTAL SALVADO",
+   "qty": 0,
+   "pu": 1928,
+   "bonif": 0,
+   "subtotal": 0,
+   "exempt": "票面为价目表，仅 8 行有手写数量"
+  },
+  {
+   "desc": "LACTAL SALVADO GDE",
+   "qty": 10,
+   "pu": 2642,
+   "bonif": 0,
+   "subtotal": 26420
+  },
+  {
+   "desc": "LACTAL PANCHO PATY",
+   "qty": 10,
+   "pu": 1428,
+   "bonif": 0,
+   "subtotal": 14280
+  },
+  {
+   "desc": "TIA ROSA",
+   "qty": 0,
+   "pu": 2142,
+   "bonif": 0,
+   "subtotal": 0,
+   "exempt": "票面为价目表，仅 8 行有手写数量"
+  },
+  {
+   "desc": "PIONONO",
+   "qty": 0,
+   "pu": 3000,
+   "bonif": 0,
+   "subtotal": 0,
+   "exempt": "票面为价目表，仅 8 行有手写数量"
+  },
+  {
+   "desc": "LEVADURA CALSA X 50 GRS",
+   "qty": 0,
+   "pu": 640,
+   "bonif": 0,
+   "subtotal": 0,
+   "exempt": "票面为价目表，仅 8 行有手写数量"
+  },
+  {
+   "desc": "PIZZAS VOGLIA",
+   "qty": 0,
+   "pu": 2500,
+   "bonif": 0,
+   "subtotal": 0,
+   "exempt": "票面为价目表，仅 8 行有手写数量"
+  },
+  {
+   "desc": "TIA ROSA BURRERA",
+   "qty": 5,
+   "pu": 4642,
+   "bonif": 0,
+   "subtotal": 23210
+  },
+  {
+   "desc": "BIM ARTESANO INTEGRAL",
+   "qty": 0,
+   "pu": 5285,
+   "bonif": 0,
+   "subtotal": 0,
+   "exempt": "票面为价目表，仅 8 行有手写数量"
+  },
+  {
+   "desc": "BIM GRANDE X 550 GRS",
+   "qty": 0,
+   "pu": 3215,
+   "bonif": 0,
+   "subtotal": 0,
+   "exempt": "票面为价目表，仅 8 行有手写数量"
+  },
+  {
+   "desc": "BIM CHICO X 400 GRS",
+   "qty": 0,
+   "pu": 2357,
+   "bonif": 0,
+   "subtotal": 0,
+   "exempt": "票面为价目表，仅 8 行有手写数量"
+  },
+  {
+   "desc": "BIM INTEG CON LINO X 380 GRS",
+   "qty": 0,
+   "pu": 2571,
+   "bonif": 0,
+   "subtotal": 0,
+   "exempt": "票面为价目表，仅 8 行有手写数量"
+  },
+  {
+   "desc": "BIM ARTESANO 500 GRS",
+   "qty": 0,
+   "pu": 4928,
+   "bonif": 0,
+   "subtotal": 0,
+   "exempt": "票面为价目表，仅 8 行有手写数量"
+  },
+  {
+   "desc": "BIM INTEGRAL X 350 GRS",
+   "qty": 0,
+   "pu": 2571,
+   "bonif": 0,
+   "subtotal": 0,
+   "exempt": "票面为价目表，仅 8 行有手写数量"
+  },
+  {
+   "desc": "BIM HAMBURGUESA Y PANCHO",
+   "qty": 0,
+   "pu": 1785,
+   "bonif": 0,
+   "subtotal": 0,
+   "exempt": "票面为价目表，仅 8 行有手写数量"
+  },
+  {
+   "desc": "BIM HAMBURG Y PAN ARTESANO",
+   "qty": 0,
+   "pu": 2857,
+   "bonif": 0,
+   "subtotal": 0,
+   "exempt": "票面为价目表，仅 8 行有手写数量"
+  },
+  {
+   "desc": "BIM RAPIDITAS",
+   "qty": 0,
+   "pu": 2142,
+   "bonif": 0,
+   "subtotal": 0,
+   "exempt": "票面为价目表，仅 8 行有手写数量"
+  },
+  {
+   "desc": "BIM RAPIDITAS INTEGRALES",
+   "qty": 0,
+   "pu": 2142,
+   "bonif": 0,
+   "subtotal": 0,
+   "exempt": "票面为价目表，仅 8 行有手写数量"
+  },
+  {
+   "desc": "BIM RAPIDITAS LIGHT",
+   "qty": 0,
+   "pu": 2142,
+   "bonif": 0,
+   "subtotal": 0,
+   "exempt": "票面为价目表，仅 8 行有手写数量"
+  },
+  {
+   "desc": "SEMILLAS OROWET",
+   "qty": 0,
+   "pu": 5642,
+   "bonif": 0,
+   "subtotal": 0,
+   "exempt": "票面为价目表，仅 8 行有手写数量"
+  },
+  {
+   "desc": "BIM PAN CEREALES",
+   "qty": 0,
+   "pu": 5642,
+   "bonif": 0,
+   "subtotal": 0,
+   "exempt": "票面为价目表，仅 8 行有手写数量"
+  },
+  {
+   "desc": "BIMBO RAPIDITA XL",
+   "qty": 0,
+   "pu": 4285,
+   "bonif": 0,
+   "subtotal": 0,
+   "exempt": "票面为价目表，仅 8 行有手写数量"
+  },
+  {
+   "desc": "TAKIS 49 GRS",
+   "qty": 20,
+   "pu": 1830,
+   "bonif": 0,
+   "subtotal": 36600
+  },
+  {
+   "desc": "TAKIS 85 GRS",
+   "qty": 20,
+   "pu": 2500,
+   "bonif": 0,
+   "subtotal": 50000
+  },
+  {
+   "desc": "TAKIS 140 GRS",
+   "qty": 16,
+   "pu": 3900,
+   "bonif": 0,
+   "subtotal": 62400
+  },
+  {
+   "desc": "BROWIE C/U",
+   "qty": 0,
+   "pu": 800,
+   "bonif": 0,
+   "subtotal": 0,
+   "exempt": "票面为价目表，仅 8 行有手写数量"
+  }
+ ],
+ "obs": "37 行价目；仅 8 行有手写数量，合计 258.200；票面手写 TOTAL 297.216，差 39.016 待确认",
+ "schema_version": "1.6",
+ "doc_kind": "lista_precios",
+ "purchase_eligible": false,
+ "supplier_id": "FARGO",
+ "supplier": "面包/零食批发（Fargo · Lactal · Bimbo · Takis · 抬头未印）",
+ "taxes": [],
+ "ya_con_iva": false,
+ "tax_status": "sin_iva_discriminado",
+ "descuento_total": 0,
+ "taxes_total": 0.0
+}

@@ -1,0 +1,71 @@
+{
+ "supplier": "Rueda Que Rueda SRL（Mondelez 配送 · CUIT 30-71159863-0）",
+ "tipo": "Factura A（Mondelez 配送）",
+ "numero": "0007-00143616",
+ "fecha": "14/12/2026",
+ "tipo_doc": "blanco",
+ "status": "对账一致",
+ "items_count": 1,
+ "units": 2,
+ "neto": 51899.36,
+ "iva_pct": 25.0,
+ "iva_monto": 12974.84,
+ "total": 64874.2,
+ "costo": 64874.2,
+ "venta": 97400.0,
+ "margen": "33.39%",
+ "img_dir": "/sdcard/超市/图片",
+ "bar": "白单（0007-00143616 · CUIT 30-71159863-0 · CAE 86507785809830）→ 票面税费合计 25% → 净成本 ×1.25，普通 ×1.50",
+ "footer": [
+  "1 行 2 件 · 净额 51,899.36 + IVA 21% 10,898.87 + Percep. IIBB 4% 2,075.97 = 64,874.20",
+  "单价 25,949.68/件（20×50g），票面 UxB 空、Cant. 2；#Bultos 1",
+  "按老板口径 票面税费合计 25%（含 IIBB 预缴）已进成本"
+ ],
+ "items": [
+  {
+   "code": "2240",
+   "cn": "泡打粉 20×50g（每件 20 包）",
+   "es": "POLVO PARA HORNEAR 20 X 50G x1 un",
+   "spec": "20×50 g · 件",
+   "qty": 2,
+   "unit": "件",
+   "cost": 25949.68,
+   "iva": 25.0,
+   "margen": 50,
+   "price": 48700.0,
+   "cu": "",
+   "cat": "normal",
+   "img": "d6ebf8d8c5f7907b_01_2240_manual.jpg",
+   "box": 51899.36,
+   "img_source": "manual",
+   "img_checked_at": "2026-12-15T18:44:20-03:00"
+  }
+ ],
+ "schema_version": "1.6",
+ "doc_kind": "factura",
+ "purchase_eligible": true,
+ "supplier_id": "RUEDA_QUE_RUEDA",
+ "taxes": [
+  {
+   "name": "IVA 21%",
+   "monto": 10898.87,
+   "tasa": 21.0
+  },
+  {
+   "name": "Percepción IIBB 4%",
+   "monto": 2075.97,
+   "tasa": 4.0
+  }
+ ],
+ "ya_con_iva": false,
+ "factor_coste": 1.25,
+ "factor_override": "",
+ "iva_legal_pct": 21,
+ "tax_status": "iva_discriminado",
+ "descuento_total": 0,
+ "tasa_costo_pct": 25.0,
+ "taxes_total": 12974.84,
+ "neto_productos": 51899.36,
+ "tipo_doc_evidence": "verified",
+ "report_at": "2026-12-15T12:34:22-03:00"
+}

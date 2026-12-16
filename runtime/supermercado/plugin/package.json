@@ -1,0 +1,89 @@
+{
+  "name": "local-super-cards",
+  "version": "0.4.0",
+  "private": true,
+  "type": "module",
+  "main": "lib/index.js",
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "engines": {
+    "dsh": ">=0.2.1-rc.2 <0.3.0-0 || >=0.3.0-alpha.1 <0.4.0-0"
+  },
+  "dshGo": {
+    "v": 1,
+    "title": {
+      "zh": "超市助手",
+      "en": "Super helper"
+    },
+    "icon": "image",
+    "assets": "assets",
+    "contributes": {
+      "composer.actions": [
+        {
+          "id": "open-cards",
+          "label": {
+            "zh": "单据",
+            "en": "Orders"
+          },
+          "icon": "document",
+          "effect": [
+            {
+              "type": "open",
+              "page": "panel:cards"
+            }
+          ]
+        },
+        {
+          "id": "new-report",
+          "label": {
+            "zh": "报单",
+            "en": "Report"
+          },
+          "icon": "camera",
+          "effect": [
+            {
+              "type": "open",
+              "page": "panel:baodian"
+            }
+          ]
+        }
+      ],
+      "panels": [
+        {
+          "id": "cards",
+          "title": {
+            "zh": "单据",
+            "en": "Orders"
+          },
+          "icon": "document",
+          "placement": [
+            "plugin",
+            "chat.panel",
+            "features",
+            "session.tab"
+          ]
+        },
+        {
+          "id": "baodian",
+          "title": {
+            "zh": "报单",
+            "en": "Report"
+          },
+          "icon": "camera",
+          "placement": [
+            "plugin",
+            "chat.panel",
+            "features",
+            "session.tab"
+          ]
+        }
+      ]
+    },
+    "capabilities": [
+      "files"
+    ]
+  }
+}

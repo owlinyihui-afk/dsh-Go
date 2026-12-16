@@ -1,0 +1,541 @@
+// 超市卡片：把 /sdcard/超市/卡片_*.jpg 收进插件资源，从面板里浏览。
+// 每张单的原单照片放在 /sdcard/超市/原单/<单号>.jpg（多张用 _1、_2…），显示在卡片下方对照。
+import fs from 'node:fs'
+import path from 'node:path'
+import crypto from 'node:crypto'
+import { fileURLToPath } from 'node:url'
+
+export const name = 'local-super-cards'
+
+const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..')
+const CARDS_DIR = process.env.DSH_SUPER_CARDS_DIR || '/sdcard/超市'
+const ORIG_DIR = process.env.DSH_SUPER_ORIG_DIR || path.join(CARDS_DIR, '原单')
+const STORE = path.join(ROOT, 'assets', 'cards')
+const ORIG_STORE = path.join(ROOT, 'assets', 'orig')
+const POLL_MS = 4000
+const CHUNK = 24 // 图库每个最多 24 张，超过就分批
+
+const state = {
+  cards: [],
+  originals: new Map(),
+  sort: 'time', // time | group
+  filter: 'all', // all | today | yesterday | daybefore | week | month
+  page: 0, // 分批的页码（从 0 起）
+}
+
+const FILTERS = [
+  { value: 'all', zh: '全部', en: 'All' },
+  { value: 'today', zh: '今天', en: 'Today' },
+  { value: 'yesterday', zh: '昨天', en: 'Yesterday' },
+  { value: 'daybefore', zh: '前天', en: '2 days ago' },
+  { value: 'week', zh: '近一周', en: 'Last week' },
+  { value: 'month', zh: '近一月', en: 'Last month' },
+]
+
+function dayStart(offset) {
+  const now = new Date()
+  return new Date(now.getFullYear(), now.getMonth(), now.getDate() - offset).getTime()
+}
+
+// 时间范围：以卡片文件的修改时间为准。
+function rangeOf(filter) {
+  switch (filter) {
+    case 'today':
+      return [dayStart(0), Infinity]
+    case 'yesterday':
+      return [dayStart(1), dayStart(0)]
+    case 'daybefore':
+      return [dayStart(2), dayStart(1)]
+    case 'week':
+      return [dayStart(6), Infinity]
+    case 'month':
+      return [dayStart(29), Infinity]
+    default:
+      return [-Infinity, Infinity]
+  }
+}
+
+function filterLabel(filter, en) {
+  const f = FILTERS.find((x) => x.value === filter) || FILTERS[0]
+  return en ? f.en : f.zh
+}
+
+function isCard(name) {
+  return /^卡片_.+\.(jpe?g)$/i.test(name)
+}
+
+function isImage(name) {
+  return /\.(jpe?g|png)$/i.test(name)
+}
+
+function timeText(ms) {
+  try {
+    const d = new Date(ms)
+    const p = (n) => String(n).padStart(2, '0')
+    return `${p(d.getMonth() + 1)}-${p(d.getDate())} ${p(d.getHours())}:${p(d.getMinutes())}`
+  } catch {
+    return ''
+  }
+}
+
+function captionOf(group, page, total, paged, mtime) {
+  const head = paged ? `${group} · ${page}/${total}` : group
+  const t = timeText(mtime)
+  return `${t ? `${head} · ${t}` : head}`.slice(0, 40)
+}
+
+function scan() {
+  let names = []
+  try {
+    names = fs.readdirSync(CARDS_DIR).filter(isCard)
+  } catch {
+    return []
+  }
+  const parsed = names.map((file) => {
+    const base = file.replace(/^卡片_/, '').replace(/\.[^.]+$/, '')
+    const m = /^(.*?)(?:_p(\d+))?$/.exec(base)
+    const group = m[1] || base
+    const paged = Boolean(m[2])
+    const page = paged ? Number(m[2]) : 1
+    let mtime = 0
+    let size = 0
+    try {
+      const st = fs.statSync(path.join(CARDS_DIR, file))
+      mtime = st.mtimeMs
+      size = st.size
+    } catch {}
+    return { file, name: base, group, page, paged, mtime, size }
+  })
+
+  const groups = new Map()
+  for (const c of parsed) {
+    if (!groups.has(c.group)) groups.set(c.group, { group: c.group, items: [] })
+    groups.get(c.group).items.push(c)
+  }
+
+  const all = []
+  for (const g of groups.values()) {
+    g.items.sort((a, b) => a.page - b.page || a.file.localeCompare(b.file))
+    const total = g.items.length
+    const paged = g.items.some((c) => c.paged) || total > 1
+    for (const c of g.items) {
+      c.total = total
+      c.caption = captionOf(g.group, c.page, total, paged, c.mtime)
+      all.push(c)
+    }
+  }
+  return all
+}
+
+function sortCards(cards, mode) {
+  if (mode === 'group') {
+    return [...cards].sort(
+      (a, b) =>
+        a.group.localeCompare(b.group, undefined, { numeric: true }) ||
+        a.page - b.page ||
+        a.file.localeCompare(b.file),
+    )
+  }
+  // 按时间：以每张单最新一页的修改时间新→旧排；同一单的多页仍按 1、2、3 页顺着排。
+  const newest = new Map()
+  for (const c of cards) newest.set(c.group, Math.max(newest.get(c.group) || 0, c.mtime))
+  return [...cards].sort(
+    (a, b) =>
+      newest.get(b.group) - newest.get(a.group) ||
+      a.group.localeCompare(b.group, undefined, { numeric: true }) ||
+      a.page - b.page,
+  )
+}
+
+function syncAssets(cards) {
+  fs.mkdirSync(STORE, { recursive: true })
+  const keep = new Set()
+  for (const c of cards) {
+    const tag = crypto
+      .createHash('sha1')
+      .update(`${c.file}|${c.size}|${Math.round(c.mtime)}`)
+      .digest('hex')
+      .slice(0, 12)
+    const asset = `c_${tag}.jpg`
+    keep.add(asset)
+    c.asset = asset
+    const dest = path.join(STORE, asset)
+    if (!fs.existsSync(dest)) {
+      const tmp = path.join(STORE, `${asset}.${process.pid}.tmp`)
+      try {
+        fs.copyFileSync(path.join(CARDS_DIR, c.file), tmp)
+        fs.renameSync(tmp, dest)
+      } catch {
+        try { fs.rmSync(tmp, { force: true }) } catch {}
+        c.asset = ''
+      }
+    }
+  }
+  for (const f of fs.readdirSync(STORE)) {
+    if (!keep.has(f)) {
+      try { fs.rmSync(path.join(STORE, f), { force: true }) } catch {}
+    }
+  }
+}
+
+// 原单照片：/sdcard/超市/原单/<单号>.jpg 或 <单号>_1.jpg、<单号>_2.jpg……
+function scanOriginals(cards) {
+  const groups = [...new Set(cards.map((c) => c.group))]
+  const map = new Map()
+  let names = []
+  try {
+    names = fs.readdirSync(ORIG_DIR).filter(isImage)
+  } catch {
+    return map
+  }
+  for (const g of groups) {
+    const hits = []
+    for (const name of names) {
+      const base = name.replace(/\.[^.]+$/, '')
+      let idx = null
+      if (base === g) idx = 0
+      else if (base.startsWith(`${g}_`)) {
+        const rest = base.slice(g.length + 1)
+        if (/^\d+$/.test(rest)) idx = Number(rest)
+      }
+      if (idx !== null) {
+        let mtime = 0
+        let size = 0
+        try {
+          const st = fs.statSync(path.join(ORIG_DIR, name))
+          mtime = st.mtimeMs
+          size = st.size
+        } catch {}
+        hits.push({ file: path.join(ORIG_DIR, name), idx, size, mtime })
+      }
+    }
+    if (hits.length > 0) {
+      hits.sort((a, b) => a.idx - b.idx)
+      map.set(g, hits)
+    }
+  }
+  return map
+}
+
+function syncOriginals(origMap) {
+  fs.mkdirSync(ORIG_STORE, { recursive: true })
+  const keep = new Set()
+  for (const list of origMap.values()) {
+    for (const o of list) {
+      const tag = crypto
+        .createHash('sha1')
+        .update(`${path.basename(o.file)}|${o.size}|${Math.round(o.mtime)}`)
+        .digest('hex')
+        .slice(0, 12)
+      o.asset = `o_${tag}.jpg`
+      keep.add(o.asset)
+      const dest = path.join(ORIG_STORE, o.asset)
+      if (!fs.existsSync(dest)) {
+        const tmp = path.join(ORIG_STORE, `${o.asset}.${process.pid}.tmp`)
+        try {
+          fs.copyFileSync(o.file, tmp)
+          fs.renameSync(tmp, dest)
+        } catch {
+          try { fs.rmSync(tmp, { force: true }) } catch {}
+          o.asset = ''
+        }
+      }
+    }
+  }
+  for (const f of fs.readdirSync(ORIG_STORE)) {
+    if (!keep.has(f)) {
+      try { fs.rmSync(path.join(ORIG_STORE, f), { force: true }) } catch {}
+    }
+  }
+}
+
+function itemOf(c) {
+  return { src: `asset:cards/${c.asset}`, caption: c.caption }
+}
+
+function origItemOf(o, group, index, total) {
+  return {
+    src: `asset:orig/${o.asset}`,
+    caption: total > 1 ? `${group} · 原单 ${index + 1}/${total}` : `${group} · 原单`,
+  }
+}
+
+function originalsFor(origMap, cards) {
+  const groups = []
+  for (const c of cards) if (!groups.includes(c.group)) groups.push(c.group)
+  const items = []
+  for (const g of groups) {
+    const list = (origMap.get(g) || []).filter((o) => o.asset)
+    list.forEach((o, i) => items.push(origItemOf(o, g, i, list.length)))
+  }
+  return items
+}
+
+function countOriginals(origMap, cards) {
+  const groups = new Set(cards.map((c) => c.group))
+  let n = 0
+  for (const g of groups) n += (origMap.get(g) || []).length
+  return n
+}
+
+function filteredSorted(cards, sort, filter) {
+  const [from, to] = rangeOf(filter)
+  return sortCards(cards, sort).filter((c) => c.mtime >= from && c.mtime < to)
+}
+
+function pagesOf(origMap, list) {
+  return Math.max(
+    1,
+    Math.ceil(list.length / CHUNK),
+    Math.ceil(countOriginals(origMap, list) / CHUNK),
+  )
+}
+
+// 当前选择（时间范围 + 排序 + 分批）这一份数据：只有一份，保证不超 32 KiB。
+function buildModernData(cards) {
+  const list = filteredSorted(cards, state.sort, state.filter)
+  const cardItems = list.filter((c) => c.asset).map(itemOf)
+  const origItems = originalsFor(state.originals, list)
+  const pages = pagesOf(state.originals, list)
+  if (state.page >= pages) state.page = 0
+  const start = state.page * CHUNK
+  const fname = filterLabel(state.filter, false)
+  const sortLabel = state.sort === 'group' ? '按单号' : '按时间'
+  let summary
+  if (cards.length === 0) {
+    summary = '还没有卡片。生成超市报单卡片后，这里会自动出现。'
+  } else if (list.length === 0) {
+    summary = `「${fname}」没有卡片，换个时间范围看看。`
+  } else {
+    summary = `${fname} · ${list.length} 页 · ${sortLabel}${pages > 1 ? ` · 第 ${state.page + 1}/${pages} 批` : ''} · 点图可全屏`
+  }
+  return {
+    summary,
+    filter: state.filter,
+    sort: state.sort,
+    page: String(state.page),
+    cards: cardItems.slice(start, start + CHUNK),
+    originals: origItems.slice(start, start + CHUNK),
+    origLabel: origItems.length > 0 ? (state.page > 0 ? '单子原图（续）' : '单子原图（对照用）') : '',
+  }
+}
+
+// 老 App 没有 chips/segmented 时的降级数据。
+function buildFallbackData(cards) {
+  const list = filteredSorted(cards, state.sort, state.filter)
+  const shown = list.slice(0, CHUNK).filter((c) => c.asset)
+  const sel = shown[0] || null
+  const origList = sel ? (state.originals.get(sel.group) || []).filter((o) => o.asset) : []
+  const groups = new Set(list.map((c) => c.group)).size
+  const fname = filterLabel(state.filter, false)
+  const summary =
+    cards.length === 0
+      ? '还没有卡片。'
+      : list.length === 0
+        ? `「${fname}」没有卡片。`
+        : `${fname} · ${groups} 张单 · ${list.length} 页`
+  return {
+    summaryFallback: summary,
+    gallery: shown.map(itemOf),
+    selSrc: sel ? `asset:cards/${sel.asset}` : '',
+    selAlt: sel ? sel.caption : '',
+    selOrigSrc: origList[0] ? `asset:orig/${origList[0].asset}` : '',
+    selOrigAlt: sel ? `${sel.group} · 原单` : '',
+  }
+}
+
+function loadCards() {
+  const cards = scan()
+  syncAssets(cards)
+  state.originals = scanOriginals(cards)
+  syncOriginals(state.originals)
+  state.cards = cards
+  return cards
+}
+
+function fullData(cards) {
+  return { ...buildFallbackData(cards), ...buildModernData(cards) }
+}
+
+function emitData(emit) {
+  const cards = loadCards()
+  emit(fullData(cards))
+  return cards
+}
+
+function cardSignature(cards) {
+  const d = new Date()
+  const day = `${d.getFullYear()}-${d.getMonth()}-${d.getDate()}`
+  const origs = []
+  for (const [g, list] of state.originals) {
+    origs.push(`${g}:${list.map((o) => `${path.basename(o.file)}|${o.size}|${Math.round(o.mtime)}`).join(',')}`)
+  }
+  return (
+    `${day}\n` +
+    cards.map((c) => `${c.file}|${c.size}|${Math.round(c.mtime)}`).join('\n') +
+    '\n' +
+    origs.join('\n')
+  )
+}
+
+export function apply(ctx) {
+  ctx.inject(['dshGo'], (ctx) => {
+    ctx.dshGo.panel('cards', {
+      view: (scope, caps) => {
+        const components = Array.isArray(caps?.components) ? caps.components : []
+        const hasGallery = components.includes('gallery')
+        const hasChips = components.includes('chips')
+        const hasSegmented = components.includes('segmented')
+        const en = String(caps?.locale || '').startsWith('en')
+        const title = en ? 'Super cards' : '超市卡片'
+
+        if (hasGallery && hasChips && hasSegmented) {
+          // 当前选择下的分批数，用来决定是否显示「分批」标签片。
+          const live = scan()
+          const om = scanOriginals(live)
+          const list = filteredSorted(live, state.sort, state.filter)
+          const pages = pagesOf(om, list)
+          const children = [
+            { type: 'text', text: { $: 'data.summary' }, tone: 'muted' },
+            {
+              type: 'chips',
+              label: en ? 'Time' : '时间',
+              bind: 'data.filter',
+              options: FILTERS.map((f) => ({ label: en ? f.en : f.zh, value: f.value })),
+              onChange: { id: 'filter' },
+            },
+            {
+              type: 'segmented',
+              label: en ? 'Sort' : '排序',
+              bind: 'data.sort',
+              options: [
+                { label: en ? 'By time' : '按时间', value: 'time' },
+                { label: en ? 'By number' : '按单号', value: 'group' },
+              ],
+              onChange: { id: 'sort' },
+            },
+            {
+              type: 'gallery',
+              columns: 3,
+              aspect: 0.62,
+              items: { $: 'data.cards' },
+            },
+            { type: 'text', text: { $: 'data.origLabel' }, tone: 'muted' },
+            {
+              type: 'gallery',
+              columns: 3,
+              aspect: 0.62,
+              items: { $: 'data.originals' },
+            },
+          ]
+          if (pages > 1) {
+            children.push({
+              type: 'chips',
+              label: en ? 'Batch' : '分批',
+              bind: 'data.page',
+              options: Array.from({ length: pages }, (_, i) => ({
+                label: en ? `Batch ${i + 1}` : `第${i + 1}批`,
+                value: String(i),
+              })),
+              onChange: { id: 'page' },
+            })
+          }
+          return { v: 2, type: 'stack', title, children }
+        }
+
+        // 老 App：普通按钮筛选。
+        const controls = [
+          {
+            type: 'actions',
+            items: [
+              { label: en ? 'All' : '全部', action: { id: 'filter', args: { mode: 'all' } } },
+              { label: en ? 'Today' : '今天', action: { id: 'filter', args: { mode: 'today' } } },
+              { label: en ? 'Yesterday' : '昨天', action: { id: 'filter', args: { mode: 'yesterday' } } },
+            ],
+          },
+          {
+            type: 'actions',
+            items: [
+              { label: en ? '2 days ago' : '前天', action: { id: 'filter', args: { mode: 'daybefore' } } },
+              { label: en ? 'Last week' : '近一周', action: { id: 'filter', args: { mode: 'week' } } },
+              { label: en ? 'Last month' : '近一月', action: { id: 'filter', args: { mode: 'month' } } },
+            ],
+          },
+          {
+            type: 'actions',
+            items: [
+              { label: en ? 'By time' : '按时间', icon: 'clock', action: { id: 'sort', args: { mode: 'time' } } },
+              { label: en ? 'By number' : '按单号', icon: 'list', action: { id: 'sort', args: { mode: 'group' } } },
+            ],
+          },
+        ]
+        return {
+          v: 2,
+          type: 'stack',
+          title,
+          children: [
+            { type: 'callout', text: { $: 'data.summaryFallback' }, tone: 'info' },
+            ...controls,
+            { type: 'gallery', columns: 3, aspect: 0.62, items: { $: 'data.gallery' } },
+            { type: 'image', src: { $: 'data.selOrigSrc' }, alt: { $: 'data.selOrigAlt' }, aspect: 0.62 },
+          ],
+        }
+      },
+      data: (scope, emit) => {
+        let cards = emitData(emit)
+        let sig = cardSignature(cards)
+        const localTimer = setInterval(() => {
+          try {
+            const next = scan()
+            const nextSig = cardSignature(next)
+            if (nextSig === sig) return
+            sig = nextSig
+            cards = loadCards()
+            sig = cardSignature(cards)
+            emit(fullData(cards))
+          } catch {}
+        }, POLL_MS)
+        if (localTimer.unref) localTimer.unref()
+        return () => clearInterval(localTimer)
+      },
+      actions: {
+        filter: (scope, event) => {
+          const raw = event?.value
+          const mode = typeof raw === 'string' ? raw : raw?.value ?? raw?.mode
+          if (FILTERS.some((f) => f.value === mode)) {
+            state.filter = mode
+            state.page = 0
+          }
+          const cards = loadCards()
+          return [
+            { type: 'patch', id: 'cards', data: fullData(cards) },
+            { type: 'refresh', id: 'cards' },
+          ]
+        },
+        sort: (scope, event) => {
+          const raw = event?.value
+          const mode = typeof raw === 'string' ? raw : raw?.value ?? raw?.mode
+          if (mode === 'time' || mode === 'group') {
+            state.sort = mode
+            state.page = 0
+          }
+          const cards = loadCards()
+          return [
+            { type: 'patch', id: 'cards', data: fullData(cards) },
+            { type: 'refresh', id: 'cards' },
+          ]
+        },
+        page: (scope, event) => {
+          const raw = event?.value
+          const v = Number(typeof raw === 'string' ? raw : raw?.value)
+          if (Number.isFinite(v) && v >= 0) state.page = Math.floor(v)
+          const cards = loadCards()
+          return [
+            { type: 'patch', id: 'cards', data: fullData(cards) },
+            { type: 'refresh', id: 'cards' },
+          ]
+        },
+      },
+    })
+  })
+}

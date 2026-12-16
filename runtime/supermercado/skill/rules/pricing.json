@@ -1,0 +1,14 @@
+{
+  "markup_factors": {
+    "normal": "1.50",
+    "toallita": "1.60",
+    "cigarro": "1.28",
+    "lacteo": "1.40",
+    "refrigerado": "1.40",
+    "helado": "1.50",
+    "congelado": "1.50",
+    "cerveza": "1.45",
+    "vino": "1.40"
+  },
+  "round_threshold": 40
+}

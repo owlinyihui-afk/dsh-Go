@@ -1,0 +1,238 @@
+{
+ "numero": "00203250",
+ "fecha": "15/12/2026",
+ "tipo": "Presupuesto",
+ "tipo_doc": "negro",
+ "leyenda": "PRESUPUESTO（报价单，非发票）",
+ "proveedor": "乳品批发商（抬头未印）",
+ "cliente": "30101 LIN XUEYUN · Martín Rodríguez 878, (1842) Monte Grande, Buenos Aires",
+ "cuit": "",
+ "cae": "",
+ "observaciones": "客户栏：30101 LIN XUEYUN；文号 0080；Responsable Inscripto；CUIT 27942634558 为客户栏；无供应商抬头、无 CAE、无税分项",
+ "neto": 204412.44,
+ "total": 204412.43,
+ "impuestos": [],
+ "taxes": [],
+ "descuento_total": 0,
+ "lineas": [
+  {
+   "code": "0430",
+   "desc": "MANTECA COTAMPO X 100 GRS.",
+   "qty": 10,
+   "pu": 1040.3,
+   "bonif": 0,
+   "dto_impreso": 0,
+   "subtotal": 10402.98,
+   "nota": "票面折扣列 0% 未进小计，行小计÷件数≈印面单价"
+  },
+  {
+   "code": "0440",
+   "desc": "MANTECA COTAMPO X 200 GRS.",
+   "qty": 10,
+   "pu": 2080.6,
+   "bonif": 0,
+   "dto_impreso": 0,
+   "subtotal": 20805.95,
+   "nota": "票面折扣列 0% 未进小计，行小计÷件数≈印面单价"
+  },
+  {
+   "code": "0830",
+   "desc": "Q untable x190grs SALAME Tonadita",
+   "qty": 4,
+   "pu": 1781.53,
+   "bonif": 0,
+   "dto_impreso": 5,
+   "subtotal": 7126.12,
+   "nota": "票面折扣列 5% 未进小计，行小计÷件数≈印面单价"
+  },
+  {
+   "code": "0900",
+   "desc": "Q untable X190grs AZUL. Tonadita",
+   "qty": 4,
+   "pu": 1781.53,
+   "bonif": 0,
+   "dto_impreso": 5,
+   "subtotal": 7126.12,
+   "nota": "票面折扣列 5% 未进小计，行小计÷件数≈印面单价"
+  },
+  {
+   "code": "0904",
+   "desc": "Q untable x190grs CHEDDAR tonadita",
+   "qty": 4,
+   "pu": 2157.82,
+   "bonif": 0,
+   "dto_impreso": 5,
+   "subtotal": 8631.27,
+   "nota": "票面折扣列 5% 未进小计，行小计÷件数≈印面单价"
+  },
+  {
+   "code": "1170",
+   "desc": "YOG. BEB. RAMOLAC X 900 GR VAINILLA",
+   "qty": 6,
+   "pu": 1516.32,
+   "bonif": 0,
+   "dto_impreso": 10,
+   "subtotal": 9097.94,
+   "nota": "票面折扣列 10% 未进小计，行小计÷件数≈印面单价"
+  },
+  {
+   "code": "1180",
+   "desc": "YOG. BEB. RAMOLAC X 900 GR FRUTILLA",
+   "qty": 6,
+   "pu": 1516.32,
+   "bonif": 0,
+   "dto_impreso": 10,
+   "subtotal": 9097.94,
+   "nota": "票面折扣列 10% 未进小计，行小计÷件数≈印面单价"
+  },
+  {
+   "code": "1965",
+   "desc": "Y. ESTILO GRIEGO NATURAL X 500 DAHI",
+   "qty": 3,
+   "pu": 5055.0,
+   "bonif": 0,
+   "dto_impreso": 0,
+   "subtotal": 15165.01,
+   "nota": "票面折扣列 0% 未进小计，行小计÷件数≈印面单价"
+  },
+  {
+   "code": "1970",
+   "desc": "Y. EST. GRIEGO S/AZUCAR X 500 DAHI",
+   "qty": 3,
+   "pu": 5055.0,
+   "bonif": 0,
+   "dto_impreso": 0,
+   "subtotal": 15165.01,
+   "nota": "票面折扣列 0% 未进小计，行小计÷件数≈印面单价"
+  },
+  {
+   "code": "1985",
+   "desc": "Y. BAT. PROTEICO NATURAL X 190",
+   "qty": 6,
+   "pu": 2729.0,
+   "bonif": 0,
+   "dto_impreso": 0,
+   "subtotal": 16373.99,
+   "nota": "票面折扣列 0% 未进小计，行小计÷件数≈印面单价"
+  },
+  {
+   "code": "1995",
+   "desc": "Y. BAT. PROTEICO FRUTOS ROJOS X 190",
+   "qty": 6,
+   "pu": 2729.0,
+   "bonif": 0,
+   "dto_impreso": 0,
+   "subtotal": 16373.99,
+   "nota": "票面折扣列 0% 未进小计，行小计÷件数≈印面单价"
+  },
+  {
+   "code": "2000",
+   "desc": "Y.FIRME NAT.S/AZUCAR DAHI X 190 G",
+   "qty": 6,
+   "pu": 1914.0,
+   "bonif": 0,
+   "dto_impreso": 0,
+   "subtotal": 11484.01,
+   "nota": "票面折扣列 0% 未进小计，行小计÷件数≈印面单价"
+  },
+  {
+   "code": "2070",
+   "desc": "Y.BAT.ENT.C/PUL.F.BOSQUE DAHI X190",
+   "qty": 4,
+   "pu": 2255.0,
+   "bonif": 0,
+   "dto_impreso": 0,
+   "subtotal": 9020.02,
+   "nota": "票面折扣列 0% 未进小计，行小计÷件数≈印面单价"
+  },
+  {
+   "code": "2085",
+   "desc": "Y.BAT.ENT.C/PULPA DURAZNO DAHI X190",
+   "qty": 4,
+   "pu": 2255.0,
+   "bonif": 0,
+   "dto_impreso": 0,
+   "subtotal": 9020.02,
+   "nota": "票面折扣列 0% 未进小计，行小计÷件数≈印面单价"
+  },
+  {
+   "code": "2100",
+   "desc": "Y.BAT.DESC.C/PUL.F.BOSQUE DAHI X190",
+   "qty": 4,
+   "pu": 2255.0,
+   "bonif": 0,
+   "dto_impreso": 0,
+   "subtotal": 9020.02,
+   "nota": "票面折扣列 0% 未进小计，行小计÷件数≈印面单价"
+  },
+  {
+   "code": "2120",
+   "desc": "Y.BAT.DESC.C/PULPA DURAZ. DAHI X190",
+   "qty": 4,
+   "pu": 2255.0,
+   "bonif": 0,
+   "dto_impreso": 0,
+   "subtotal": 9020.02,
+   "nota": "票面折扣列 0% 未进小计，行小计÷件数≈印面单价"
+  },
+  {
+   "code": "2121",
+   "desc": "YOGUR BEBIBLE ENT VAIN X 200 GRS",
+   "qty": 2,
+   "pu": 1785.0,
+   "bonif": 0,
+   "dto_impreso": 0,
+   "subtotal": 3570.01,
+   "nota": "票面折扣列 0% 未进小计，行小计÷件数≈印面单价"
+  },
+  {
+   "code": "2123",
+   "desc": "YOGUR BEBIBLE X 200 F.DEL BOSQUE",
+   "qty": 2,
+   "pu": 1785.0,
+   "bonif": 0,
+   "dto_impreso": 0,
+   "subtotal": 3570.01,
+   "nota": "票面折扣列 0% 未进小计，行小计÷件数≈印面单价"
+  },
+  {
+   "code": "2129",
+   "desc": "Y. BEBIBLE ENT X 200 FRUTILLA",
+   "qty": 2,
+   "pu": 1785.0,
+   "bonif": 0,
+   "dto_impreso": 0,
+   "subtotal": 3570.01,
+   "nota": "票面折扣列 0% 未进小计，行小计÷件数≈印面单价"
+  },
+  {
+   "code": "2170",
+   "desc": "CHOCOtorta X 120 GR.ABUELA NATA",
+   "qty": 2,
+   "pu": 2693.0,
+   "bonif": 0,
+   "dto_impreso": 0,
+   "subtotal": 5386.0,
+   "nota": "票面折扣列 0% 未进小计，行小计÷件数≈印面单价"
+  },
+  {
+   "code": "2180",
+   "desc": "COOKIES TENTACION X100 Grs",
+   "qty": 2,
+   "pu": 2693.0,
+   "bonif": 0,
+   "dto_impreso": 0,
+   "subtotal": 5386.0,
+   "nota": "票面折扣列 0% 未进小计，行小计÷件数≈印面单价"
+  }
+ ],
+ "schema_version": "1.6",
+ "doc_kind": "presupuesto",
+ "purchase_eligible": false,
+ "supplier_id": "DAIRY_UNKNOWN_00203250",
+ "supplier": "乳品批发商（抬头未印）",
+ "ya_con_iva": false,
+ "tax_status": "sin_iva_discriminado",
+ "taxes_total": 0.0,
+ "obs": "PRESUPUESTO 15/12/2026 · 00203250 · 客户 LIN XUEYUN · 折扣列未进小计"
+}

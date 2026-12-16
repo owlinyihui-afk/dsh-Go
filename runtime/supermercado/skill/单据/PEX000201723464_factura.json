@@ -1,0 +1,29 @@
+{
+ "numero": "PEX000201723464",
+ "fecha": "12/12/2026",
+ "supplier": "PEDIDO",
+ "tipo_doc": "negro",
+ "total": 32576.32,
+ "impuestos": [],
+ "lineas": [
+  {
+   "code": "89126",
+   "desc": "L1-CUMANA-alcaparras 8/9 mm 100gr",
+   "qty": 12,
+   "pu": 2714.69,
+   "bonif": 0,
+   "subtotal": 32576.32,
+   "exempt": "系统按未取整单价计金额，行合计 32576.32；票面 Precio Final 2714.69 取两位×12=32576.28（差 0.04）"
+  }
+ ],
+ "schema_version": "1.6",
+ "doc_kind": "pedido",
+ "purchase_eligible": false,
+ "supplier_id": "PEX_DELIVERY",
+ "taxes": [],
+ "ya_con_iva": false,
+ "tax_status": "sin_iva_discriminado",
+ "descuento_total": 0,
+ "neto": 32576.32,
+ "taxes_total": 0.0
+}
