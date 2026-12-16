@@ -54,10 +54,15 @@ jobs:
           source tooling/env.sh
           bash runtime/build-runtime.sh arm64-v8a
 
-      - name: Build debug APK
+      - name: Build APK
         run: |
           source tooling/env.sh
-          bash tooling/build-apk.sh --release -f arm64 --no-companion --side
+          for attempt in 1 2 3; do
+            if bash tooling/build-apk.sh --release -f arm64 --no-companion --side; then exit 0; fi
+            echo "apk build attempt $attempt failed (often a Maven 429); retrying"
+            sleep 45
+          done
+          exit 1
 
       - name: Upload APK
         uses: actions/upload-artifact@v4
