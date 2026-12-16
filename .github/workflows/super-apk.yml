@@ -19,6 +19,14 @@ jobs:
   build:
     runs-on: ubuntu-24.04
     timeout-minutes: 120
+    env:
+      # GitHub-hosted runners cannot reach the China mirrors the toolchain script
+      # defaults to (522 / timeout), so use the official upstream sources.
+      JDK_TARBALL_URL: https://github.com/adoptium/temurin17-binaries/releases/download/jdk-17.0.21.1%2B2/OpenJDK17U-jdk_x64_linux_hotspot_17.0.21.1_2.tar.gz
+      FLUTTER_BASE_URL: https://storage.googleapis.com/flutter_infra_release/releases/stable/linux
+      PUB_HOSTED_URL: https://pub.dev
+      FLUTTER_STORAGE_BASE_URL: https://storage.googleapis.com
+      SKIP_EMULATOR: '1'
     steps:
       - uses: actions/checkout@v4
         with:
