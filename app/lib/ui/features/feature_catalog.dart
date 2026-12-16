@@ -308,60 +308,6 @@ final featureSections = <FeatureSection>[
       icon: AppIcons.cordis,
       native: (id) => CordisPage(sessionId: id),
     ),
-    FeatureItem.localized(
-      id: 'agent-team',
-      title: (l10n) => l10n.catalogAgentTeam,
-      summary: (l10n) => l10n.catalogAgentTeamSummary,
-      icon: AppIcons.team,
-      native: (id) => TeamPage(sessionId: id),
-    ),
-    FeatureItem.localized(
-      id: 'cot-translation',
-      title: (l10n) => l10n.catalogCotTranslation,
-      summary: (l10n) => l10n.catalogCotTranslationSummary,
-      icon: AppIcons.translate,
-      action: (context, ref, _) => _bundleSheet(context, ref, cotTranslationBundle),
-    ),
-    FeatureItem.localized(
-      id: 'voice-input',
-      title: (l10n) => l10n.catalogVoiceInput,
-      summary: (l10n) => l10n.catalogVoiceInputSummary,
-      icon: AppIcons.voice,
-      action: _backToChat,
-      // l10n:keep DSH Web plugin title aliases used for deep-link matching
-      web: const DshWebTarget(pluginItem: ['语音输入', 'Voice input']),
-    ),
-  ]),
-  FeatureSection.localized((l10n) => l10n.catalogCommunitySharingSection, [
-    FeatureItem.localized(
-      id: 'forum',
-      title: (l10n) => l10n.catalogForum,
-      summary: (l10n) => l10n.catalogForumSummary,
-      icon: AppIcons.forum,
-      native: (_) => const ForumHomePage(),
-    ),
-    FeatureItem.localized(
-      id: 'community',
-      title: (l10n) => l10n.catalogCommunity,
-      summary: (l10n) => l10n.catalogCommunitySummary,
-      icon: AppIcons.community,
-      tile: FeatureKind.community,
-      native: (_) => communityPage(),
-    ),
-    FeatureItem.localized(
-      id: 'ds-bot',
-      title: (_) => 'DS Bot',
-      summary: (l10n) => l10n.catalogBotSummary,
-      icon: AppIcons.bot,
-      native: (_) => const BotsPage(),
-    ),
-    FeatureItem.localized(
-      id: 'share-profile',
-      title: (l10n) => l10n.catalogShareProfile,
-      summary: (l10n) => l10n.catalogShareProfileSummary,
-      icon: AppIcons.shareConfig,
-      action: (context, ref, _) => showShareProfileSheet(context),
-    ),
   ]),
   FeatureSection.localized((l10n) => l10n.catalogToolsSection, [
     FeatureItem.localized(
@@ -409,21 +355,6 @@ final featureSections = <FeatureSection>[
       summary: (l10n) => l10n.catalogPermissionSummary,
       icon: AppIcons.permissions,
       native: (id) => PermissionPage(sessionId: id),
-    ),
-    FeatureItem.localized(
-      id: 'phone',
-      title: (l10n) => l10n.catalogPhoneControl,
-      summary: (l10n) => l10n.catalogPhoneControlSummary,
-      icon: AppIcons.phoneControl,
-      tile: FeatureKind.phone,
-      native: (_) => const PhoneControlScreen(),
-    ),
-    FeatureItem.localized(
-      id: 'remote',
-      title: (l10n) => l10n.commonRemoteHost,
-      summary: (l10n) => l10n.catalogRemoteSummary,
-      icon: AppIcons.remoteHosts,
-      native: (_) => const RemoteScreen(),
     ),
   ], id: settingsFeatureSection),
 ];

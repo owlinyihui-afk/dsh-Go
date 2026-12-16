@@ -304,13 +304,6 @@ class SettingsScreen extends ConsumerWidget {
               onTap: () => _push(context, const EngineScreen()),
             ),
             SettingsTile(
-              icon: AppIcons.remoteHosts,
-              tint: SettingsHues.hosts,
-              spot: SettingsIndex.entry(SettingsPageId.remote),
-              value: ssh == 0 ? null : Text(l10n.hubValueHosts(ssh)),
-              onTap: () => _push(context, const RemoteScreen()),
-            ),
-            SettingsTile(
               icon: AppIcons.configure,
               tint: SettingsHues.hosts,
               spot: SettingsIndex.entry(SettingsPageId.engineParams),
