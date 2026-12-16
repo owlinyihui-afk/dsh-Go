@@ -34,6 +34,7 @@ import '../session/session_artifacts.dart';
 import '../session/session_detail_page.dart';
 import '../share_code/profile_share_sheet.dart';
 import '../shell/session_search_page.dart';
+import '../supermercado/super_page.dart';
 import '../terminal/terminal_page.dart';
 import '../theme/app_icons.dart';
 import '../web/web_target.dart';
@@ -280,6 +281,15 @@ final featureSections = <FeatureSection>[
       icon: AppIcons.automation,
       tile: FeatureKind.automation,
       native: (_) => const SchedulesPage(),
+    ),
+  ]),
+  FeatureSection.localized((_) => '超市助手', [
+    FeatureItem.localized(
+      id: 'supermercado',
+      title: (_) => '商品库与报单库',
+      summary: (_) => '商品档案、历史报单，本地 SQLite',
+      icon: AppIcons.workspace,
+      native: (_) => const SuperPage(),
     ),
   ]),
   FeatureSection.localized((l10n) => l10n.catalogPlugins, [
